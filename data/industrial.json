@@ -1,0 +1,191 @@
+[
+  {
+    "id": "hidrolik-sistem-orta",
+    "kategori": "hidrolik",
+    "kategori_label": "Hidrolik Sistem",
+    "uygulama": "Orta basınçlı endüstriyel hidrolik sistem (100-250 bar)",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite_sinifi": "ISO VG 46",
+      "viskozite_aciklama": "ISO VG 46 yaklaşık 46 cSt'lik kinematik viskozite anlamına gelir; 40°C'de ölçülür. Orta ağırlıklı hidrolik sistemler için standart seçim.",
+      "standartlar": ["ISO 11158 HM", "DIN 51524-2 HLP", "AFNOR NF E 48603 HM"],
+      "standart_aciklamalari": {
+        "ISO 11158 HM": "Uluslararası hidrolik mineral yağ standardı; antioksidan ve aşınma önleyici katkılar zorunlu.",
+        "DIN 51524-2 HLP": "Alman endüstriyel hidrolik yağ standardı; HM ile eşdeğer, yüksek basınç katkılı.",
+        "AFNOR NF E 48603 HM": "Fransız endüstriyel hidrolik yağ standardı."
+      }
+    },
+    "sicaklik_araligi": [-10, 60],
+    "kapasite_lt": null,
+    "kapasite_not": "Sisteme özgü; tank hacmine ve boru/silindir dolumuna göre değişir",
+    "degisim_saat": 2000,
+    "uyarilar": [
+      "Su kirliliği en büyük düşman — tank kapağını ve filtreler kapalı tutun",
+      "Yağ rengi bozulmuş veya köpüklüyse hemen analiz yaptırın",
+      "Filtre basınç fark göstergesi (bypass uyarısı) devreye girerse durdurun",
+      "Farklı marka hidrolik yağları karıştırmayın — katkı uyumsuzluğu olabilir"
+    ],
+    "bakim_notlari": "Yılda bir yağ analizi; 2000 saatte veya yılda bir değişim (hangisi önce gelirse)"
+  },
+  {
+    "id": "hidrolik-sistem-agir",
+    "kategori": "hidrolik",
+    "kategori_label": "Hidrolik Sistem",
+    "uygulama": "Yüksek basınçlı / mobil hidrolik sistem (250+ bar, iş makinesi)",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite_sinifi": "ISO VG 68",
+      "viskozite_aciklama": "ISO VG 68 daha yüksek viskozite — ağır yük ve yüksek basınçlı sistemlerde film dayanımı artar.",
+      "standartlar": ["ISO 11158 HV", "DIN 51524-3 HVLP", "Denison HF-0"],
+      "standart_aciklamalari": {
+        "ISO 11158 HV": "Geniş sıcaklık aralığında viskozite kararlılığı olan gelişmiş hidrolik yağ sınıfı.",
+        "DIN 51524-3 HVLP": "HLP'nin viskozite indeks artırıcı ile geliştirilmiş versiyonu; mobil makineler için.",
+        "Denison HF-0": "Parker Denison pompa/valf sistemlerinin talep ettiği performans standardı."
+      }
+    },
+    "sicaklik_araligi": [-20, 90],
+    "kapasite_lt": null,
+    "kapasite_not": "Sisteme özgü",
+    "degisim_saat": 1500,
+    "uyarilar": [
+      "İş makinelerinde toz/kir kirliliği kritik — doldurma sırasında huni filtresi kullanın",
+      "Çalışma sıcaklığı sürekli 85°C üstüne çıkıyorsa yağ ömrü kısalır",
+      "Yağı durgun makinede soğukken kontrol edin — sıcak ölçüm hatalı sonuç verir"
+    ],
+    "bakim_notlari": "1500 saat veya 6 ayda bir değişim; her 500 saatte filtre kontrolü"
+  },
+  {
+    "id": "reduktor-helisel",
+    "kategori": "reduktor",
+    "kategori_label": "Redüktör / Dişli Kutusu",
+    "uygulama": "Helisel / konik-helisel dişli redüktör (genel endüstri)",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite_sinifi": "ISO VG 220",
+      "viskozite_aciklama": "ISO VG 220 kapalı dişli kutuları için standart seçim; 40°C'de yaklaşık 220 cSt viskozite.",
+      "standartlar": ["ISO 12925-1 CKC", "AGMA 9005-F16", "DIN 51517-3 CLP"],
+      "standart_aciklamalari": {
+        "ISO 12925-1 CKC": "Aşırı basınç (EP) katkılı endüstriyel kapalı dişli yağı standardı.",
+        "AGMA 9005-F16": "Amerikan Dişli Üreticileri Birliği endüstriyel dişli yağı standardı.",
+        "DIN 51517-3 CLP": "Alman EP katkılı dişli yağı standardı; en yaygın referans."
+      }
+    },
+    "sicaklik_araligi": [5, 80],
+    "kapasite_lt": null,
+    "kapasite_not": "Redüktör hacmine göre değişir; genellikle görme camından min/max kontrolü yapılır",
+    "degisim_saat": 5000,
+    "uyarilar": [
+      "İlk dolum sonrası 500 saatte bir kez değiştirin (break-in metali temizlenir)",
+      "Çalışma sıcaklığı sürekli 90°C üstüne çıkıyorsa VG 320'ye geçin",
+      "EP katkılı yağı bronz/bakır dişli sistemlerde kullanmayın — aşındırabilir"
+    ],
+    "bakim_notlari": "5000 saat veya yılda bir değişim; tahliye vidasından numune alarak analiz yaptırın"
+  },
+  {
+    "id": "kompressor-piston",
+    "kategori": "kompressor",
+    "kategori_label": "Kompresör",
+    "uygulama": "Pistonlu hava kompresörü",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite_sinifi": "ISO VG 100",
+      "viskozite_aciklama": "Pistonlu kompresörler için ISO VG 100 standart; hem piston hem krank muhafazası yağlar.",
+      "standartlar": ["ISO 6743-3A DAA", "DIN 51506 VCL"],
+      "standart_aciklamalari": {
+        "ISO 6743-3A DAA": "Pistonlu hava kompresörleri için mineral bazlı yağ sınıfı.",
+        "DIN 51506 VCL": "Alman kompresör yağı standardı; piston tipi 'VCL' sınıfı."
+      }
+    },
+    "sicaklik_araligi": [10, 100],
+    "kapasite_lt": null,
+    "kapasite_not": "Kompresör krank muhafazası hacmine göre; genellikle 1-5 L arasında",
+    "degisim_saat": 1000,
+    "uyarilar": [
+      "Kompresör yağı yerine motor yağı KULLANMAYIN — yanıcı bileşenler yangın/patlama riski oluşturur",
+      "Yoğuşma suyu her gün otomatik tahliyeden drene edilmeli",
+      "Yağ seviyesi her haftada bir görme camından kontrol edilmeli",
+      "Egzoz hattında yağ buharı görünüyorsa segment/segman aşınması var demektir"
+    ],
+    "bakim_notlari": "Her 1000 saatte yağ + filtre değişimi; hava/yağ ayırıcı her 2000 saatte"
+  },
+  {
+    "id": "kompressor-vidalı",
+    "kategori": "kompressor",
+    "kategori_label": "Kompresör",
+    "uygulama": "Vidalı (rotary screw) hava kompresörü",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite_sinifi": "ISO VG 46",
+      "viskozite_aciklama": "Vidalı kompresörler çok daha düşük viskozite ister; ISO VG 46 standart seçim.",
+      "standartlar": ["ISO 6743-3A DAJ", "PNEUROP PN8NTC2"],
+      "standart_aciklamalari": {
+        "ISO 6743-3A DAJ": "Vidalı/dönmeli tip kompresörler için özel yağ sınıfı.",
+        "PNEUROP PN8NTC2": "Avrupa kompresör üreticileri birliğinin performans standardı."
+      }
+    },
+    "sicaklik_araligi": [-10, 100],
+    "kapasite_lt": null,
+    "kapasite_not": "Sisteme özgü; genellikle 10-30 L arasında",
+    "degisim_saat": 2000,
+    "uyarilar": [
+      "Mineral bazlı yerine sentetik yağ kullanıyorsanız sistemi önce yıkayın — mineral kalıntısı sentetiği bozar",
+      "Hava/yağ ayırıcı elaman değiştirilmezse yağ tüketimi artar",
+      "Vidalı kompresöre pistonlu kompresör yağı koymayın"
+    ],
+    "bakim_notlari": "2000 saatte yağ + filtre + ayırıcı eleman; hava filtresi her 500 saatte kontrol"
+  },
+  {
+    "id": "gres-genel",
+    "kategori": "gres",
+    "kategori_label": "Gres Yağı",
+    "uygulama": "Genel endüstriyel rulman ve biyel yağlama",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite_sinifi": "NLGI 2",
+      "viskozite_aciklama": "NLGI 2 en yaygın kullanılan gres kıvamı; ne çok akışkan ne çok sert. Lityum sabunlu bazlı en standart seçim.",
+      "standartlar": ["DIN 51825 KP 2 N-20", "NLGI Grade 2", "ISO 6743-9 L-XBCHA2"],
+      "standart_aciklamalari": {
+        "DIN 51825 KP 2 N-20": "Alman endüstriyel gres standardı; KP=EP katkılı, 2=kıvam sınıfı, N-20=-20°C alt çalışma.",
+        "NLGI Grade 2": "Amerikan ulusal gres enstitüsü kıvam sınıfı 2.",
+        "ISO 6743-9 L-XBCHA2": "ISO gres sınıflandırması; B=lityum sabunu, C=kalsiyum sabunu, H=EP, A=-20°C, 2=NLGI 2."
+      }
+    },
+    "sicaklik_araligi": [-20, 120],
+    "kapasite_lt": null,
+    "kapasite_not": "Noktaya özgü; fazla gres çok gres kadar zararlıdır — üretici talimatına uyun",
+    "degisim_saat": null,
+    "uyarilar": [
+      "Farklı sabun bazlı gresleri karıştırmayın — yumuşayarak akar veya sertleşir",
+      "Gres tabancasına pompalamadan önce eski gresi temizleyin",
+      "Yüksek hızlı rulmanlar için daha düşük NLGI 1 veya 0 tercih edin",
+      "NLGI 2 gıda endüstrisinde kullanılamaz — NSF H1 onaylı gres gerekir"
+    ],
+    "bakim_notlari": "Yük ve devire göre günlük/haftalık/aylık greслeme planı yapın; üretici tablosu referans alın"
+  },
+  {
+    "id": "disliceveri-acik",
+    "kategori": "acik_disli",
+    "kategori_label": "Açık Dişli / Zincir",
+    "uygulama": "Yavaş dönen açık dişli çarklarlar ve ağır konveyör zincirleri",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite_sinifi": "ISO VG 1500 (veya EP Gres NLGI 1)",
+      "viskozite_aciklama": "Açık dişliler çok yüksek viskozite veya yarı katı yağ ister; sprey veya fırça ile uygulanan özel formüller kullanılır.",
+      "standartlar": ["ISO 12925-1 CKT", "AGMA 9005 (Open Gear)"],
+      "standart_aciklamalari": {
+        "ISO 12925-1 CKT": "Açık dişliler için yüksek viskoziteli, yapışkan EP yağ sınıfı.",
+        "AGMA 9005 (Open Gear)": "Amerikan açık dişli yağlama standardı."
+      }
+    },
+    "sicaklik_araligi": [0, 60],
+    "kapasite_lt": null,
+    "kapasite_not": "Dişli boyutuna ve yağlama periyoduna göre değişir",
+    "degisim_saat": null,
+    "uyarilar": [
+      "Yağlama sıklığı üretici tavsiyesine göre belirlenmeli; eksik yağlama hızla aşındırır",
+      "Sprey uygulama sırasında elektrik ve hareket güvenliği sağlanmalı",
+      "Açık dişlilere kapalı dişli redüktör yağı uygulamayın — tutunmaz"
+    ],
+    "bakim_notlari": "Her vardiyada veya günde gözlem; haftalık veya aylık uygulama (çalışma koşuluna göre)"
+  }
+]

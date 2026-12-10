@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hallmark · genre: atmospheric · macrostructure: hero-led workbench · theme: custom (koyu grafit + premium altın) · design-system: modern-ui-design
+ * Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 */
+
+:root {
+  /* Zemin — koyu grafit merdiveni */
+  --color-bg: #0A0B0D;
+  --color-bg-2: #171B21;
+  /* Cam panel */
+  --glass-hi: rgba(255, 255, 255, 0.035);
+  --glass-lo: rgba(255, 255, 255, 0.012);
+  --color-rule: rgba(255, 255, 255, 0.08);
+  --color-rule-strong: rgba(255, 255, 255, 0.14);
+  /* Mürekkep */
+  --color-ink: #F3F5F7;
+  --color-ink-2: #9CA8B6;
+  --color-ink-3: #64748B;
+  /* Premium altın — tek vurgu */
+  --color-gold: #F5A623;
+  --color-gold-deep: #C77F0E;
+  --color-gold-soft: rgba(245, 166, 35, 0.12);
+  /* Anlam renkleri — yalnız kritik durumda */
+  --color-ok: #34D399;
+  --color-warn: #FBBF24;
+  --color-danger: #F87171;
+  /* Hareket */
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --dur-quick: 150ms;
+  --dur-normal: 200ms;
+  --dur-slow: 300ms;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(1200px 500px at 85% -10%, rgba(245, 166, 35, 0.05), transparent 60%),
+    linear-gradient(180deg, var(--color-bg-2) 0%, var(--color-bg) 420px);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Cam panel — modern-ui-design pattern */
+.glass {
+  background: linear-gradient(180deg, var(--glass-hi), var(--glass-lo));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--color-rule);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset;
+}
+
+.glass-hover {
+  transition: border-color var(--dur-normal) var(--ease), transform var(--dur-normal) var(--ease), background var(--dur-normal) var(--ease);
+}
+.glass-hover:hover {
+  border-color: rgba(245, 166, 35, 0.35);
+}
+
+/* Altın alt çizgi vurgusu */
+.gold-rule {
+  background: linear-gradient(90deg, var(--color-gold), rgba(245, 166, 35, 0));
+  height: 1px;
+}
+
+/* Etiketler: küçük, siyah, geniş aralıklı */
+.label-caps {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink-3);
+}
+
+/* Seçim kutuları — koyu tema oku */
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%239CA8B6' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px !important;
+}
+select option {
+  background-color: var(--color-bg-2);
+  color: var(--color-ink);
+}
+
+/* Kaydırma çubuğu */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #2A313B;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3A424E;
+}
+
+/* Odak halkası — hareket etmez, anında görünür */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,1160 @@
+{
+  "aciklama": "Türkiye filosu gerçek yağ verisi. Her kaydın kaynağı ve doğrulama durumu vardır. Doğrulanmadı etiketli kayıtlar kullanım kılavuzuyla teyit bekler. Kapsam: yalnız araç → model → tavsiye edilen yağ.",
+  "guncelleme": "2026-12-09",
+  "kaynaklar": {
+    "renault_clio": {
+      "ad": "Oto Club - Renault Clio Yağ Kapasiteleri",
+      "url": "https://www.cluboto.com.tr/renault-clio-motor-yag-kapasiteleri-ve-onerilen-yaglar/"
+    },
+    "fiat_egea": {
+      "ad": "Oto Club - Fiat Egea Yağ ve Sıvılar (Yetkili servis verisi)",
+      "url": "https://www.cluboto.com.tr/fiat-egea-motor-yaglari-ve-sivi-kapasiteleri/"
+    },
+    "ford_focus": {
+      "ad": "Oto Club - Ford Focus Yağ Kapasiteleri",
+      "url": "https://www.cluboto.com.tr/ford-focus-motor-yag-kapasiteleri-ve-tavsiye-edilen-motor-yaglari/"
+    },
+    "hyundai_i20": {
+      "ad": "Otocuyuz - Hyundai i20 Yağ Rehberi",
+      "url": "https://otocuyuz.com/hyundai-i20-motor-yagi-rehberi/"
+    },
+    "vw_onaylar": {
+      "ad": "Demiryağ - VW Grubu Motor Yağı Onayları",
+      "url": "https://demiryag.com/kullanim/vw-grubu-motor-yagi-vw-onaylari/"
+    },
+    "toyota_corolla": {
+      "ad": "Oto Club - Toyota Corolla Motor Yağ Kapasiteleri ve Önerilen Yağlar",
+      "url": "https://www.cluboto.com.tr/toyota-corolla-motor-yag-kapasiteleri-ve-onerilen-yaglar/"
+    },
+    "toyota_corolla_hybrid": {
+      "ad": "Otodoktor - Toyota Corolla 1.8L Hybrid Araç Bakım Fiyatı",
+      "url": "https://otodoktor.com/arac-bakim-fiyat-listesi/toyota-corolla-1-8l-hybrid/"
+    },
+    "toyota_yaris_hybrid": {
+      "ad": "Oil-Select - Best Engine Oil for Toyota Yaris 1.5 Hybrid",
+      "url": "https://oil-select.com/best-engine-oil-for-toyota-yaris-1-5-hybrid/"
+    },
+    "toyota_hilux": {
+      "ad": "Kroon-Oil Türkiye - Toyota Hilux 2.4 D-4D ürün önerisi",
+      "url": "https://www.kroon-oil.com/tr/urun-onerisi/hafif-ticari-araclar-7-5t/toyota-eu/hilux/hilux-2-4-d-4d-4wd/79798/"
+    },
+    "toyota_chr_hybrid": {
+      "ad": "Oil-Select - Best Engine Oil for Toyota C-HR 1.8 Hybrid",
+      "url": "https://oil-select.com/best-engine-oil-for-toyota-c-hr-1-8-hybrid/"
+    },
+    "honda_civic": {
+      "ad": "Arıza İşaretleri - Honda Civic motor yağı hangisi?",
+      "url": "https://arizaisaretleri.com/honda-civic-motor-yagi-hangisi/"
+    },
+    "suzuki_swift_dualjet": {
+      "ad": "AracMaliyeti - Suzuki Modelleri Motor Yağ Kapasiteleri",
+      "url": "https://aracmaliyeti.com/marka/suzuki/"
+    },
+    "suzuki_swift_boosterjet": {
+      "ad": "AracMaliyeti - Suzuki Teknik Özellikleri ve Yağ Kapasiteleri",
+      "url": "https://aracmaliyeti.com/marka/suzuki/"
+    },
+    "nissan_micra": {
+      "ad": "Oil-Select - Best Engine Oil for Nissan Micra 1.0 IG-T",
+      "url": "https://oil-select.com/best-engine-oil-for-nissan-micra-1-0-ig-t/"
+    },
+    "nissan_qashqai": {
+      "ad": "CarCompatibility - Nissan Qashqai Engine Oil",
+      "url": "https://carcompatibility.com/nissan-qashqai-engine-oil/"
+    },
+    "ertanhaber_astra_j": {
+      "ad": "Ertan Haber - Opel Astra J Sedan kaç litre yağ alır?",
+      "url": "https://ertanhaber.com/opel-astra-j-sedan-kac-litre-yag-alir/"
+    },
+    "opelim_astra_16cdti": {
+      "ad": "Opelim.net Forum - 1.6 CDTi motor yağı tavsiyesi",
+      "url": "https://www.opelim.net/threads/1-6-cdti-icin-motor-yagi-tavsiyesi.117090/"
+    },
+    "birimfiyatim_corsa": {
+      "ad": "birimfiyatim.com - Opel Corsa kaç litre yağ alır?",
+      "url": "https://birimfiyatim.com/opel-corsa-kac-litre-yag-alir/"
+    },
+    "insigniateam_16cdti": {
+      "ad": "InsigniaTeam Forum - 1.6 CDTi Yağ Bakımı",
+      "url": "https://www.insigniateam.com/forum/"
+    },
+    "brava_208_puretech": {
+      "ad": "Brava - Peugeot 208 1.2 PureTech yağ kapasitesi",
+      "url": "https://brava.com.tr/en/peugeot-208-oil-burning-consumption-prevention-kit"
+    },
+    "liquimoly_301": {
+      "ad": "Liqui Moly Türkiye - Peugeot 301 1.6 HDi 92 motor yağı",
+      "url": "https://liquimolyturkey.com/motor-yagi/peugeot-301-1-6-hdi-92-euro-4-9hj-2012-2017"
+    },
+    "oilselect_3008": {
+      "ad": "Oil-Select - Best Engine Oil for Peugeot 3008 1.2 PureTech",
+      "url": "https://oil-select.com/best-engine-oil-for-peugeot-3008-1-2-puretech/"
+    },
+    "oilselect_c3_puretech": {
+      "ad": "Oil-Select - Best Engine Oil for Citroen C3 1.2 PureTech",
+      "url": "https://oil-select.com/best-engine-oil-for-citroen-c3-1-2-puretech/"
+    },
+    "kasoil_c4lounge": {
+      "ad": "KASOIL Ölfinder - Citroën C4 Lounge 1.6 THP",
+      "url": "https://kasoil.de/ölfinder/citroen/c4-lounge-18953"
+    },
+    "oilselect_berlingo": {
+      "ad": "Oil-Select - Best Engine Oil for Citroen Berlingo 1.5 BlueHDi",
+      "url": "https://oil-select.com/best-engine-oil-for-citroen-berlingo-1-5-bluehdi/"
+    },
+    "kia_oil_grades": {
+      "ad": "Kia resmi Engine Oil Grades and Capacities dokümanı",
+      "url": "https://www.kia.com/content/dam/kwcms/kme/uk/en/assets/static/owners/service-maintenance/Oil-Grades-and-Capacities.pdf"
+    },
+    "mercedes_m282": {
+      "ad": "MotorReviewer - Mercedes M282 1.3L Engine Specs & Oil",
+      "url": "https://www.motorreviewer.com/engine.php?engine_id=199"
+    },
+    "mercedes_om607": {
+      "ad": "Oil-Select - Best Engine Oil for Mercedes A-Class W176 A180d",
+      "url": "https://oil-select.com/best-engine-oil-for-mercedes-a-class-w176-a180d/"
+    },
+    "mercedes_c200d": {
+      "ad": "Alman Parça Deposu - Mercedes C200d kaç litre yağ alır?",
+      "url": "https://www.almanparcadeposu.com/blog/icerik/mercedes-c200d-kac-litre-yag-alir-motor-yagi-secim-rehberi-2025"
+    },
+    "mercedes_c200_m274": {
+      "ad": "GSpec - Mercedes-Benz C200 W205 Oil Capacity & Type",
+      "url": "https://gspec.vn/en/specs/mercedes-benz-224808/c200-w205-77827a/"
+    },
+    "mercedes_vito_w447": {
+      "ad": "AUTODOC - Engine oil Mercedes Vito W447 114 CDI",
+      "url": "https://www.autodoc.parts/"
+    },
+    "bmw_116d_f40": {
+      "ad": "Oil-Select - Best Engine Oil for BMW 116d F40 (B37)",
+      "url": "https://oil-select.com/best-engine-oil-for-bmw-116d-f40/"
+    },
+    "bmw_118i_f40": {
+      "ad": "Oil-Select - Best Engine Oil for BMW 1 Series F40 118i (B38)",
+      "url": "https://oil-select.com/best-engine-oil-for-bmw-1-series-f40-118i/"
+    },
+    "bmw_b47": {
+      "ad": "Vogue Technics - BMW B47 Engine Oil Type & Capacity",
+      "url": "https://www.voguetechnics.co.uk/blog/bmw-b47-engine-oil-type-and-capacity"
+    },
+    "bmw_3serisi_otocuyuz": {
+      "ad": "Otocuyuz.com - BMW 3 Serisi Motor Yağı Rehberi",
+      "url": "https://otocuyuz.com/bmw-3-serisi-motor-yagi-rehberi/"
+    },
+    "ford_transit_aracarizasi": {
+      "ad": "Araç Arızaları - Ford Transit kaç litre yağ alır?",
+      "url": "https://www.aracarizasi.com/ford-transit-kac-litre-yag-alir/"
+    },
+    "ford_transit_ecoblue": {
+      "ad": "Efecan Oto - Ford Transit yağ değişimi (2020 Türkiye kılavuzu)",
+      "url": "https://www.efecanoto.com/blog/ford-transit-yag-degisimi-bakim-araligi/"
+    },
+    "ford_transit_custom_aracarizasi": {
+      "ad": "Araç Arızaları - Ford Transit Custom kaç litre yağ alır?",
+      "url": "https://www.aracarizasi.com/ford-transit-custom-kac-litre-yag-alir/"
+    },
+    "vw_transporter_t6": {
+      "ad": "Araç Arızaları - T6 kaç litre yağ alır?",
+      "url": "https://www.aracarizasi.com/t6-kac-litre-yag-alir/"
+    },
+    "vw_crafter_konsey": {
+      "ad": "Konsey Özel Servis - Volkswagen Crafter Bakım Rehberi",
+      "url": "https://konseyozelservis.com/blog-vw-crafter-bakim"
+    },
+    "renault_kangoo_konsey": {
+      "ad": "Konsey Özel Servis - Renault Kangoo Bakım Rehberi",
+      "url": "https://konseyozelservis.com/blog-renault-kangoo-bakim"
+    },
+    "renault_master_kapasite": {
+      "ad": "Renaultum.net - Renault Master kaç litre yağ alır?",
+      "url": "https://www.renaultum.net/renault-master-kac-litre-yag-alir/"
+    },
+    "mercedes_sprinter_om651": {
+      "ad": "Blauparts - Recommended Sprinter Motor Oils",
+      "url": "https://www.blauparts.com/blog/sprinter-engine-oil-types.html"
+    },
+    "mercedes_sprinter_om642": {
+      "ad": "SprinterOil - Lubrication Authority",
+      "url": "https://sprinteroil.com/"
+    },
+    "fiat_doblo_teamdoblo": {
+      "ad": "Team Doblo Forum - Fiat Doblo 1.6 motor yağı",
+      "url": "https://www.teamdoblo.com/konu/fiat-doblo-1-6-motor-yagi.6415/"
+    }
+  },
+  "kayitlar": [
+    {
+      "id": "renault-1.0-tce",
+      "marka": "Renault / Dacia",
+      "motor": "1.0 TCe (H4D, 999 cc turbo benzinli)",
+      "modeller": [
+        "Clio",
+        "Captur",
+        "Duster",
+        "Sandero"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (tercih) / 5W-30 (alternatif)",
+        "onay": "Renault RN17 / RN17 FE",
+        "kapasite_litre": 3.7
+      },
+      "kaynak": "renault_clio",
+      "dogrulandi": true
+    },
+    {
+      "id": "renault-1.3-tce",
+      "marka": "Renault / Dacia",
+      "motor": "1.3 TCe (H5H, 1330 cc turbo benzinli)",
+      "modeller": [
+        "Clio",
+        "Captur",
+        "Megane",
+        "Ardıç"
+      ],
+      "yag": {
+        "viskozite": "0W-20 / 5W-30",
+        "onay": "Renault RN17 / RN17 FE",
+        "kapasite_litre": 4.0
+      },
+      "kaynak": "renault_clio",
+      "dogrulandi": true
+    },
+    {
+      "id": "renault-1.5-bluedci",
+      "marka": "Renault / Dacia",
+      "motor": "1.5 Blue dCi (K9K, 1461 cc dizel)",
+      "modeller": [
+        "Clio",
+        "Captur",
+        "Megane",
+        "Duster"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (ACEA C4, düşük küllü)",
+        "onay": "Renault RN0720",
+        "kapasite_litre": 4.3
+      },
+      "kaynak": "renault_clio",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-1.4-16v",
+      "marka": "Fiat",
+      "motor": "1.4 16V 95 HP benzinli (Egea)",
+      "modeller": [
+        "Egea Sedan",
+        "Egea Cross",
+        "Egea Hatchback"
+      ],
+      "yag": {
+        "viskozite": "5W-40",
+        "onay": "ACEA C3 / API SN (Selenia K P.E.)",
+        "kapasite_litre": 2.95
+      },
+      "kaynak": "fiat_egea",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-1.6-etorq",
+      "marka": "Fiat",
+      "motor": "1.6 E.TorQ benzinli (Egea)",
+      "modeller": [
+        "Egea Sedan",
+        "Egea Hatchback"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "ACEA C2 (Selenia DIGITEK P.E.)",
+        "kapasite_litre": 4.7
+      },
+      "kaynak": "fiat_egea",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-1.3-multijet",
+      "marka": "Fiat",
+      "motor": "1.3 MultiJet 95 HP dizel (Euro 6 / Euro 6 ECO)",
+      "modeller": [
+        "Egea Sedan",
+        "Egea Cross",
+        "Doblo",
+        "Panda"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (Euro 6) / 0W-30 (Euro 5)",
+        "onay": "Fiat 9.55535-DS1 / Selenia WR Forward",
+        "kapasite_litre": 3.9
+      },
+      "kaynak": "fiat_egea",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-1.6-multijet",
+      "marka": "Fiat",
+      "motor": "1.6 MultiJet 115/120 HP dizel",
+      "modeller": [
+        "Egea Sedan",
+        "Egea Cross",
+        "Doblo"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "Fiat 9.55535-DS1 / Selenia WR Forward",
+        "kapasite_litre": 4.8
+      },
+      "kaynak": "fiat_egea",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-1.5-tdci",
+      "marka": "Ford",
+      "motor": "1.5 TDCi dizel (Focus)",
+      "modeller": [
+        "Focus",
+        "Fiesta",
+        "Puma"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Ford WSS-M2C913-C",
+        "kapasite_litre": 3.85
+      },
+      "kaynak": "ford_focus",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-1.0-ecoboost",
+      "marka": "Ford",
+      "motor": "1.0 EcoBoost benzinli",
+      "modeller": [
+        "Focus",
+        "Fiesta",
+        "Puma"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Ford WSS-M2C913-C",
+        "kapasite_litre": 4.1
+      },
+      "kaynak": "ford_focus",
+      "dogrulandi": false
+    },
+    {
+      "id": "ford-1.5-ecoboost",
+      "marka": "Ford",
+      "motor": "1.5 Ti-VCT / EcoBoost benzinli",
+      "modeller": [
+        "Focus MK4"
+      ],
+      "yag": {
+        "viskozite": "5W-20",
+        "onay": "Ford WSS-M2C948-B",
+        "kapasite_litre": 4.3
+      },
+      "kaynak": "ford_focus",
+      "dogrulandi": false
+    },
+    {
+      "id": "hyundai-1.2-mpi",
+      "marka": "Hyundai",
+      "motor": "1.2 MPI benzinli (i10/i20)",
+      "modeller": [
+        "i10",
+        "i20"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "API SP / ACEA C3",
+        "kapasite_litre": 3.5
+      },
+      "kaynak": "hyundai_i20",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-1.4-mpi",
+      "marka": "Hyundai",
+      "motor": "1.4 MPI benzinli (i20)",
+      "modeller": [
+        "i20",
+        "Accent Blue"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "API SP / ACEA C3",
+        "kapasite_litre": 3.5
+      },
+      "kaynak": "hyundai_i20",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-1.0-tgdi",
+      "marka": "Hyundai",
+      "motor": "1.0 T-GDI turbo benzinli",
+      "modeller": [
+        "i20",
+        "Bayon"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "API SP / ACEA C3",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "hyundai_i20",
+      "dogrulandi": false
+    },
+    {
+      "id": "vw-1.0-1.5-tsi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.0 TSI / 1.5 TSI benzinli (LongLife bakım)",
+      "modeller": [
+        "Polo",
+        "Golf",
+        "T-Roc",
+        "Fabia",
+        "Ibiza",
+        "A1"
+      ],
+      "yag": {
+        "viskozite": "5W-30 / 0W-20",
+        "onay": "VW 504.00 (yıllık bakımda VW 508.00 / 0W-20)",
+        "kapasite_litre": 4.4
+      },
+      "kaynak": "vw_onaylar",
+      "dogrulandi": true
+    },
+    {
+      "id": "vw-1.6-2.0-tdi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.6 TDI / 2.0 TDI dizel (DPF'li)",
+      "modeller": [
+        "Golf",
+        "Passat",
+        "Octavia",
+        "Leon",
+        "A3"
+      ],
+      "yag": {
+        "viskozite": "5W-30 / 0W-20",
+        "onay": "VW 507.00 (DPF zorunlu), yenilerde VW 508.00/509.00",
+        "kapasite_litre": 4.6
+      },
+      "kaynak": "vw_onaylar",
+      "dogrulandi": true
+    },
+    {
+      "id": "togg-t10x-t10f",
+      "marka": "Togg",
+      "motor": "Tam elektrikli (T10X / T10F)",
+      "modeller": [
+        "T10X",
+        "T10F"
+      ],
+      "yag": {
+        "viskozite": "Motor yağı YOK (elektrikli motor)",
+        "onay": "Redüktör/şanzıman yağı yalnızca yetkili servis uygular",
+        "kapasite_litre": null
+      },
+      "kaynak": "togg.com.tr (togg.com.tr/t10f)",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-1.6-1zr-fe",
+      "marka": "Toyota",
+      "motor": "1.6 Benzinli (1ZR-FE / 1ZR-FAE Valvematic)",
+      "modeller": [
+        "Corolla"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "API SN / ILSAC GF-5",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "toyota_corolla",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-1.8-hybrid",
+      "marka": "Toyota",
+      "motor": "1.8 Hybrid (2ZR-FXE)",
+      "modeller": [
+        "Corolla"
+      ],
+      "yag": {
+        "viskozite": "0W-16 (alternatif 0W-20)",
+        "onay": "API SP / ILSAC GF-6",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "toyota_corolla_hybrid",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-1.5-hybrid-yaris",
+      "marka": "Toyota",
+      "motor": "1.5 Hybrid (M15A-FXE)",
+      "modeller": [
+        "Yaris"
+      ],
+      "yag": {
+        "viskozite": "0W-16 (alternatif 0W-20)",
+        "onay": "ACEA C5 / API SP",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "toyota_yaris_hybrid",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-hilux-2.4-diesel",
+      "marka": "Toyota",
+      "motor": "2.4 D-4D Dizel (2GD-FTV)",
+      "modeller": [
+        "Hilux"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "ACEA C2 / API SN",
+        "kapasite_litre": 7.5
+      },
+      "kaynak": "toyota_hilux",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-1.8-hybrid-c-hr",
+      "marka": "Toyota",
+      "motor": "1.8 Hybrid (2ZR-FXE)",
+      "modeller": [
+        "C-HR"
+      ],
+      "yag": {
+        "viskozite": "0W-16 (alternatif 0W-20)",
+        "onay": "API SP / ILSAC GF-6A",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "toyota_chr_hybrid",
+      "dogrulandi": true
+    },
+    {
+      "id": "honda-1.6-ivtec",
+      "marka": "Honda",
+      "motor": "1.6 i-VTEC Benzinli",
+      "modeller": [
+        "Civic"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (5W-20 alternatif)",
+        "onay": "API SN / ILSAC GF-5 veya üzeri",
+        "kapasite_litre": 3.7
+      },
+      "kaynak": "honda_civic",
+      "dogrulandi": true
+    },
+    {
+      "id": "suzuki-1.2-dualjet",
+      "marka": "Suzuki",
+      "motor": "1.2 DualJet (Z12B)",
+      "modeller": [
+        "Swift"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "API SP / ILSAC GF-6",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "suzuki_swift_dualjet",
+      "dogrulandi": true
+    },
+    {
+      "id": "suzuki-1.4-boosterjet",
+      "marka": "Suzuki",
+      "motor": "1.4 Boosterjet Turbo (K14C / K14D mHEV)",
+      "modeller": [
+        "Swift"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (K14C bazı pazarlarda 5W-30)",
+        "onay": "API SP",
+        "kapasite_litre": 3.7
+      },
+      "kaynak": "suzuki_swift_boosterjet",
+      "dogrulandi": false
+    },
+    {
+      "id": "nissan-1.0-igt",
+      "marka": "Nissan",
+      "motor": "1.0 IG-T Turbo (HR10DET)",
+      "modeller": [
+        "Micra"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "ACEA C3",
+        "kapasite_litre": 4.1
+      },
+      "kaynak": "nissan_micra",
+      "dogrulandi": true
+    },
+    {
+      "id": "nissan-1.3-digt",
+      "marka": "Nissan",
+      "motor": "1.3 DIG-T (HR13DDT)",
+      "modeller": [
+        "Qashqai"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (0W-20 ACEA C5 alternatif)",
+        "onay": "Nissan RN17 / ACEA C3",
+        "kapasite_litre": 5.4
+      },
+      "kaynak": "nissan_qashqai",
+      "dogrulandi": false
+    },
+    {
+      "id": "opel-astra-1.4-turbo",
+      "marka": "Opel",
+      "motor": "1.4 Turbo Benzinli (A14NET)",
+      "modeller": [
+        "Astra J"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "GM dexos2",
+        "kapasite_litre": 4.5
+      },
+      "kaynak": "ertanhaber_astra_j",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-astra-1.6-cdti",
+      "marka": "Opel",
+      "motor": "1.6 CDTI 136 bg (B16DTH)",
+      "modeller": [
+        "Astra J",
+        "Astra K"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "GM dexos2",
+        "kapasite_litre": 5.5
+      },
+      "kaynak": "opelim_astra_16cdti",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-corsa-1.2-1.4",
+      "marka": "Opel",
+      "motor": "1.2 / 1.4 Benzinli (A12XER/A14XER, B12XER/B14XER)",
+      "modeller": [
+        "Corsa D",
+        "Corsa E"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "GM dexos2",
+        "kapasite_litre": 4.0
+      },
+      "kaynak": "birimfiyatim_corsa",
+      "dogrulandi": false
+    },
+    {
+      "id": "opel-insignia-1.6-cdti",
+      "marka": "Opel",
+      "motor": "1.6 CDTI 136 bg (B16DTH)",
+      "modeller": [
+        "Insignia"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "GM dexos2 (ACEA C3)",
+        "kapasite_litre": 5.5
+      },
+      "kaynak": "insigniateam_16cdti",
+      "dogrulandi": true
+    },
+    {
+      "id": "peugeot-208-1.2-puretech",
+      "marka": "Peugeot",
+      "motor": "1.2 PureTech Turbo (EB2DT/DTS, 110/130 bg)",
+      "modeller": [
+        "208 II"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "PSA B71 2312 (ACEA C2)",
+        "kapasite_litre": 3.5
+      },
+      "kaynak": "brava_208_puretech",
+      "dogrulandi": true
+    },
+    {
+      "id": "peugeot-301-1.6-hdi",
+      "marka": "Peugeot",
+      "motor": "1.6 HDi 92 bg (DV6, 9HP/9HJ)",
+      "modeller": [
+        "301"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "PSA B71 2290 (ACEA C2)",
+        "kapasite_litre": 3.75
+      },
+      "kaynak": "liquimoly_301",
+      "dogrulandi": true
+    },
+    {
+      "id": "peugeot-3008-1.2-puretech",
+      "marka": "Peugeot",
+      "motor": "1.2 PureTech Turbo 130 bg (EB2ADTS)",
+      "modeller": [
+        "3008 II"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "PSA B71 2312 (ACEA C2)",
+        "kapasite_litre": 3.5
+      },
+      "kaynak": "oilselect_3008",
+      "dogrulandi": true
+    },
+    {
+      "id": "citroen-c3-1.2-puretech",
+      "marka": "Citroën",
+      "motor": "1.2 PureTech (EB2, 82/110 bg)",
+      "modeller": [
+        "C3 III"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "PSA B71 2312 (ACEA C2)",
+        "kapasite_litre": null
+      },
+      "kaynak": "oilselect_c3_puretech",
+      "dogrulandi": false
+    },
+    {
+      "id": "citroen-c4-lounge-1.6-thp",
+      "marka": "Citroën",
+      "motor": "1.6 THP 163 bg (EP6CDT)",
+      "modeller": [
+        "C4 Lounge"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "PSA B71 2312 (ACEA C2)",
+        "kapasite_litre": 4.25
+      },
+      "kaynak": "kasoil_c4lounge",
+      "dogrulandi": true
+    },
+    {
+      "id": "citroen-berlingo-1.5-bluehdi",
+      "marka": "Citroën",
+      "motor": "1.5 BlueHDi (DV5R)",
+      "modeller": [
+        "Berlingo III"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "PSA B71 2290 (ACEA C2)",
+        "kapasite_litre": 3.8
+      },
+      "kaynak": "oilselect_berlingo",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-ceed-1.6-crdi-u2",
+      "marka": "Kia",
+      "motor": "1.6 CRDi (U-II / D4FB, 2012-2018)",
+      "modeller": [
+        "Ceed (JD)"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (alternatif: 0W-30)",
+        "onay": "ACEA C2 / C3",
+        "kapasite_litre": 5.3
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-ceed-1.6-crdi-u3",
+      "marka": "Kia",
+      "motor": "1.6 CRDi (New U-III, 2019 sonrası CD)",
+      "modeller": [
+        "Ceed (CD)"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "ACEA C2 / C3 / C5",
+        "kapasite_litre": 4.4
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-sportage-1.6-tgdi",
+      "marka": "Kia",
+      "motor": "1.6 T-GDI (Gamma, 2016-2021)",
+      "modeller": [
+        "Sportage (QL)"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "ACEA A5",
+        "kapasite_litre": 4.0
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-sportage-2.0-crdi",
+      "marka": "Kia",
+      "motor": "2.0 CRDi (R / R MHEV, 2016-2021)",
+      "modeller": [
+        "Sportage (QL)"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "ACEA C2 / C3",
+        "kapasite_litre": 7.6
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-rio-1.25-petrol",
+      "marka": "Kia",
+      "motor": "1.25 Kappa benzinli (YB, 2017-2020)",
+      "modeller": [
+        "Rio (YB)"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "ACEA C2",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "mercedes-a-class-1.3-turbo-m282",
+      "marka": "Mercedes-Benz",
+      "motor": "1.3 turbo benzinli (M282, 2018 sonrası)",
+      "modeller": [
+        "A-Class (W177) A180/A200"
+      ],
+      "yag": {
+        "viskozite": "0W-20 / 5W-40 (kaynaklarda farklı)",
+        "onay": "MB 229.71 / MB 229.5",
+        "kapasite_litre": 5.5
+      },
+      "kaynak": "mercedes_m282",
+      "dogrulandi": false
+    },
+    {
+      "id": "mercedes-a-class-1.5d-om607",
+      "marka": "Mercedes-Benz",
+      "motor": "1.5 d (OM607, A180d, 2013-2018)",
+      "modeller": [
+        "A-Class (W176) A180d"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "MB 229.51, ACEA C3",
+        "kapasite_litre": 4.5
+      },
+      "kaynak": "mercedes_om607",
+      "dogrulandi": true
+    },
+    {
+      "id": "mercedes-c-class-1.6d-om651",
+      "marka": "Mercedes-Benz",
+      "motor": "1.6 d (OM651, C180d/C200d, 2015-2018)",
+      "modeller": [
+        "C-Class (W205) C200d"
+      ],
+      "yag": {
+        "viskozite": "5W-30 / 5W-40",
+        "onay": "MB 229.51 / MB 229.52",
+        "kapasite_litre": 6.0
+      },
+      "kaynak": "mercedes_c200d",
+      "dogrulandi": true
+    },
+    {
+      "id": "mercedes-c-class-2.0-petrol-m274",
+      "marka": "Mercedes-Benz",
+      "motor": "2.0 benzinli (M274.920, 2014-2020)",
+      "modeller": [
+        "C-Class (W205) C200"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "MB 229.5",
+        "kapasite_litre": 7.0
+      },
+      "kaynak": "mercedes_c200_m274",
+      "dogrulandi": false
+    },
+    {
+      "id": "mercedes-vito-114cdi-om651",
+      "marka": "Mercedes-Benz",
+      "motor": "2.1 CDI (OM651.950, 114 CDI, 2014+)",
+      "modeller": [
+        "Vito (W447)"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "MB 229.51 / MB 229.52",
+        "kapasite_litre": null
+      },
+      "kaynak": "mercedes_vito_w447",
+      "dogrulandi": false
+    },
+    {
+      "id": "bmw-116d-f40-b37",
+      "marka": "BMW",
+      "motor": "1.5 dizel (B37, 116d, 2019+ F40)",
+      "modeller": [
+        "1 Serisi (F40) 116d"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (soğuk iklimde 0W-30)",
+        "onay": "BMW Longlife-04, ACEA C3",
+        "kapasite_litre": 4.4
+      },
+      "kaynak": "bmw_116d_f40",
+      "dogrulandi": true
+    },
+    {
+      "id": "bmw-118i-f40-b38",
+      "marka": "BMW",
+      "motor": "1.5 turbo benzinli (B38A15M1, 118i, 2019+ F40)",
+      "modeller": [
+        "1 Serisi (F40) 118i"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "BMW LL-17 FE+, ACEA C5",
+        "kapasite_litre": 4.25
+      },
+      "kaynak": "bmw_118i_f40",
+      "dogrulandi": true
+    },
+    {
+      "id": "bmw-318d-f30-b47",
+      "marka": "BMW",
+      "motor": "2.0 dizel (B47D20, 318d, 2015-2019)",
+      "modeller": [
+        "3 Serisi (F30/F31) 318d"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (alternatif: 0W-30)",
+        "onay": "BMW Longlife-04, ACEA C3",
+        "kapasite_litre": 5.5
+      },
+      "kaynak": "bmw_b47",
+      "dogrulandi": true
+    },
+    {
+      "id": "bmw-320i-b48",
+      "marka": "BMW",
+      "motor": "2.0 turbo benzinli (B48, 320i, 2015+)",
+      "modeller": [
+        "3 Serisi (F30/F31) 320i"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "BMW LL-17 FE+",
+        "kapasite_litre": null
+      },
+      "kaynak": "bmw_3serisi_otocuyuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-transit-2.2-tdci",
+      "marka": "Ford",
+      "motor": "2.2 TDCi Duratorq (FWD, 2006-2014)",
+      "modeller": [
+        "Transit"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Ford WSS-M2C913-C/D",
+        "kapasite_litre": 6.5
+      },
+      "kaynak": "ford_transit_aracarizasi",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-transit-2.4-tdci",
+      "marka": "Ford",
+      "motor": "2.4 TDCi (2006-2011)",
+      "modeller": [
+        "Transit"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "—",
+        "kapasite_litre": 6.86
+      },
+      "kaynak": "ford_transit_aracarizasi",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-transit-2.0-ecoblue",
+      "marka": "Ford",
+      "motor": "2.0 EcoBlue (2016+)",
+      "modeller": [
+        "Transit"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "Ford WSS-M2C950-A (ACEA C2)",
+        "kapasite_litre": 9.1
+      },
+      "kaynak": "ford_transit_ecoblue",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-transit-custom-2.0-ecoblue",
+      "marka": "Ford",
+      "motor": "2.0 EcoBlue TDCi (2016+)",
+      "modeller": [
+        "Transit Custom"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "Ford WSS-M2C950-A (ACEA C2)",
+        "kapasite_litre": 9.1
+      },
+      "kaynak": "ford_transit_custom_aracarizasi",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-transit-custom-2.2-tdci",
+      "marka": "Ford",
+      "motor": "2.2 Duratorq TDCi (2012-2016)",
+      "modeller": [
+        "Transit Custom"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Ford WSS-M2C913-D",
+        "kapasite_litre": 6.5
+      },
+      "kaynak": "ford_transit_custom_aracarizasi",
+      "dogrulandi": true
+    },
+    {
+      "id": "vw-transporter-2.0-tdi",
+      "marka": "Volkswagen",
+      "motor": "2.0 TDI (T5/T6)",
+      "modeller": [
+        "Transporter",
+        "Caravelle"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "VW 507.00 (ACEA C3)",
+        "kapasite_litre": 6.0
+      },
+      "kaynak": "vw_transporter_t6",
+      "dogrulandi": false
+    },
+    {
+      "id": "vw-crafter-2.0-tdi",
+      "marka": "Volkswagen",
+      "motor": "2.0 TDI (2017+, 103-130 kW)",
+      "modeller": [
+        "Crafter"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "VW 507.00",
+        "kapasite_litre": 7.4
+      },
+      "kaynak": "vw_crafter_konsey",
+      "dogrulandi": true
+    },
+    {
+      "id": "renault-kangoo-1.5-dci",
+      "marka": "Renault",
+      "motor": "1.5 dCi (K9K, 90/110 HP, 2013-2019)",
+      "modeller": [
+        "Kangoo",
+        "Kangoo II"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Renault RN0720 (ACEA C4)",
+        "kapasite_litre": 4.8
+      },
+      "kaynak": "renault_kangoo_konsey",
+      "dogrulandi": true
+    },
+    {
+      "id": "renault-master-2.3-dci",
+      "marka": "Renault",
+      "motor": "2.3 dCi (M9T, Master 3)",
+      "modeller": [
+        "Master",
+        "Master III"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Renault RN0720 (ACEA C4)",
+        "kapasite_litre": 8.5
+      },
+      "kaynak": "renault_master_kapasite",
+      "dogrulandi": true
+    },
+    {
+      "id": "mercedes-sprinter-2.1-cdi",
+      "marka": "Mercedes-Benz",
+      "motor": "2.1 CDI (OM651, 211/213/214/314/316 CDI)",
+      "modeller": [
+        "Sprinter W906",
+        "Sprinter VS30"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "MB 229.51 / MB 229.52",
+        "kapasite_litre": 11.5
+      },
+      "kaynak": "mercedes_sprinter_om651",
+      "dogrulandi": true
+    },
+    {
+      "id": "mercedes-sprinter-3.0-cdi",
+      "marka": "Mercedes-Benz",
+      "motor": "3.0 V6 CDI (OM642, 318/319/419/519 CDI)",
+      "modeller": [
+        "Sprinter W906",
+        "Sprinter VS30"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "MB 229.51 / MB 229.52 (DPF'li: 229.31 / 228.51)",
+        "kapasite_litre": 12.5
+      },
+      "kaynak": "mercedes_sprinter_om642",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-doblo-1.6-multijet-doblo",
+      "marka": "Fiat",
+      "motor": "1.6 MultiJet (105 HP, 66 kW, 2010-2016)",
+      "modeller": [
+        "Doblo",
+        "Doblo Cargo"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "—",
+        "kapasite_litre": 4.9
+      },
+      "kaynak": "fiat_doblo_teamdoblo",
+      "dogrulandi": false
+    }
+  ]
+}

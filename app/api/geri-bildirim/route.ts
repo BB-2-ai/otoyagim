@@ -82,7 +82,7 @@ export async function POST(request: Request) {
 export async function GET() {
   try {
     const yanit = await fetch(
-      `https://api.github.com/repos/${REPO}/issues?labels=geri-bildirim&state=all&per_page=6&sort=created&direction=desc`,
+      `https://api.github.com/repos/${REPO}/issues?labels=geri-bildirim&state=all&per_page=5&sort=created&direction=desc`,
       {
         headers: { Accept: "application/vnd.github+json" },
         next: { revalidate: 120 },

@@ -1,8 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import Sayaclar from "@/components/Sayaclar";
 
 export const metadata: Metadata = {
-  title: "DoğruYağ — Oto motor yağı rehberi",
+  title: "OtoYağım — Oto motor yağı rehberi",
   description:
     "Aracınızın markasını, modelini ve motorunu seçin; doğru yağ, viskozite, kapasite ve bakım bilgisine anında ulaşın. 3.228 araç, 21 marka.",
   keywords: [
@@ -14,9 +15,9 @@ export const metadata: Metadata = {
     "araba motor yağı",
   ],
   openGraph: {
-    title: "DoğruYağ — Arabanıza hangi yağ gidiyor?",
+    title: "OtoYağım — Oto motor yağı rehberi",
     description:
-      "3.228 araç, 21 marka: marka-model-motor seçin, hangi yağ, kaç litre ve bakım aralığı anında gelsin.",
+      "3.228 araç, 21 marka: marka-model-motor seçin, doğru yağ ve bakım bilgisi anında gelsin.",
     type: "website",
     locale: "tr_TR",
     images: ["/hero-araba.jpg"],
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
 const SITE_JSONLD = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "DoğruYağ",
+  name: "OtoYağım",
   alternateName: "Oto motor yağı rehberi",
   description:
     "Araç marka, model ve motoruna göre doğru motor yağı, viskozite, kapasite ve bakım aralığı rehberi. 3.228 araç, 21 marka.",
@@ -69,7 +70,7 @@ export default function RootLayout({
                 />
               </svg>
               <span className="text-[13px] font-black uppercase tracking-[0.18em] text-[var(--color-ink)] leading-tight">
-                Doğru<span className="text-[var(--color-gold)]">Yağ</span>
+                Oto<span className="text-[var(--color-gold)]">Yağım</span>
               </span>
             </div>
             <span className="label-caps hidden sm:block">
@@ -94,15 +95,15 @@ export default function RootLayout({
             aria-hidden="true"
           />
           <div className="relative max-w-5xl mx-auto px-4 pt-16 pb-20 sm:pt-24 sm:pb-28">
-            <p className="label-caps !text-[var(--color-gold)] mb-3">
-              Oto motor yağı rehberi &middot; 3.228 araç &middot; 21 marka
-            </p>
+            <Sayaclar />
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white max-w-xl leading-[1.08] [overflow-wrap:anywhere]">
-              Arabanıza hangi yağ gidiyor?
+              Doğru yağ,
+              <br />
+              iki tıklamada.
             </h1>
             <p className="mt-4 text-sm sm:text-base text-[var(--color-ink-2)] max-w-md">
-              Marka, model, motoru seçin — hangi yağ, kaç litre ve bakım
-              aralığı anında karşınızda.
+              Marka, model, motor — gerisi hazır. Viskozite, kapasite ve bakım
+              aralıkları tek ekranda.
             </p>
           </div>
         </section>
@@ -120,7 +121,7 @@ export default function RootLayout({
               ve teknik servis tavsiyelerini referans alın.
             </p>
             <p className="mt-1">
-              DoğruYağ &copy; {new Date().getFullYear()}
+              OtoYağım &copy; {new Date().getFullYear()}
             </p>
           </div>
         </footer>

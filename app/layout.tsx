@@ -123,7 +123,7 @@ export default function RootLayout({
               </a>
             </p>
             <p className="mt-1">
-              OtoYağım &copy; {new Date().getFullYear()} — <strong className="text-[var(--color-ink-2)]">Banu Baki</strong> tarafından bu stüdyoda yapıldı.
+              OtoYağım &copy; {new Date().getFullYear()} — <strong className="text-[var(--color-ink-2)]">Banu Baki</strong> tarafından <strong className="text-[var(--color-ink-2)]">B&amp;B Studio</strong>'da yapıldı.
             </p>
           </div>
         </footer>

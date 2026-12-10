@@ -70,7 +70,7 @@ export default function GorusKutusu() {
       <div className="gold-rule w-8 mb-3" aria-hidden="true" />
       <h2 className="label-caps mb-1">Görüş Bildir</h2>
       <p className="text-sm text-[var(--color-ink-2)] mb-4">
-        Ne eksik, ne olsun? Görüşünüz bize kayıtlı ulaşır.
+        Eksik gördüğünüz veya eklenmesini istediğiniz bilgiyi yazın. Notunuz ekibimize ulaşır.
       </p>
 
       {durum === "gonderildi" ? (

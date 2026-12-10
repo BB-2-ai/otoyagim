@@ -96,14 +96,11 @@ export default function RootLayout({
           />
           <div className="relative max-w-5xl mx-auto px-4 pt-16 pb-20 sm:pt-24 sm:pb-28">
             <Sayaclar />
-            <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white max-w-xl leading-[1.08] [overflow-wrap:anywhere]">
-              Doğru yağ,
-              <br />
-              iki tıklamada.
+            <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white leading-[1.05] [overflow-wrap:anywhere]">
+              Oto<span className="text-[var(--color-gold)]">Yağım</span>
             </h1>
             <p className="mt-4 text-sm sm:text-base text-[var(--color-ink-2)] max-w-md">
-              Marka, model, motor — gerisi hazır. Viskozite, kapasite ve bakım
-              aralıkları tek ekranda.
+              Doğru yağ, iki tıklamada. Marka, model, motor — gerisi hazır.
             </p>
           </div>
         </section>

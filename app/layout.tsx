@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     "araba motor yağı",
   ],
   openGraph: {
-    title: "DoğruYağ — Doğru yağ, iki tıklamada",
+    title: "DoğruYağ — Arabanıza hangi yağ gidiyor?",
     description:
-      "3.228 araç, 21 marka: marka-model-motor seçin, doğru yağ ve bakım bilgisi anında gelsin.",
+      "3.228 araç, 21 marka: marka-model-motor seçin, hangi yağ, kaç litre ve bakım aralığı anında gelsin.",
     type: "website",
     locale: "tr_TR",
     images: ["/hero-araba.jpg"],
@@ -98,13 +98,11 @@ export default function RootLayout({
               Oto motor yağı rehberi &middot; 3.228 araç &middot; 21 marka
             </p>
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white max-w-xl leading-[1.08] [overflow-wrap:anywhere]">
-              Doğru yağ,
-              <br />
-              iki tıklamada.
+              Arabanıza hangi yağ gidiyor?
             </h1>
             <p className="mt-4 text-sm sm:text-base text-[var(--color-ink-2)] max-w-md">
-              Marka, model, motor — gerisi hazır. Viskozite, kapasite ve bakım
-              aralıkları tek ekranda.
+              Marka, model, motoru seçin — hangi yağ, kaç litre ve bakım
+              aralığı anında karşınızda.
             </p>
           </div>
         </section>

@@ -4,7 +4,34 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "DoğruYağ — Oto motor yağı rehberi",
   description:
-    "Aracınızın markasını, modelini ve motorunu seçin; doğru yağ, viskozite, kapasite ve bakım bilgisine anında ulaşın.",
+    "Aracınızın markasını, modelini ve motorunu seçin; doğru yağ, viskozite, kapasite ve bakım bilgisine anında ulaşın. 3.228 araç, 21 marka.",
+  keywords: [
+    "oto motor yağı",
+    "araç yağı rehberi",
+    "viskozite",
+    "yağ kapasitesi",
+    "5W-30",
+    "araba motor yağı",
+  ],
+  openGraph: {
+    title: "DoğruYağ — Doğru yağ, iki tıklamada",
+    description:
+      "3.228 araç, 21 marka: marka-model-motor seçin, doğru yağ ve bakım bilgisi anında gelsin.",
+    type: "website",
+    locale: "tr_TR",
+    images: ["/hero-araba.jpg"],
+  },
+};
+
+const SITE_JSONLD = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "DoğruYağ",
+  alternateName: "Oto motor yağı rehberi",
+  description:
+    "Araç marka, model ve motoruna göre doğru motor yağı, viskozite, kapasite ve bakım aralığı rehberi. 3.228 araç, 21 marka.",
+  inLanguage: "tr",
+  about: { "@type": "Thing", name: "Oto motor yağı" },
 };
 
 export const viewport: Viewport = {
@@ -20,6 +47,10 @@ export default function RootLayout({
   return (
     <html lang="tr">
       <body className="min-h-screen">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(SITE_JSONLD) }}
+        />
         {/* Header — koyu cam */}
         <header className="sticky top-0 z-40 border-b border-[var(--color-rule)] bg-[rgba(10,11,13,0.72)] backdrop-blur-md">
           <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">

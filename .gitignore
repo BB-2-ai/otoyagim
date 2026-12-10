@@ -5,3 +5,6 @@ build/
 *.tsbuildinfo
 .vercel/
 .env*
+
+.vercel
+.env*

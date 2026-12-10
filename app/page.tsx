@@ -13,6 +13,7 @@ import type { SearchResult } from "@/lib/types";
 import VehicleKart from "@/components/VehicleKart";
 import TrKart from "@/components/TrKart";
 import TrFilo from "@/components/TrFilo";
+import GorusKutusu from "@/components/GorusKutusu";
 
 export default function Home() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -84,7 +85,7 @@ export default function Home() {
             onFocus={() => setShowSearchResults(true)}
             onBlur={handleSearchBlur}
             placeholder="Araç veya motor kodu ara... (örn: Golf, 5W-30, CRBC)"
-            className="w-full pl-11 pr-4 py-4 rounded-2xl glass text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)]"
+            className="w-full pl-11 pr-4 py-4 rounded-2xl glass input-lit text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none"
           />
         </div>
 
@@ -232,6 +233,9 @@ export default function Home() {
           </p>
         </div>
       )}
+
+      {/* Görüş Bildir — sayfa altı */}
+      <GorusKutusu />
     </div>
   );
 }

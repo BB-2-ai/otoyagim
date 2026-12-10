@@ -1,6 +1,6 @@
 # PROGRESS — YBS (Yağ Bilgi Sistemi)
 
-> **Aktif Adım:** 3 numara — arayüz modernleştirme KODLANDI (2026-12-10: koyu grafit + altın tema, gerçek araba fotoğraflı hero, cam panel kartlar; sayfa 200, foto 200). Banu onayı alındı (2026-12-10 'harika'). Ada netliği eklendi: hero etiketi 'Oto motor yağı rehberi', sekme başlığı güncellendi.
+> **Aktif Adım:** YAYINDA (2026-12-10: GitHub BB-2-ai/dogruyag + https://dogruyag.vercel.app). Marka adı DoğruYağ. Sıradaki: 2b veri genişletme. 3 numara — arayüz modernleştirme KODLANDI (2026-12-10: koyu grafit + altın tema, gerçek araba fotoğraflı hero, cam panel kartlar; sayfa 200, foto 200). Banu onayı alındı (2026-12-10 'harika'). Ada netliği eklendi: hero etiketi 'Oto motor yağı rehberi', sekme başlığı güncellendi.
 
 ## Amaç
 Araç → model → tavsiye edilen yağ. Kapsam (Banu, 2026-12-09): site yalnız bununla ilgilenir; sanayi, yağ ürünü, fiyat yok. Genişleme = daha fazla araç ve modelin yağ verisi.

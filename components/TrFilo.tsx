@@ -33,7 +33,7 @@ export default function TrFilo() {
           value={arama}
           onChange={(e) => setArama(e.target.value)}
           placeholder="Marka, motor veya model ara... (örn: Clio, TDI, Fiat)"
-          className="w-full sm:w-72 px-3 py-2 rounded-xl bg-white/[0.04] border border-[var(--color-rule)] text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)] transition-colors duration-150"
+          className="w-full sm:w-72 px-3 py-2 rounded-xl glass input-lit text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none"
         />
       </div>
 

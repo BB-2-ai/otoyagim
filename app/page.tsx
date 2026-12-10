@@ -14,6 +14,15 @@ import VehicleKart from "@/components/VehicleKart";
 import TrKart from "@/components/TrKart";
 import TrFilo from "@/components/TrFilo";
 import GorusKutusu from "@/components/GorusKutusu";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+
+const YOK = "__none";
 
 export default function Home() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -158,59 +167,77 @@ export default function Home() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <div>
                 <label className="label-caps block mb-1.5">Marka</label>
-                <select
-                  value={marka}
-                  onChange={(e) => {
-                    setMarka(e.target.value);
+                <Select
+                  value={marka || YOK}
+                  onValueChange={(v) => {
+                    setMarka(v === YOK ? "" : v);
                     setModel("");
                     setMotorId("");
                   }}
-                  className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)]"
                 >
-                  <option value="">— Seçin —</option>
-                  {markas.map((m) => (
-                    <option key={m} value={m}>
-                      {m}
-                    </option>
-                  ))}
-                </select>
+                  <SelectTrigger className="w-full h-auto min-h-[42px] py-2.5 glass text-[var(--color-ink)] text-sm focus:ring-[rgba(245,166,35,0.5)] focus:ring-1 border-[var(--color-rule-strong)]">
+                    <SelectValue placeholder="— Seçin —" />
+                  </SelectTrigger>
+                  <SelectContent className="!bg-[rgba(23,27,33,0.98)] border-[var(--color-rule-strong)] text-[var(--color-ink)]">
+                    <SelectItem value={YOK} className="text-[var(--color-ink-3)]">
+                      — Seçin —
+                    </SelectItem>
+                    {markas.map((m) => (
+                      <SelectItem key={m} value={m}>
+                        {m}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
               </div>
 
               <div>
                 <label className="label-caps block mb-1.5">Model</label>
-                <select
-                  value={model}
-                  onChange={(e) => {
-                    setModel(e.target.value);
+                <Select
+                  value={model || YOK}
+                  onValueChange={(v) => {
+                    setModel(v === YOK ? "" : v);
                     setMotorId("");
                   }}
                   disabled={!marka}
-                  className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)] disabled:opacity-40 disabled:cursor-not-allowed"
                 >
-                  <option value="">— Seçin —</option>
-                  {models.map((m) => (
-                    <option key={m} value={m}>
-                      {m}
-                    </option>
-                  ))}
-                </select>
+                  <SelectTrigger className="w-full h-auto min-h-[42px] py-2.5 glass text-[var(--color-ink)] text-sm focus:ring-[rgba(245,166,35,0.5)] focus:ring-1 border-[var(--color-rule-strong)] disabled:opacity-40">
+                    <SelectValue placeholder="— Seçin —" />
+                  </SelectTrigger>
+                  <SelectContent className="!bg-[rgba(23,27,33,0.98)] border-[var(--color-rule-strong)] text-[var(--color-ink)]">
+                    <SelectItem value={YOK} className="text-[var(--color-ink-3)]">
+                      — Seçin —
+                    </SelectItem>
+                    {models.map((m) => (
+                      <SelectItem key={m} value={m}>
+                        {m}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
               </div>
 
               <div>
                 <label className="label-caps block mb-1.5">Motor / Yıl</label>
-                <select
-                  value={motorId}
-                  onChange={(e) => setMotorId(e.target.value)}
+                <Select
+                  value={motorId || YOK}
+                  onValueChange={(v) => setMotorId(v === YOK ? "" : v)}
                   disabled={!model}
-                  className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)] disabled:opacity-40 disabled:cursor-not-allowed"
                 >
-                  <option value="">— Seçin —</option>
-                  {motors.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      {m.label}
-                    </option>
-                  ))}
-                </select>
+                  <SelectTrigger className="w-full h-auto min-h-[42px] py-2.5 glass text-[var(--color-ink)] text-sm focus:ring-[rgba(245,166,35,0.5)] focus:ring-1 border-[var(--color-rule-strong)] disabled:opacity-40">
+                    <SelectValue placeholder="— Seçin —" />
+                  </SelectTrigger>
+                  <SelectContent className="!bg-[rgba(23,27,33,0.98)] border-[var(--color-rule-strong)] text-[var(--color-ink)]">
+                    <SelectItem value={YOK} className="text-[var(--color-ink-3)]">
+                      — Seçin —
+                    </SelectItem>
+                    {motors.map((m) => (
+                      <SelectItem key={m.id} value={m.id}>
+                        {m.label}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
               </div>
             </div>
           </div>

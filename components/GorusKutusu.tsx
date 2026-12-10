@@ -1,6 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { Textarea } from "@/components/ui/textarea";
+import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
 
 type Durum = "bos" | "gonderiliyor" | "gonderildi" | "hata";
 
@@ -79,23 +82,23 @@ export default function GorusKutusu() {
         </div>
       ) : (
         <form onSubmit={gonder} className="space-y-3">
-          <textarea
+          <Textarea
             value={mesaj}
             onChange={(e) => setMesaj(e.target.value)}
             rows={3}
             maxLength={2000}
             placeholder="Görüşünüzü yazın..."
             aria-label="Görüşünüz"
-            className="w-full px-3 py-2.5 rounded-xl bg-white/[0.04] border border-[var(--color-rule-strong)] text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.6)] transition-colors duration-150 resize-none"
+            className="bg-white/[0.04] border-[var(--color-rule-strong)] text-[var(--color-ink)] placeholder:text-[var(--color-ink-3)] focus-visible:ring-[rgba(245,166,35,0.6)] resize-none"
           />
           <div className="space-y-2">
-            <input
+            <Input
               type="text"
               value={iletisim}
               onChange={(e) => setIletisim(e.target.value)}
               placeholder="İletişim (isteğe bağlı)"
               aria-label="İletişim bilgisi (isteğe bağlı)"
-              className="w-full px-3 py-2 rounded-xl bg-white/[0.04] border border-[var(--color-rule-strong)] text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.6)] transition-colors duration-150"
+              className="h-9 bg-white/[0.04] border-[var(--color-rule-strong)] text-[var(--color-ink)] placeholder:text-[var(--color-ink-3)] focus-visible:ring-[rgba(245,166,35,0.6)]"
             />
             <input
               type="text"
@@ -106,13 +109,13 @@ export default function GorusKutusu() {
               aria-hidden="true"
               className="hidden"
             />
-            <button
+            <Button
               type="submit"
               disabled={durum === "gonderiliyor"}
-              className="w-full px-5 py-2 rounded-xl bg-[var(--color-gold)] text-[#0A0B0D] font-bold text-sm hover:bg-[#FFB733] active:translate-y-px transition-colors duration-150 disabled:opacity-50 disabled:cursor-wait focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-gold)]"
+              className="w-full bg-[var(--color-gold)] text-[#0A0B0D] font-bold hover:bg-[#FFB733] focus-visible:ring-[rgba(245,166,35,0.8)] disabled:cursor-wait"
             >
               {durum === "gonderiliyor" ? "Gönderiliyor..." : "Gönder"}
-            </button>
+            </Button>
           </div>
           {durum === "hata" && (
             <p role="alert" className="text-xs text-[var(--color-danger)]">

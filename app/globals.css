@@ -8,6 +8,26 @@
  * Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 */
 
 :root {
+  /* shadcn/ui semantik degiskenler — OtoYağim grafit + altin temasina bagli */
+  --background: 240 12% 4%;
+  --foreground: 210 22% 96%;
+  --card: 222 14% 7%;
+  --card-foreground: 210 22% 96%;
+  --popover: 222 14% 7%;
+  --popover-foreground: 210 22% 96%;
+  --primary: 39 91% 55%;
+  --primary-foreground: 240 12% 4%;
+  --secondary: 222 14% 12%;
+  --secondary-foreground: 210 22% 96%;
+  --muted: 222 13% 12%;
+  --muted-foreground: 215 16% 66%;
+  --accent: 39 91% 55%;
+  --accent-foreground: 240 12% 4%;
+  --border: 220 13% 16%;
+  --input: 220 13% 20%;
+  --ring: 39 91% 55%;
+  --radius: 0.75rem;
+
   /* Zemin — koyu grafit merdiveni */
   --color-bg: #0A0B0D;
   --color-bg-2: #171B21;

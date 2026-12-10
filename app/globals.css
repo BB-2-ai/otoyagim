@@ -76,26 +76,26 @@ body {
   height: 1px;
 }
 
-/* Arama kutuları: zeminden güçlü alttan ışıklandırma */
+/* Arama kutuları: zeminden ayrışan ılımlı alttan ışıklandırma */
 .input-lit {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.05));
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.035));
+  border: 1px solid rgba(255, 255, 255, 0.2);
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.12) inset,
-    0 18px 44px -12px rgba(245, 166, 35, 0.9),
-    0 6px 18px -6px rgba(245, 166, 35, 0.5),
+    0 1px 0 rgba(255, 255, 255, 0.09) inset,
+    0 9px 22px -8px rgba(245, 166, 35, 0.45),
+    0 3px 9px -3px rgba(245, 166, 35, 0.25),
     0 2px 10px -4px rgba(0, 0, 0, 0.6);
   transition: box-shadow var(--dur-normal) var(--ease), border-color var(--dur-normal) var(--ease);
 }
 .input-lit:hover {
-  border-color: rgba(245, 166, 35, 0.65);
+  border-color: rgba(245, 166, 35, 0.5);
 }
 .input-lit:focus {
-  border-color: var(--color-gold);
+  border-color: rgba(245, 166, 35, 0.7);
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.12) inset,
-    0 22px 52px -12px rgba(245, 166, 35, 1),
-    0 8px 22px -6px rgba(245, 166, 35, 0.65),
+    0 1px 0 rgba(255, 255, 255, 0.09) inset,
+    0 11px 26px -8px rgba(245, 166, 35, 0.55),
+    0 4px 11px -3px rgba(245, 166, 35, 0.3),
     0 2px 10px -4px rgba(0, 0, 0, 0.6);
 }
 

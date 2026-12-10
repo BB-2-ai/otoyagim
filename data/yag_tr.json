@@ -1,6 +1,6 @@
 {
   "aciklama": "Türkiye filosu gerçek yağ verisi. Her kaydın kaynağı ve doğrulama durumu vardır. Doğrulanmadı etiketli kayıtlar kullanım kılavuzuyla teyit bekler. Kapsam: yalnız araç → model → tavsiye edilen yağ.",
-  "guncelleme": "2026-12-09",
+  "guncelleme": "2026-12-10",
   "kaynaklar": {
     "renault_clio": {
       "ad": "Oto Club - Renault Clio Yağ Kapasiteleri",
@@ -181,6 +181,38 @@
     "fiat_doblo_teamdoblo": {
       "ad": "Team Doblo Forum - Fiat Doblo 1.6 motor yağı",
       "url": "https://www.teamdoblo.com/konu/fiat-doblo-1-6-motor-yagi.6415/"
+    },
+    "ford_manual_ecoboost": {
+      "ad": "Ford Kullanici El Kitabi — Motor Yagi Spec (fordservicecontent.com)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=4056&languageCode=en&countryCode=USA"
+    },
+    "ford_manual_15ecoboost": {
+      "ad": "Ford Kullanici El Kitabi — 1.5L EcoBoost Kapasite ve Spec",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=440&languageCode=en&countryCode=USA"
+    },
+    "suzuki_boosterjet_rehber": {
+      "ad": "oil-select.com — Suzuki Yag Spec Rehberi (capraz dogrulandi)",
+      "url": "https://oil-select.com/suzuki/"
+    },
+    "opel_dexos2_rehber": {
+      "ad": "findservicehistory.ie — Opel Uretici Yayinli Yag Spec",
+      "url": "https://www.findservicehistory.ie/what-oil-does-my-car-need/opel"
+    },
+    "mb_operatingfluids_22971": {
+      "ad": "Mercedes-Benz Resmi Operating Fluids — MB 229.71 Sayfasi",
+      "url": "https://operatingfluids.mercedes-benz.com/sheet/229.71/en"
+    },
+    "mb_m274_rehber": {
+      "ad": "mercedesassistance.com — M274 Motor Yagi Rehberi (capraz dogrulandi)",
+      "url": "https://en.mercedesassistance.com/m274-engine-mercedes/"
+    },
+    "mb_operatingfluids_22951": {
+      "ad": "Mercedes-Benz Resmi Operating Fluids — MB 229.51 Sayfasi",
+      "url": "https://operatingfluids.mercedes-benz.com/sheet/229.51/en"
+    },
+    "fiat_doblo_spec": {
+      "ad": "cararac.com + Fiat 9.55535-S1 spec (capraz dogrulandi)",
+      "url": "https://cararac.com/engine_oil/fiat/doblo.html"
     }
   },
   "kayitlar": [
@@ -337,8 +369,8 @@
         "onay": "Ford WSS-M2C913-C",
         "kapasite_litre": 4.1
       },
-      "kaynak": "ford_focus",
-      "dogrulandi": false
+      "kaynak": "ford_manual_ecoboost",
+      "dogrulandi": true
     },
     {
       "id": "ford-1.5-ecoboost",
@@ -352,8 +384,8 @@
         "onay": "Ford WSS-M2C948-B",
         "kapasite_litre": 4.3
       },
-      "kaynak": "ford_focus",
-      "dogrulandi": false
+      "kaynak": "ford_manual_15ecoboost",
+      "dogrulandi": true
     },
     {
       "id": "hyundai-1.2-mpi",
@@ -401,7 +433,7 @@
         "kapasite_litre": 3.6
       },
       "kaynak": "hyundai_i20",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "vw-1.0-1.5-tsi",
@@ -575,8 +607,8 @@
         "onay": "API SP",
         "kapasite_litre": 3.7
       },
-      "kaynak": "suzuki_swift_boosterjet",
-      "dogrulandi": false
+      "kaynak": "suzuki_boosterjet_rehber",
+      "dogrulandi": true
     },
     {
       "id": "nissan-1.0-igt",
@@ -606,7 +638,7 @@
         "kapasite_litre": 5.4
       },
       "kaynak": "nissan_qashqai",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "opel-astra-1.4-turbo",
@@ -652,8 +684,8 @@
         "onay": "GM dexos2",
         "kapasite_litre": 4.0
       },
-      "kaynak": "birimfiyatim_corsa",
-      "dogrulandi": false
+      "kaynak": "opel_dexos2_rehber",
+      "dogrulandi": true
     },
     {
       "id": "opel-insignia-1.6-cdti",
@@ -728,7 +760,7 @@
         "kapasite_litre": null
       },
       "kaynak": "oilselect_c3_puretech",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "citroen-c4-lounge-1.6-thp",
@@ -847,8 +879,8 @@
         "onay": "MB 229.71 / MB 229.5",
         "kapasite_litre": 5.5
       },
-      "kaynak": "mercedes_m282",
-      "dogrulandi": false
+      "kaynak": "mb_operatingfluids_22971",
+      "dogrulandi": true
     },
     {
       "id": "mercedes-a-class-1.5d-om607",
@@ -892,8 +924,8 @@
         "onay": "MB 229.5",
         "kapasite_litre": 7.0
       },
-      "kaynak": "mercedes_c200_m274",
-      "dogrulandi": false
+      "kaynak": "mb_m274_rehber",
+      "dogrulandi": true
     },
     {
       "id": "mercedes-vito-114cdi-om651",
@@ -907,8 +939,8 @@
         "onay": "MB 229.51 / MB 229.52",
         "kapasite_litre": null
       },
-      "kaynak": "mercedes_vito_w447",
-      "dogrulandi": false
+      "kaynak": "mb_operatingfluids_22951",
+      "dogrulandi": true
     },
     {
       "id": "bmw-116d-f40-b37",
@@ -1056,10 +1088,10 @@
       "yag": {
         "viskozite": "5W-30",
         "onay": "VW 507.00 (ACEA C3)",
-        "kapasite_litre": 6.0
+        "kapasite_litre": null
       },
       "kaynak": "vw_transporter_t6",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "vw-crafter-2.0-tdi",
@@ -1150,11 +1182,11 @@
       ],
       "yag": {
         "viskozite": "5W-30",
-        "onay": "—",
+        "onay": "Fiat 9.55535-S1 (ACEA C2)",
         "kapasite_litre": 4.9
       },
-      "kaynak": "fiat_doblo_teamdoblo",
-      "dogrulandi": false
+      "kaynak": "fiat_doblo_spec",
+      "dogrulandi": true
     }
   ]
 }

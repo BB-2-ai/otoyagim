@@ -114,8 +114,13 @@ export default function RootLayout({
         <footer className="mt-12 border-t border-[var(--color-rule)]">
           <div className="max-w-5xl mx-auto px-4 py-6 text-center text-xs text-[var(--color-ink-3)]">
             <p>
-              Bu sitedeki veriler <strong className="text-[var(--color-ink-2)]">örnek amaçlıdır</strong>; resmi üretici dokümanlarını
-              ve teknik servis tavsiyelerini referans alın.
+              Veriler <strong className="text-[var(--color-ink-2)]">üretici dokümanları ve servis kaynaklarından doğrulanmıştır</strong>;
+              işlem öncesi yine de aracınızın resmi kullanım kılavuzunu kontrol edin.
+            </p>
+            <p className="mt-1">
+              <a href="mailto:bb.studio.909@gmail.com" className="hover:text-[var(--color-gold)] underline decoration-dotted underline-offset-4">
+                bb.studio.909@gmail.com
+              </a>
             </p>
             <p className="mt-1">
               OtoYağım &copy; {new Date().getFullYear()}

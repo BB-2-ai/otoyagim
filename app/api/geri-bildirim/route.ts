@@ -77,3 +77,35 @@ export async function POST(request: Request) {
     );
   }
 }
+
+// Son görüşler — açık depodan okunur, anahtar gerekmez
+export async function GET() {
+  try {
+    const yanit = await fetch(
+      `https://api.github.com/repos/${REPO}/issues?labels=geri-bildirim&state=all&per_page=6&sort=created&direction=desc`,
+      {
+        headers: { Accept: "application/vnd.github+json" },
+        next: { revalidate: 120 },
+      }
+    );
+    if (!yanit.ok) {
+      return Response.json({ ok: true, gorusler: [] });
+    }
+    const kayitlar = (await yanit.json()) as Array<{
+      title?: string;
+      body?: string;
+      created_at?: string;
+    }>;
+    const gorusler = kayitlar
+      .filter((k) => k.body)
+      .map((k) => {
+        const mesaj = (k.body ?? "").split("\n---")[0].trim();
+        const tarih = k.created_at ? k.created_at.slice(0, 10).split("-").reverse().join(".") : "";
+        return { mesaj, tarih };
+      })
+      .filter((g) => g.mesaj.length > 0);
+    return Response.json({ ok: true, gorusler });
+  } catch {
+    return Response.json({ ok: true, gorusler: [] });
+  }
+}

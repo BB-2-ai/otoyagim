@@ -1,8 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 type Durum = "bos" | "gonderiliyor" | "gonderildi" | "hata";
+
+interface Gorus {
+  mesaj: string;
+  tarih: string;
+}
 
 export default function GorusKutusu() {
   const [mesaj, setMesaj] = useState("");
@@ -10,6 +15,20 @@ export default function GorusKutusu() {
   const [web, setWeb] = useState(""); // gizlenmiş spam tuzağı
   const [durum, setDurum] = useState<Durum>("bos");
   const [hataMetni, setHataMetni] = useState("");
+  const [gorusler, setGorusler] = useState<Gorus[]>([]);
+
+  function gorusleriCek() {
+    fetch("/api/geri-bildirim")
+      .then((r) => r.json())
+      .then((v) => {
+        if (v.ok && Array.isArray(v.gorusler)) setGorusler(v.gorusler);
+      })
+      .catch(() => {});
+  }
+
+  useEffect(() => {
+    gorusleriCek();
+  }, []);
 
   async function gonder(e: React.FormEvent) {
     e.preventDefault();
@@ -31,6 +50,8 @@ export default function GorusKutusu() {
         setDurum("gonderildi");
         setMesaj("");
         setIletisim("");
+        gorusleriCek();
+        setTimeout(() => setDurum("bos"), 4000);
       } else {
         setDurum("hata");
         setHataMetni(veri.hata ?? "Gönderilemedi; sonra deneyin.");
@@ -42,18 +63,17 @@ export default function GorusKutusu() {
   }
 
   return (
-    <section className="glass rounded-2xl p-5">
+    <section className="glass rounded-2xl p-5 lg:sticky lg:top-20">
       <div className="gold-rule w-8 mb-3" aria-hidden="true" />
       <h2 className="label-caps mb-1">Görüş Bildir</h2>
       <p className="text-sm text-[var(--color-ink-2)] mb-4">
-        Beğendiniz mi, ne eksik, ne olsun? Yazın — görüşünüz siteyi
-        geliştirmemiz için bize kayıtlı olarak ulaşır.
+        Ne eksik, ne olsun? Görüşünüz bize kayıtlı ulaşır.
       </p>
 
       {durum === "gonderildi" ? (
         <div
           role="status"
-          className="rounded-lg px-4 py-3 text-sm text-[var(--color-ok)] bg-[rgba(52,211,153,0.08)] border border-[rgba(52,211,153,0.25)]"
+          className="mb-3 rounded-lg px-4 py-3 text-sm text-[var(--color-ok)] bg-[rgba(52,211,153,0.08)] border border-[rgba(52,211,153,0.25)]"
         >
           Teşekkürler, görüşünüz kaydedildi. ✅
         </div>
@@ -64,18 +84,18 @@ export default function GorusKutusu() {
             onChange={(e) => setMesaj(e.target.value)}
             rows={3}
             maxLength={2000}
-            placeholder="Görüşünüzü, isteğinizi veya önerinizi yazın..."
+            placeholder="Görüşünüzü yazın..."
             aria-label="Görüşünüz"
             className="w-full px-3 py-2.5 rounded-xl bg-white/[0.04] border border-[var(--color-rule-strong)] text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.6)] transition-colors duration-150 resize-none"
           />
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="space-y-2">
             <input
               type="text"
               value={iletisim}
               onChange={(e) => setIletisim(e.target.value)}
-              placeholder="İletişim (isteğe bağlı — telefon veya e-posta)"
+              placeholder="İletişim (isteğe bağlı)"
               aria-label="İletişim bilgisi (isteğe bağlı)"
-              className="flex-1 min-w-[200px] px-3 py-2 rounded-xl bg-white/[0.04] border border-[var(--color-rule-strong)] text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.6)] transition-colors duration-150"
+              className="w-full px-3 py-2 rounded-xl bg-white/[0.04] border border-[var(--color-rule-strong)] text-[var(--color-ink)] placeholder-[var(--color-ink-3)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.6)] transition-colors duration-150"
             />
             <input
               type="text"
@@ -89,7 +109,7 @@ export default function GorusKutusu() {
             <button
               type="submit"
               disabled={durum === "gonderiliyor"}
-              className="px-5 py-2 rounded-xl bg-[var(--color-gold)] text-[#0A0B0D] font-bold text-sm hover:bg-[#FFB733] active:translate-y-px transition-colors duration-150 disabled:opacity-50 disabled:cursor-wait focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-gold)]"
+              className="w-full px-5 py-2 rounded-xl bg-[var(--color-gold)] text-[#0A0B0D] font-bold text-sm hover:bg-[#FFB733] active:translate-y-px transition-colors duration-150 disabled:opacity-50 disabled:cursor-wait focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-gold)]"
             >
               {durum === "gonderiliyor" ? "Gönderiliyor..." : "Gönder"}
             </button>
@@ -100,6 +120,28 @@ export default function GorusKutusu() {
             </p>
           )}
         </form>
+      )}
+
+      {/* Son gelen görüşler */}
+      {gorusler.length > 0 && (
+        <div className="mt-5 pt-4 border-t border-[var(--color-rule)]">
+          <p className="label-caps mb-3">Son Görüşler</p>
+          <ul className="space-y-2.5">
+            {gorusler.map((g, i) => (
+              <li
+                key={i}
+                className="text-xs text-[var(--color-ink-2)] bg-white/[0.03] border border-[var(--color-rule)] rounded-lg px-3 py-2"
+              >
+                <span className="line-clamp-3">{g.mesaj}</span>
+                {g.tarih && (
+                  <span className="block mt-1 text-[10px] text-[var(--color-ink-3)]">
+                    {g.tarih}
+                  </span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
     </section>
   );

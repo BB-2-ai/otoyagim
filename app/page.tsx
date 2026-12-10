@@ -147,95 +147,102 @@ export default function Home() {
           )}
       </div>
 
-      {/* Seçim Alanları */}
-      <div>
-        <p className="text-sm text-[var(--color-ink-2)] mb-3">
-          Marka, model ve motoru seçin — yağ bilgisi anında görünsün.
-        </p>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      {/* İki sütun: sol içerik + sağ görüş paneli */}
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+        <div className="lg:col-span-2 space-y-6">
+          {/* Seçim Alanları */}
           <div>
-            <label className="label-caps block mb-1.5">Marka</label>
-            <select
-              value={marka}
-              onChange={(e) => {
-                setMarka(e.target.value);
-                setModel("");
-                setMotorId("");
-              }}
-              className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)]"
-            >
-              <option value="">— Seçin —</option>
-              {markas.map((m) => (
-                <option key={m} value={m}>
-                  {m}
-                </option>
-              ))}
-            </select>
+            <p className="text-sm text-[var(--color-ink-2)] mb-3">
+              Marka, model ve motoru seçin — yağ bilgisi anında görünsün.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label className="label-caps block mb-1.5">Marka</label>
+                <select
+                  value={marka}
+                  onChange={(e) => {
+                    setMarka(e.target.value);
+                    setModel("");
+                    setMotorId("");
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)]"
+                >
+                  <option value="">— Seçin —</option>
+                  {markas.map((m) => (
+                    <option key={m} value={m}>
+                      {m}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="label-caps block mb-1.5">Model</label>
+                <select
+                  value={model}
+                  onChange={(e) => {
+                    setModel(e.target.value);
+                    setMotorId("");
+                  }}
+                  disabled={!marka}
+                  className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)] disabled:opacity-40 disabled:cursor-not-allowed"
+                >
+                  <option value="">— Seçin —</option>
+                  {models.map((m) => (
+                    <option key={m} value={m}>
+                      {m}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="label-caps block mb-1.5">Motor / Yıl</label>
+                <select
+                  value={motorId}
+                  onChange={(e) => setMotorId(e.target.value)}
+                  disabled={!model}
+                  className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)] disabled:opacity-40 disabled:cursor-not-allowed"
+                >
+                  <option value="">— Seçin —</option>
+                  {motors.map((m) => (
+                    <option key={m.id} value={m.id}>
+                      {m.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            </div>
           </div>
 
-          <div>
-            <label className="label-caps block mb-1.5">Model</label>
-            <select
-              value={model}
-              onChange={(e) => {
-                setModel(e.target.value);
-                setMotorId("");
-              }}
-              disabled={!marka}
-              className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)] disabled:opacity-40 disabled:cursor-not-allowed"
-            >
-              <option value="">— Seçin —</option>
-              {models.map((m) => (
-                <option key={m} value={m}>
-                  {m}
-                </option>
-              ))}
-            </select>
-          </div>
+          {/* Türkiye Filosu — gerçek veri */}
+          <TrFilo />
 
-          <div>
-            <label className="label-caps block mb-1.5">Motor / Yıl</label>
-            <select
-              value={motorId}
-              onChange={(e) => setMotorId(e.target.value)}
-              disabled={!model}
-              className="w-full px-3 py-2.5 rounded-xl glass text-[var(--color-ink)] text-sm focus:outline-none focus:border-[rgba(245,166,35,0.5)] disabled:opacity-40 disabled:cursor-not-allowed"
-            >
-              <option value="">— Seçin —</option>
-              {motors.map((m) => (
-                <option key={m.id} value={m.id}>
-                  {m.label}
-                </option>
-              ))}
-            </select>
-          </div>
+          {/* Sonuç */}
+          {seciliTr ? (
+            <TrKart kayit={seciliTr} />
+          ) : selectedVehicle ? (
+            <VehicleKart vehicle={selectedVehicle} />
+          ) : (
+            <div className="glass rounded-2xl p-10 text-center">
+              <svg className="mx-auto mb-3 text-[var(--color-ink-3)]" width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3 13L5 7.5C5.3 6.6 6.1 6 7 6H17C17.9 6 18.7 6.6 19 7.5L21 13" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                <rect x="2.5" y="13" width="19" height="5" rx="1.5" stroke="currentColor" strokeWidth="1.6" />
+                <circle cx="6.5" cy="18" r="1.6" fill="currentColor" />
+                <circle cx="17.5" cy="18" r="1.6" fill="currentColor" />
+              </svg>
+              <p className="text-sm text-[var(--color-ink-3)] max-w-xs mx-auto">
+                Araç bilgilerini görmek için yukarıdan marka, model ve motor seçin.
+              </p>
+            </div>
+          )}
         </div>
+
+        {/* Sağ panel — Görüş Bildir */}
+        <aside className="lg:col-span-1">
+          <GorusKutusu />
+        </aside>
       </div>
-
-      {/* Türkiye Filosu — gerçek veri */}
-      <TrFilo />
-
-      {/* Sonuç */}
-      {seciliTr ? (
-        <TrKart kayit={seciliTr} />
-      ) : selectedVehicle ? (
-        <VehicleKart vehicle={selectedVehicle} />
-      ) : (
-        <div className="glass rounded-2xl p-10 text-center">
-          <svg className="mx-auto mb-3 text-[var(--color-ink-3)]" width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M3 13L5 7.5C5.3 6.6 6.1 6 7 6H17C17.9 6 18.7 6.6 19 7.5L21 13" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-            <rect x="2.5" y="13" width="19" height="5" rx="1.5" stroke="currentColor" strokeWidth="1.6" />
-            <circle cx="6.5" cy="18" r="1.6" fill="currentColor" />
-            <circle cx="17.5" cy="18" r="1.6" fill="currentColor" />
-          </svg>
-          <p className="text-sm text-[var(--color-ink-3)] max-w-xs mx-auto">
-            Araç bilgilerini görmek için yukarıdan marka, model ve motor seçin.
-          </p>
-        </div>
-      )}
-
-      {/* Görüş Bildir — sayfa altı */}
-      <GorusKutusu />
     </div>
   );
 }

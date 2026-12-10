@@ -1,6 +1,6 @@
 export const dynamic = "force-dynamic";
 
-const REPO = "BB-2-ai/dogruyag";
+const REPO = "BB-2-ai/otoyagim";
 
 export async function POST(request: Request) {
   let govde: { mesaj?: unknown; iletisim?: unknown; web?: unknown };
@@ -45,7 +45,7 @@ export async function POST(request: Request) {
     "---",
     `İletişim: ${iletisim || "belirtilmedi"}`,
     `Tarih: ${new Date().toISOString()}`,
-    `Kaynak: dogruyag.vercel.app görüş kutusu`,
+    `Kaynak: otoyagim.vercel.app görüş kutusu`,
   ].join("\n");
 
   try {

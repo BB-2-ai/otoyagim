@@ -62,18 +62,14 @@ export default function IndustrialKart({ industrial: i }: Props) {
 
       {/* 2 — Çalışma Koşulları */}
       <Section baslik="🌡️ Çalışma Koşulları">
-        <div className="grid grid-cols-2 gap-3">
-          <div className="bg-slate-50 rounded-lg p-3 border border-slate-100 text-center">
-            <p className="text-xs text-slate-500 mb-1">Min. Sıcaklık</p>
-            <p className="text-xl font-bold text-blue-600">
-              {i.sicaklik_araligi[0]}°C
-            </p>
+        <div className="divide-y divide-[var(--color-rule)]">
+          <div className="flex gap-3 py-2">
+            <span className="text-xs text-slate-500 uppercase tracking-wide w-24 shrink-0 pt-1">Min. Sıcaklık</span>
+            <span className="text-sm font-bold text-blue-600">{i.sicaklik_araligi[0]}°C</span>
           </div>
-          <div className="bg-slate-50 rounded-lg p-3 border border-slate-100 text-center">
-            <p className="text-xs text-slate-500 mb-1">Maks. Sıcaklık</p>
-            <p className="text-xl font-bold text-orange-600">
-              {i.sicaklik_araligi[1]}°C
-            </p>
+          <div className="flex gap-3 py-2">
+            <span className="text-xs text-slate-500 uppercase tracking-wide w-24 shrink-0 pt-1">Maks. Sıcaklık</span>
+            <span className="text-sm font-bold text-orange-600">{i.sicaklik_araligi[1]}°C</span>
           </div>
         </div>
       </Section>

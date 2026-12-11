@@ -59,20 +59,20 @@ export default function TrFilo() {
               )}
             </div>
 
-            <div className="mt-3 grid grid-cols-3 gap-2 text-center">
-              <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2">
-                <p className="label-caps">Viskozite</p>
-                <p className="text-xs font-bold text-[var(--color-gold)]">{k.yag.viskozite}</p>
+            <div className="mt-3 divide-y divide-[var(--color-rule)]">
+              <div className="flex gap-3 py-1.5">
+                <span className="label-caps w-24 shrink-0 pt-0.5">Viskozite</span>
+                <span className="text-sm font-bold text-[var(--color-gold)] break-words">{k.yag.viskozite}</span>
               </div>
-              <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2">
-                <p className="label-caps">Onay / Norm</p>
-                <p className="text-xs font-bold text-[var(--color-ink)]">{k.yag.onay}</p>
+              <div className="flex gap-3 py-1.5">
+                <span className="label-caps w-24 shrink-0 pt-0.5">Onay / Norm</span>
+                <span className="text-sm font-bold text-[var(--color-ink)] break-words">{k.yag.onay}</span>
               </div>
-              <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2">
-                <p className="label-caps">Kapasite</p>
-                <p className="text-xs font-bold text-[var(--color-ink)]">
+              <div className="flex gap-3 py-1.5">
+                <span className="label-caps w-24 shrink-0 pt-0.5">Kapasite</span>
+                <span className="text-sm font-bold text-[var(--color-ink)]">
                   {k.yag.kapasite_litre !== null ? `${k.yag.kapasite_litre} L` : "—"}
-                </p>
+                </span>
               </div>
             </div>
 

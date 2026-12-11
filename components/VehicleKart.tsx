@@ -137,20 +137,18 @@ export default function VehicleKart({ vehicle: v }: Props) {
 
       {/* 6 — Bakım ve Değişim */}
       <Section baslik="Bakım ve Değişim Aralıkları">
-        <div className="grid grid-cols-2 gap-3">
-          <div className="bg-white/[0.03] rounded-lg p-3 border border-[var(--color-rule)] text-center">
-            <p className="label-caps mb-1">Normal Şart</p>
-            <p className="text-xl font-bold text-[var(--color-ink)]">
-              {v.degisim_km.normal.toLocaleString("tr-TR")}
-              <span className="text-sm font-normal text-[var(--color-ink-2)] ml-1">km</span>
-            </p>
+        <div className="divide-y divide-[var(--color-rule)]">
+          <div className="flex gap-3 py-2">
+            <span className="label-caps w-24 shrink-0 pt-0.5">Normal Şart</span>
+            <span className="text-sm font-bold text-[var(--color-ink)]">
+              {v.degisim_km.normal.toLocaleString("tr-TR")} km
+            </span>
           </div>
-          <div className="bg-[var(--color-gold-soft)] rounded-lg p-3 border border-[rgba(245,166,35,0.25)] text-center">
-            <p className="label-caps !text-[var(--color-gold)] mb-1">Ağır Şart</p>
-            <p className="text-xl font-bold text-[var(--color-gold)]">
-              {v.degisim_km.agir_sart.toLocaleString("tr-TR")}
-              <span className="text-sm font-normal ml-1">km</span>
-            </p>
+          <div className="flex gap-3 py-2">
+            <span className="label-caps w-24 shrink-0 pt-0.5">Ağır Şart</span>
+            <span className="text-sm font-bold text-[var(--color-gold)]">
+              {v.degisim_km.agir_sart.toLocaleString("tr-TR")} km
+            </span>
           </div>
         </div>
         <p className="text-xs text-[var(--color-ink-2)] mt-2 italic">{v.degisim_km.not}</p>

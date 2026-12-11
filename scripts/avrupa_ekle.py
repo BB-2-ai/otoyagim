@@ -67,7 +67,7 @@ ekle("Renault","Clio",range(2019,2025),
      [{"tanim":"1.0 TCe 90","yakit":"Regular Gasoline"},{"tanim":"1.3 TCe 130","yakit":"Regular Gasoline"},{"tanim":"1.6 Hybrid 140","yakit":"Regular Gasoline"}],
      YAG_RN_YENI,[10000,7500],["RN17FE olmayan yağ garanti kapsamını çıkarır"])
 ekle("Renault","Clio",range(2015,2019),
-     [{"tanim":"0.9 TCe 90","yakit":"Regular Gasoline"},{"tanim":"1.2 TCe 120","yakit":"Regular Gasoline"},{"tanim":"1.5 dCi 90","yakit":"Diesel"}],
+     [{"tanim":"0.9 TCe 90","yakit":"Regular Gasoline"},{"tanim":"1.2 TCe 120","yakit":"Regular Gasoline"}],
      YAG_RN_ESK,[10000,7000])
 ekle("Renault","Clio",range(2015,2020),
      [{"tanim":"1.5 dCi 75","yakit":"Diesel"},{"tanim":"1.5 dCi 90","yakit":"Diesel"}],

@@ -103403,6 +103403,120 @@
     }
   },
   {
+    "id": "renault-latitude-2015-2.0-16v-139",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2015,
+      2015
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 16V 139",
+    "yakit_tipi": "Regular Gasoline",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-40",
+      "onaylar": [
+        "Renault RN0710",
+        "ACEA A3/B4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0710": "Renault eski nesil motor standardı.",
+        "ACEA A3/B4": "Tam sentetik Avrupa genel motor standardı."
+      },
+      "kapasite_litre": 4.5,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2015-1.5-dci-110",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2015,
+      2015
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "1.5 dCi 110",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2015-2.0-dci-150",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2015,
+      2015
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 dCi 150",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
     "id": "seat-leon-2015-1.0-tsi-110",
     "fe_id": "",
     "marka": "Seat",
@@ -108849,6 +108963,120 @@
     }
   },
   {
+    "id": "renault-latitude-2014-2.0-16v-139",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2014,
+      2014
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 16V 139",
+    "yakit_tipi": "Regular Gasoline",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-40",
+      "onaylar": [
+        "Renault RN0710",
+        "ACEA A3/B4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0710": "Renault eski nesil motor standardı.",
+        "ACEA A3/B4": "Tam sentetik Avrupa genel motor standardı."
+      },
+      "kapasite_litre": 4.5,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2014-1.5-dci-110",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2014,
+      2014
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "1.5 dCi 110",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2014-2.0-dci-150",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2014,
+      2014
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 dCi 150",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
     "id": "seat-leon-2014-1.0-tsi-110",
     "fe_id": "",
     "marka": "Seat",
@@ -113566,6 +113794,120 @@
     }
   },
   {
+    "id": "renault-latitude-2013-2.0-16v-139",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2013,
+      2013
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 16V 139",
+    "yakit_tipi": "Regular Gasoline",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-40",
+      "onaylar": [
+        "Renault RN0710",
+        "ACEA A3/B4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0710": "Renault eski nesil motor standardı.",
+        "ACEA A3/B4": "Tam sentetik Avrupa genel motor standardı."
+      },
+      "kapasite_litre": 4.5,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2013-1.5-dci-110",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2013,
+      2013
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "1.5 dCi 110",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2013-2.0-dci-150",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2013,
+      2013
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 dCi 150",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
     "id": "seat-leon-2013-1.0-tsi-110",
     "fe_id": "",
     "marka": "Seat",
@@ -117641,6 +117983,120 @@
     }
   },
   {
+    "id": "renault-latitude-2012-2.0-16v-139",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2012,
+      2012
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 16V 139",
+    "yakit_tipi": "Regular Gasoline",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-40",
+      "onaylar": [
+        "Renault RN0710",
+        "ACEA A3/B4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0710": "Renault eski nesil motor standardı.",
+        "ACEA A3/B4": "Tam sentetik Avrupa genel motor standardı."
+      },
+      "kapasite_litre": 4.5,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2012-1.5-dci-110",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2012,
+      2012
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "1.5 dCi 110",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2012-2.0-dci-150",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2012,
+      2012
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 dCi 150",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
     "id": "suzuki-grand-vitara-2012-grand-vitara-2.4l-4sil",
     "fe_id": "31938",
     "marka": "Suzuki",
@@ -121022,6 +121478,120 @@
     }
   },
   {
+    "id": "renault-latitude-2011-2.0-16v-139",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2011,
+      2011
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 16V 139",
+    "yakit_tipi": "Regular Gasoline",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-40",
+      "onaylar": [
+        "Renault RN0710",
+        "ACEA A3/B4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0710": "Renault eski nesil motor standardı.",
+        "ACEA A3/B4": "Tam sentetik Avrupa genel motor standardı."
+      },
+      "kapasite_litre": 4.5,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2011-1.5-dci-110",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2011,
+      2011
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "1.5 dCi 110",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2011-2.0-dci-150",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2011,
+      2011
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 dCi 150",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
     "id": "suzuki-grand-vitara-2011-grand-vitara-2.4l-4sil",
     "fe_id": "30762",
     "marka": "Suzuki",
@@ -123826,6 +124396,120 @@
       "onay_aciklamalari": {
         "Mitsubishi MZ320283": "Mitsubishi motor yağı standardı.",
         "API SN": "Amerikan benzinli motor standardı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2010-2.0-16v-139",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2010,
+      2010
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 16V 139",
+    "yakit_tipi": "Regular Gasoline",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-40",
+      "onaylar": [
+        "Renault RN0710",
+        "ACEA A3/B4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0710": "Renault eski nesil motor standardı.",
+        "ACEA A3/B4": "Tam sentetik Avrupa genel motor standardı."
+      },
+      "kapasite_litre": 4.5,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2010-1.5-dci-110",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2010,
+      2010
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "1.5 dCi 110",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
+      },
+      "kapasite_litre": 4.0,
+      "filtre_dahil": true
+    },
+    "filtreler": {},
+    "diger_sivilar": {},
+    "uyarilar": [],
+    "degisim_km": {
+      "normal": 10000,
+      "agir_sart": 7000,
+      "not": "Üretici önerisi; ağır şart = kısa mesafe/şehir içi/sık soğuk çalıştırma."
+    }
+  },
+  {
+    "id": "renault-latitude-2010-2.0-dci-150",
+    "fe_id": "",
+    "marka": "Renault",
+    "model": "Latitude",
+    "nesil": "",
+    "yil_aralik": [
+      2010,
+      2010
+    ],
+    "motor_kodu": "",
+    "motor_tanimi": "2.0 dCi 150",
+    "yakit_tipi": "Diesel",
+    "sanziman": "",
+    "cekis": "Front-Wheel Drive",
+    "ornek_veri": true,
+    "yag": {
+      "viskozite": "5W-30",
+      "onaylar": [
+        "Renault RN0720",
+        "ACEA C4"
+      ],
+      "onay_aciklamalari": {
+        "Renault RN0720": "Renault dizel motor standardı.",
+        "ACEA C4": "Düşük küllü Avrupa dizel sınıfı."
       },
       "kapasite_litre": 4.0,
       "filtre_dahil": true

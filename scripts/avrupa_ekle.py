@@ -99,6 +99,13 @@ ekle("Renault","Koleos",range(2017,2024),
      [{"tanim":"1.3 TCe 160","yakit":"Regular Gasoline"},{"tanim":"1.6 dCi 130","yakit":"Diesel"},{"tanim":"2.0 dCi 175","yakit":"Diesel"}],
      YAG_RN_YENI,[10000,7500])
 
+ekle("Renault","Latitude",range(2010,2016),
+     [{"tanim":"2.0 16V 139","yakit":"Regular Gasoline"}],
+     YAG_RN_ESK,[10000,7000])
+ekle("Renault","Latitude",range(2010,2016),
+     [{"tanim":"1.5 dCi 110","yakit":"Diesel"},{"tanim":"2.0 dCi 150","yakit":"Diesel"}],
+     YAG_RN_DIZ,[10000,7000])
+
 # ─── DACIA ────────────────────────────────────────────────────────────────────
 YAG_DA = {
     "viskozite": "5W-40", "onaylar": ["Renault RN0710", "ACEA A3/B4"],

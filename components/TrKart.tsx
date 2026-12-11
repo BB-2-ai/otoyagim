@@ -26,20 +26,20 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
         )}
       </div>
 
-      <div className="grid grid-cols-3 gap-2 text-center">
-        <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2">
+      <div className="grid grid-cols-3 gap-2 text-left">
+        <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2 px-3">
           <p className="label-caps">Viskozite</p>
-          <p className="text-xs font-bold text-[var(--color-gold)]">
+          <p className="text-xs font-bold text-[var(--color-gold)] break-words">
             {kayit.yag.viskozite}
           </p>
         </div>
-        <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2">
+        <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2 px-3">
           <p className="label-caps">Onay / Norm</p>
-          <p className="text-xs font-bold text-[var(--color-ink)]">{kayit.yag.onay}</p>
+          <p className="text-xs font-bold text-[var(--color-ink)] break-words">{kayit.yag.onay}</p>
         </div>
-        <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2">
+        <div className="rounded-lg bg-white/[0.03] border border-[var(--color-rule)] py-2 px-3">
           <p className="label-caps">Kapasite</p>
-          <p className="text-xs font-bold text-[var(--color-ink)]">
+          <p className="text-xs font-bold text-[var(--color-ink)] break-words">
             {kayit.yag.kapasite_litre !== null
               ? `${kayit.yag.kapasite_litre} L`
               : "—"}

@@ -65,7 +65,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
             Viskozite
           </p>
           <div className="flex-1 flex flex-col justify-center py-3">
-            <p className="gold-text text-4xl font-black tracking-tight break-words">
+            <p className="gold-text text-5xl md:text-6xl font-black tracking-tight break-words">
               {visk.ana}
             </p>
             <span className="mt-2 self-start text-[11px] font-semibold px-2.5 py-0.5 rounded-full border border-[rgba(245,166,35,0.4)] bg-[rgba(245,166,35,0.1)] text-[var(--color-gold)]">

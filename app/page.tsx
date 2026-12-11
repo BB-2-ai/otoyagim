@@ -13,6 +13,7 @@ import type { SearchResult } from "@/lib/types";
 import VehicleKart from "@/components/VehicleKart";
 import TrKart from "@/components/TrKart";
 import TrFilo from "@/components/TrFilo";
+import UstaNotlari from "@/components/UstaNotlari";
 import GorusKutusu from "@/components/GorusKutusu";
 import {
   Select,
@@ -244,6 +245,9 @@ export default function Home() {
 
           {/* Türkiye Filosu — gerçek veri */}
           <TrFilo />
+
+          {/* Ustaların dikkat ettiği noktalar */}
+          <UstaNotlari />
 
           {/* Sonuç */}
           {seciliTr ? (

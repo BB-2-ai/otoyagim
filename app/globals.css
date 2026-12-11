@@ -76,11 +76,43 @@ body {
 
 /* Cam panel — modern-ui-design pattern */
 .glass {
+  position: relative;
   background: linear-gradient(180deg, var(--glass-hi), var(--glass-lo));
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid var(--color-rule);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset;
+  /* Yuzen his: ust ic parlamasi + yumusak dis golge */
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06) inset,
+    0 -1px 0 rgba(0, 0, 0, 0.25) inset,
+    0 12px 32px rgba(0, 0, 0, 0.35);
+}
+/* Koselerden gelen isik: sol ust altin, sag alt soguk */
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(260px 160px at 0% 0%, rgba(245, 166, 35, 0.10), transparent 60%),
+    radial-gradient(280px 180px at 100% 100%, rgba(120, 170, 255, 0.06), transparent 60%);
+}
+/* Ust kenarda ince isik cizgisi — kartin "agzi" */
+.glass::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(245, 166, 35, 0.35), transparent);
+}
+/* Ic icerik katmanlari ::before/::after ustune cikmasin diye */
+.glass > * {
+  position: relative;
+  z-index: 1;
 }
 
 .glass-hover {
@@ -187,6 +219,38 @@ select option {
 }
 .bento:hover {
   border-color: rgba(245, 166, 35, 0.35);
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+/* Buyuk degerde altin degrade — 3B derinlik (glow yok, kontrast korunur) */
+.gold-text {
+  background: linear-gradient(160deg, #FFD98A 0%, var(--color-gold) 55%, var(--color-gold-deep) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+}
+
+/* Bir kezlik isik sireyi: viskozite kutusuna yuklenince soldan saga */
+.sweep {
+  position: relative;
+  overflow: hidden;
+}
+.sweep::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 45%;
+  background: linear-gradient(105deg, transparent, rgba(255, 217, 138, 0.08), transparent);
+  transform: skewX(-12deg);
+  animation: sweep 1100ms var(--ease-out) 350ms 1 both;
+  pointer-events: none;
+  z-index: 1;
+}
+@keyframes sweep {
+  to { left: 115%; }
 }
 
 /* Tıklanabilir chip: hafif kalkma — hareket = tıklanabilir */

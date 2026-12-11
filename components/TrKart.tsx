@@ -59,13 +59,13 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
       {/* Bento grid: solda buyuk viskozite, sagda onay + kapasite */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
         {/* Viskozite — buyuk kutu */}
-        <div style={{ "--i": 1 } as React.CSSProperties} className="reveal md:row-span-2 rounded-xl border border-[var(--color-rule)] p-4 flex flex-col bento gold-glow">
+        <div style={{ "--i": 1 } as React.CSSProperties} className="sweep reveal md:row-span-2 rounded-xl border border-[var(--color-rule)] p-4 flex flex-col bento gold-glow">
           <p className="label-caps flex items-center gap-1.5">
             <Droplets size={13} />
             Viskozite
           </p>
           <div className="flex-1 flex flex-col justify-center py-3">
-            <p className="text-4xl font-black tracking-tight text-[var(--color-gold)] break-words">
+            <p className="gold-text text-4xl font-black tracking-tight break-words">
               {visk.ana}
             </p>
             <span className="mt-2 self-start text-[11px] font-semibold px-2.5 py-0.5 rounded-full border border-[rgba(245,166,35,0.4)] bg-[rgba(245,166,35,0.1)] text-[var(--color-gold)]">

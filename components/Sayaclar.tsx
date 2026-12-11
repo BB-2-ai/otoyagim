@@ -1,16 +1,21 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { getMarkas, vehicles } from "@/lib/data";
 
 function Sayaclar() {
   const [arac, setArac] = useState(0);
   const [marka, setMarka] = useState(0);
 
+  // Gerçek verilerden hesaplanır — yeni araç eklendiginde sayac otomatik güncellenir
+  const hedefArac = vehicles.length;
+  const hedefMarka = getMarkas().length;
+
   useEffect(() => {
     const azalt = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (azalt) {
-      setArac(3228);
-      setMarka(21);
+      setArac(hedefArac);
+      setMarka(hedefMarka);
       return;
     }
     let iptal = false;
@@ -20,15 +25,15 @@ function Sayaclar() {
       if (iptal) return;
       const x = Math.min(1, (t - baslangic) / sure);
       const ease = 1 - Math.pow(1 - x, 3); // ease-out
-      setArac(Math.round(3228 * ease));
-      setMarka(Math.round(21 * ease));
+      setArac(Math.round(hedefArac * ease));
+      setMarka(Math.round(hedefMarka * ease));
       if (x < 1) requestAnimationFrame(adim);
     }
     requestAnimationFrame(adim);
     return () => {
       iptal = true;
     };
-  }, []);
+  }, [hedefArac, hedefMarka]);
 
   return (
     <p className="mb-4 text-base sm:text-2xl font-black uppercase tracking-[0.14em] text-[var(--color-gold)]">

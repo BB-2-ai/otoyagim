@@ -38,10 +38,11 @@ export default function TrFilo() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-        {kayitlar.map((k) => (
+        {kayitlar.map((k, i) => (
           <article
             key={k.id}
-            className="glass glass-hover rounded-xl p-4 cursor-pointer"
+            style={{ "--i": Math.min(i, 6) } as React.CSSProperties}
+            className="reveal glass glass-hover rounded-xl p-4 cursor-pointer"
           >
             <div className="flex items-start justify-between gap-2">
               <div>

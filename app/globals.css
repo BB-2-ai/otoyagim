@@ -162,6 +162,52 @@ select option {
   outline-offset: 2px;
 }
 
+/* ── Hareket sistemi (hallmark kuralları) ───────────────────── */
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* Giriş orkestrası: kartlar sırayla, bir kez belirir */
+.reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: reveal 420ms var(--ease-out) forwards;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+@keyframes reveal {
+  to { opacity: 1; transform: none; }
+}
+
+/* Bento kutuları: hover'da kenarlık altın yanar, kutu oynamaz */
+.bento {
+  transition: border-color var(--dur-normal) var(--ease-out),
+              background-color var(--dur-normal) var(--ease-out);
+}
+.bento:hover {
+  border-color: rgba(245, 166, 35, 0.35);
+}
+
+/* Tıklanabilir chip: hafif kalkma — hareket = tıklanabilir */
+.chip-lift {
+  transition: transform var(--dur-quick) var(--ease-out),
+              border-color var(--dur-quick) var(--ease-out),
+              color var(--dur-quick) var(--ease-out);
+}
+.chip-lift:hover {
+  transform: translateY(-2px);
+  border-color: rgba(245, 166, 35, 0.45);
+  color: var(--color-ink);
+}
+
+/* Kahraman kutu zemini: zarif altın ışıma (yazıya değil) */
+.gold-glow {
+  background:
+    radial-gradient(340px 180px at 30% 40%, rgba(245, 166, 35, 0.09), transparent 65%),
+    linear-gradient(180deg, var(--glass-hi), var(--glass-lo));
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

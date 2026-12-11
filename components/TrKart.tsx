@@ -3,6 +3,7 @@
 import type { TrYagKayit } from "@/lib/tr_data";
 import { trKaynakBilgi } from "@/lib/tr_data";
 import { Droplets, BadgeCheck, CircleCheck, Fuel, Car, Info, Cog } from "lucide-react";
+import { useSayac, litreYaz } from "@/lib/useSayac";
 
 // Viskozite metnini ayristirir: ana deger, alternatif ve kaynak notu.
 // Ornek: "0W-20 (tercih) / 5W-30 (alternatif)" -> ana "0W-20", alt "5W-30"
@@ -23,11 +24,12 @@ function viskoziteAyristir(s: string): { ana: string; alt: string | null; not: s
 export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
   const kaynak = trKaynakBilgi(kayit.kaynak) ?? { ad: kayit.kaynak, url: "" };
   const visk = viskoziteAyristir(kayit.yag.viskozite);
+  const kapasite = useSayac(kayit.yag.kapasite_litre);
 
   return (
     <article className="glass rounded-2xl p-5 space-y-4">
       {/* Ust kimlik */}
-      <div>
+      <div style={{ "--i": 0 } as React.CSSProperties} className="reveal">
         <span
           className={`inline-flex items-center gap-1.5 text-[10px] font-semibold px-2.5 py-1 rounded-full border ${
             kayit.dogrulandi
@@ -57,7 +59,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
       {/* Bento grid: solda buyuk viskozite, sagda onay + kapasite */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
         {/* Viskozite — buyuk kutu */}
-        <div className="md:row-span-2 rounded-xl border border-[var(--color-rule)] bg-white/[0.03] p-4 flex flex-col">
+        <div style={{ "--i": 1 } as React.CSSProperties} className="reveal md:row-span-2 rounded-xl border border-[var(--color-rule)] p-4 flex flex-col bento gold-glow">
           <p className="label-caps flex items-center gap-1.5">
             <Droplets size={13} />
             Viskozite
@@ -84,7 +86,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
         </div>
 
         {/* Onay / Norm */}
-        <div className="rounded-xl border border-[var(--color-rule)] bg-white/[0.03] p-4 flex flex-col">
+        <div style={{ "--i": 2 } as React.CSSProperties} className="reveal rounded-xl border border-[var(--color-rule)] bg-white/[0.03] p-4 flex flex-col bento">
           <p className="label-caps flex items-center gap-1.5">
             <BadgeCheck size={13} />
             Onay / Norm
@@ -99,15 +101,15 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
         </div>
 
         {/* Kapasite */}
-        <div className="rounded-xl border border-[var(--color-rule)] bg-white/[0.03] p-4 flex flex-col">
+        <div style={{ "--i": 3 } as React.CSSProperties} className="reveal rounded-xl border border-[var(--color-rule)] bg-white/[0.03] p-4 flex flex-col bento">
           <p className="label-caps flex items-center gap-1.5">
             <Fuel size={13} />
             Kapasite
           </p>
-          <p className="mt-2 flex-1 text-3xl font-black tracking-tight text-[var(--color-ink)]">
-            {kayit.yag.kapasite_litre !== null ? (
+          <p ref={kapasite.ref} className="mt-2 flex-1 text-3xl font-black tracking-tight text-[var(--color-ink)]">
+            {kapasite.deger !== null ? (
               <>
-                {kayit.yag.kapasite_litre}
+                {litreYaz(Math.round(kapasite.deger * 10) / 10)}
                 <span className="text-base font-semibold text-[var(--color-ink-2)] ml-1">L</span>
               </>
             ) : (
@@ -118,16 +120,21 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
       </div>
 
       {/* Uyumlu modeller */}
-      <div>
-        <p className="label-caps flex items-center gap-1.5 mb-2">
-          <Car size={13} />
-          Uyumlu Modeller
-        </p>
+      <div style={{ "--i": 4 } as React.CSSProperties} className="reveal">
+        <div className="flex items-center gap-2 mb-2">
+          <Car size={15} className="text-[var(--color-gold)]" />
+          <h3 className="text-xs font-black uppercase tracking-widest text-[var(--color-ink)]">
+            Uyumlu Modeller
+          </h3>
+          <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-[var(--color-gold-soft)] text-[var(--color-gold)] border border-[rgba(245,166,35,0.25)]">
+            {kayit.modeller.length}
+          </span>
+        </div>
         <div className="flex flex-wrap gap-1.5">
           {kayit.modeller.map((m) => (
             <span
               key={m}
-              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--color-rule)] bg-white/[0.03] px-3 py-1 text-xs text-[var(--color-ink-2)]"
+              className="chip-lift inline-flex items-center gap-1.5 rounded-full border border-[var(--color-rule)] bg-white/[0.03] px-3 py-1 text-xs text-[var(--color-ink-2)]"
             >
               <Car size={11} className="text-[var(--color-ink-3)]" />
               {m}

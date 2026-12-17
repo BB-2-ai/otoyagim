@@ -2,6 +2,7 @@
 
 import type { TrYagKayit } from "@/lib/tr_data";
 import { trKaynakBilgi } from "@/lib/tr_data";
+import YagMarkaSecimi from "@/components/YagMarkaSecimi";
 import { Droplets, BadgeCheck, CircleCheck, Fuel, Car, Info, Cog } from "lucide-react";
 import { useSayac, litreYaz } from "@/lib/useSayac";
 
@@ -118,6 +119,9 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
           </p>
         </div>
       </div>
+
+      {/* Marka tercihi — müşteri marka seçince uyumlu ürünler listelenir */}
+      <YagMarkaSecimi viskoziteMetni={kayit.yag.viskozite} onayMetni={kayit.yag.onay} />
 
       {/* Uyumlu modeller */}
       <div style={{ "--i": 4 } as React.CSSProperties} className="reveal">

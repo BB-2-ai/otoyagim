@@ -87,7 +87,7 @@ export function getAgacMotorlar(marka: string, model: string): AgacMotor[] {
   )) {
     motorlar.push({
       id: v.id,
-      label: `${v.motor_tanimi} (${v.yil_aralik[0]}–${v.yil_aralik[1]})`,
+      label: `${v.motor_tanimi} (${v.yil_aralik[0]}–${v.yil_aralik[1]}) · ABD örnek verisi`,
       kaynak: "us",
     });
   }

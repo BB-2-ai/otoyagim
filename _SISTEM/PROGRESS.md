@@ -23,3 +23,4 @@ Araç → model → tavsiye edilen yağ. Kapsam (Banu, 2026-12-09): site yalnız
 
 ---
 **Genel İlerleme: %60** (MVP + veri altyapısı bitti; Türkiye verisi ve arayüz yenilemesi sürüyor)
+- 2026-12-17 17:15 Sahadan gelen istekler (WhatsApp sesi, Whisper ile döküldü) işlendi: (1) 10 yeni Türkiye motor kaydı tr_dalga3.py ile eklendi (Golf 1.4/2.0 TSI, 0.9 TCe, Corolla 1.33, Tucson 1.6 TGDI/CRDi, Focus 1.6 Ti-VCT, Kuga 1.5, Astra K 1.4, 308 PureTech); hepsi doğrulanmadı etiketli, kapasitesi belirsiz olanlar null. (2) Yağ marka tercihi: lib/yag_markalari.ts (5 marka ürün tablosu) + YagMarkaSecimi bileşeni TrKart'a bağlandı; onay-uyumlu / viskozite-uyumlu ayrımı, uyumsuzda dürüst mesaj. (3) Motor listesinde US kayıtlarına 'ABD örnek verisi' etiketi. Doğrulama: tsc temiz, next build başarılı, matcher testi tsx ile 5 senaryo geçti, dev 3000 ayakta. CANLIYA PUSH EDİLMEDİ — Banu onayı bekliyor.

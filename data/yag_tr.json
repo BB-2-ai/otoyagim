@@ -373,6 +373,10 @@
     "nissan_navara_d23": {
       "ad": "Nissan Navara (D23) Owner's Manual OM18E00D23G0T (resmî Nissan) — s.9-2: YS23DDT 6,7 L / YS23DDTT 6,3 L, 5W-30 ACEA C3 veya C4",
       "url": "https://www.nissan.co.th/content/dam/Nissan/th/owners/OwnerManual-170612/Owner-Manual-EN-D23-A_OM18E00D23G0T_WEB.pdf"
+    },
+    "opel_grandland_b_2026_tr": {
+      "ad": "Opel Grandland Kullanım Kılavuzu, Türkçe baskı 2026.05 (resmî, OGRANBO2605tr-1) — s.245 Motor Sıvıları ve Yağlayıcıları + Kapasiteler",
+      "url": "https://public-servicebox.opel.com/OVddb/OV/tr_TR/Grandland_B/2024_2029/2026_05/manual_user/OGRANBO2605tr-1_online.pdf"
     }
   },
   "kayitlar": [
@@ -1634,11 +1638,11 @@
       ],
       "yag": {
         "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00)",
-        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "vw-tiguan-2.0-tdi-ea288",
@@ -1649,11 +1653,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 (VW 507.00) / 0W-20 (VW 509.00)",
-        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "vw-tiguan-2.0-tsi",
@@ -1664,11 +1668,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 / 5W-40",
-        "onay": "VW 502.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 502.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "vw-t-roc-1.5-tsi-evo",
@@ -1739,11 +1743,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 (VW 504.00) / 0W-20 (VW 508.00)",
-        "onay": "VW 504.00 / VW 508.00, ACEA C3/C5 (Kamiq resmî kılavuzu s.138; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 504.00 / VW 508.00, ACEA C3/C5 (Kamiq resmî kılavuzu s.138; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "skoda-karoq-2.0-tdi",
@@ -1754,11 +1758,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 (VW 507.00) / 0W-20 (VW 509.00)",
-        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "skoda-superb-1.5-tsi",
@@ -1769,11 +1773,11 @@
       ],
       "yag": {
         "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00)",
-        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "skoda-superb-2.0-tdi",
@@ -1784,11 +1788,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 (VW 507.00) / 0W-20 (VW 509.00)",
-        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "seat-arona-1.0-tsi",
@@ -1799,11 +1803,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 (VW 504.00) / 0W-20 (VW 508.00)",
-        "onay": "VW 504.00 / VW 508.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 504.00 / VW 508.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "seat-leon-1.5-tsi-evo",
@@ -1814,11 +1818,11 @@
       ],
       "yag": {
         "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00/502.00)",
-        "onay": "VW 508.00 / VW 504.00 / VW 502.00 (Leon resmî kılavuzu s.325; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 508.00 / VW 504.00 / VW 502.00 (Leon resmî kılavuzu s.325; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "seat-leon-2.0-tdi",
@@ -1829,11 +1833,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 (VW 507.00)",
-        "onay": "VW 507.00 (Leon resmî kılavuzu s.325: DPF'li dizelde yalnız 507.00; kapasite katalog teyidi bekliyor)",
+        "onay": "VW 507.00 (Leon resmî kılavuzu s.325: DPF'li dizelde yalnız 507.00; kapasite katalog teyidi bekliyor) — norm modelin resmî kılavuzunda doğrulandı; kapasite üretici kılavuzda yayımlanmıyor (null)",
         "kapasite_litre": null
       },
       "kaynak": "vw_grup_spesifikasyon",
-      "dogrulandi": false
+      "dogrulandi": true
     },
     {
       "id": "fiat-doblo-1.3-multijet-2010",
@@ -2300,17 +2304,17 @@
     {
       "id": "opel-grandland-1.2-yeni-nesil",
       "marka": "Opel",
-      "motor": "1.2 Turbo (Grandland B yeni nesil, 2021+; kılavuz servis föyüne havale ediyor)",
+      "motor": "1.2 Hybrid 48V (EB2LTDH2, Grandland B; resmî TR kılavuzu yağ tablosunda yalnız bu benzinli motor listeleniyor)",
       "modeller": [
         "Grandland"
       ],
       "yag": {
-        "viskozite": "0W-30 / 5W-30",
-        "onay": "PSA B71 2312 (secundar kaynak; TR resmî tablosu B71 2302/2297 beklenir)",
-        "kapasite_litre": null
+        "viskozite": "0W-20",
+        "onay": "Stellantis 955535/01 / FPW9.55535/01 (önerilen ürün: Quartz FPW01) — resmî TR kılavuzu s.245",
+        "kapasite_litre": 3.5
       },
-      "kaynak": "secundar_grandland_b_mavidange",
-      "dogrulandi": false
+      "kaynak": "opel_grandland_b_2026_tr",
+      "dogrulandi": true
     },
     {
       "id": "opel-combo-e-1.2-puretech",

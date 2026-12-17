@@ -103,7 +103,7 @@
       "url": "https://oil-select.com/best-engine-oil-for-citroen-berlingo-1-5-bluehdi/"
     },
     "kia_oil_grades": {
-      "ad": "Kia resmi Engine Oil Grades and Capacities dokümanı",
+      "ad": "Kia resmî Engine Oil Grades and Capacities dokümanı (v23.08)",
       "url": "https://www.kia.com/content/dam/kwcms/kme/uk/en/assets/static/owners/service-maintenance/Oil-Grades-and-Capacities.pdf"
     },
     "mercedes_m282": {
@@ -221,6 +221,158 @@
     "togg_resmi": {
       "ad": "Togg resmi bilgisi (togg.com.tr)",
       "url": "https://www.togg.com.tr/t10f"
+    },
+    "fiat_egea_kilavuz_2016": {
+      "ad": "Fiat Egea Kullanım Kılavuzu 2016 (resmî, fiat.com.tr) — s.191-193",
+      "url": "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/Egea_Kullanim_Kilavuzu_2016.pdf"
+    },
+    "renault_katalog": {
+      "ad": "Renault Group resmî motor yağı kataloğu (Renault-Castrol GTX öneri tablosu)",
+      "url": "https://cdn.group.renault.com/ren/ua/2025/09/08/motor-oil-catalog.pdf.asset.pdf/58fd2c4229.pdf"
+    },
+    "ford_ranger_2022": {
+      "ad": "Ford Ranger Owner's Manual 2022 (resmî, CG3978en) — s.424-425",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3978en-202206-20220624182517-2022.pdf"
+    },
+    "ford_tourneo_2023": {
+      "ad": "Ford Tourneo Custom / Transit Custom Owner's Manual 2023 (resmî, CG3964en) — s.537",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3964en-202307-20231024102400.pdf"
+    },
+    "vw_grup_spesifikasyon": {
+      "ad": "Škoda Kamiq + SEAT Leon resmî kılavuzları — grubun benzinli/dizel yağ norm listeleri (kapasitesiz)",
+      "url": "https://www.skoda-auto.com/apps/manuals"
+    },
+    "fiat_doblo_kilavuz": {
+      "ad": "Fiat Doblo Kullanım Kılavuzu 2010, 2. baskı (resmî, fiat.com.tr) — s.240 Kapasiteler, s.241 Yağlar ve Sıvılar",
+      "url": "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzu/pro/doblo/2010/Doblo_Kullanim_Kilavuzu-2010-1.pdf"
+    },
+    "fiat_fiorino_kilavuz": {
+      "ad": "Fiat Fiorino Kullanım Kılavuzu 2011 (resmî, fiat.com.tr) — s.239-240",
+      "url": "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzu/pro/fiorino/2011/Fiorino_Kullanim_Kilavuzu_2011.pdf"
+    },
+    "fiat_panda_kilavuz_2012": {
+      "ad": "Fiat Yeni Panda Kullanım Kılavuzu 2012 (resmî, fiat.com.tr) — s.208, s.210",
+      "url": "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/panda/Panda_Kullanim_Kilavuzu_2012-2.pdf"
+    },
+    "fiat_panda_kilavuz_2020": {
+      "ad": "Fiat Panda Kullanım Kılavuzu 2020 (resmî, fiat.com.tr) — s.161-163",
+      "url": "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/panda%E2%80%93yeni%CC%87/Panda_Kullanim_Kilavuzu_2020.pdf"
+    },
+    "fiat_500_kilavuz_2015": {
+      "ad": "Fiat 500 Kullanım Kılavuzu 2015 (resmî, fiat.com.tr) — s.127-129",
+      "url": "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/fiat500/FIAT_500_Kullanim_Kilavuzu_2015.pdf"
+    },
+    "fiat_500_kilavuz_2020": {
+      "ad": "Fiat 500 (hibrit) Kullanım Kılavuzu 2020+ (resmî, fiat.com.tr) — s.153-154",
+      "url": "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/fiat500/2023/fiat-500-kullanim-kilavuzu.pdf"
+    },
+    "toyota_corolla_tmmt_2015": {
+      "ad": "Toyota Corolla TMMT Kullanım Kılavuzu (OM12F04E, E170, resmî turkiye.toyota.com.tr) — s.592-593",
+      "url": "https://turkiye.toyota.com.tr/Files/KILAVUZ/COROLLA/COROLLA_OM12F04T_05-15.pdf"
+    },
+    "toyota_corolla_hb_manual": {
+      "ad": "Toyota Corolla HB Kullanım Kılavuzu (OM12N21T, E210, resmî turkiye.toyota.com.tr) — s.660-661",
+      "url": "https://turkiye.toyota.com.tr/Files/KILAVUZ/COROLLA_HB/COROLLA_HB_OM12N21T.pdf"
+    },
+    "toyota_corolla_sedan_manual": {
+      "ad": "Toyota Corolla Sedan Benzinli Kullanım Kılavuzu (OM12N49T, E210, resmî turkiye.toyota.com.tr) — s.599-601",
+      "url": "https://turkiye.toyota.com.tr/Files/KILAVUZ/COROLLA/COROLLA_BENZ%C4%B0NL%C4%B0_OM12N49T.pdf"
+    },
+    "toyota_yaris_hv_manual": {
+      "ad": "Toyota Yaris Hybrid Owner's Manual (OM52G10E, XP210, resmî Toyota Europe) — s. specifications",
+      "url": "https://myportalcontent.toyota-europe.com/Manuals/toyota/YARIS+HV_OM_Europe_OM52G10E.pdf"
+    },
+    "toyota_chr_hv_manual": {
+      "ad": "Toyota C-HR Hybrid Owner's Manual (OM10538E, 1. nesil, resmî Toyota Europe)",
+      "url": "https://myportalcontent.toyota-europe.com/Manuals/toyota/C-HR_HV_OM_Europe_OM10538E.pdf"
+    },
+    "toyota_chr_gen2_manual": {
+      "ad": "Toyota C-HR Hibrit Kullanım Kılavuzu (OM9AJ31T, 2. nesil AX10, resmî turkiye.toyota.com.tr) — s.562-564",
+      "url": "https://turkiye.toyota.com.tr/Files/KILAVUZ/C-HR_HYBRID/CHR_HEV_OM9AJ31T.pdf"
+    },
+    "toyota_hilux_manual": {
+      "ad": "Toyota Hilux Kullanım Kılavuzu (OM0K287T, AN120/130, resmî turkiye.toyota.com.tr) — s.626-633",
+      "url": "https://turkiye.toyota.com.tr/Files/KILAVUZ/HILUX/HILUX_OM0K287T.pdf"
+    },
+    "hyundai_tucson_kilavuz": {
+      "ad": "Hyundai Tucson Tanıtma ve Kullanma Kılavuzu (NX4, resmî hyundai.com.tr) — s.8-9..8-13",
+      "url": "https://www.hyundai.com/content/dam/hyundai/tr/tr/data/marketing/manual/tucson/2019/tucson-2019.pdf"
+    },
+    "hyundai_i30_kilavuz": {
+      "ad": "Hyundai i30 PDe Tanıtma ve Kullanma Kılavuzu 2025 (resmî hyundai.com.tr) — s.8-11..8-13",
+      "url": "https://www.hyundai.com/content/dam/hyundai/tr/tr/data/marketing/manual/i30-pde/2025/i30-PDe.pdf"
+    },
+    "hyundai_kona_kilavuz": {
+      "ad": "Hyundai Kona (SX2) Tanıtma ve Kullanma Kılavuzu 2023, benzinli (resmî hyundai.com.tr) — s.2-16..2-17",
+      "url": "https://www.hyundai.com/content/dam/hyundai/tr/tr/data/marketing/manual/yeni-kona---benzinli/2023/Yeni-KONA-Benzinli-Kullanim-Kilavuzu.pdf"
+    },
+    "hyundai_elantra_kilavuz": {
+      "ad": "Hyundai Elantra (CN7) Tanıtma ve Kullanma Kılavuzu 2023 (resmî hyundai.com.tr) — s.2-12..2-15",
+      "url": "https://www.hyundai.com/content/dam/hyundai/tr/tr/data/marketing/manual/yeni-elantra/2023/Yeni-ELANTRA-Kullanim-Kilavuzu.pdf"
+    },
+    "hyundai_i10_kilavuz": {
+      "ad": "Hyundai i10 (AC3) Owner's Manual, yeni nesil (resmî Hyundai) — Specifications bölümü",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/i10+AC3pdf"
+    },
+    "opel_astra_k_2020": {
+      "ad": "Opel Astra K Owner's Manual 2020.08 baskı (resmî, ID-OASKOBSE2008) — s.275",
+      "url": "https://public-servicebox.opel.com/OVddb/OV/en_GB/Astra_K/2016_2021/2020_08/manual_user/ID-OASKOBSE2008-en_23_online.pdf"
+    },
+    "opel_crossland_2023": {
+      "ad": "Opel Crossland Owner's Manual 2023.02 baskı (resmî, ID-OCDAOBSE2302) — s.280-281 yağ tablosu; s.274 Türkiye=ülke grubu 4",
+      "url": "https://public-servicebox.opel.com/OVddb/OV/en_GB/Crossland_X/2023_2028/2023_02/manual_user/ID-OCDAOBSE2302-en_21_online.pdf"
+    },
+    "opel_grandland_x_2021": {
+      "ad": "Opel Grandland X Owner's Manual 2021.08 baskı (resmî, ID-OGDAOBSE2108) — s.251-252 yağ tablosu; s.246 Türkiye=ülke grubu 4",
+      "url": "https://public-servicebox.opel.com/OVddb/OV/en_GB/Grandland_X/2018_2023/2021_08/manual_user/ID-OGDAOBSE2108-en_23_online.pdf"
+    },
+    "opel_combo_e_2021": {
+      "ad": "Opel Combo Owner's Manual 2021.11 baskı (resmî, ID-OCBEOBSE2111) — s.279-281 yağ tablosu; s.275 Türkiye=ülke grubu 4",
+      "url": "https://public-servicebox.opel.com/OVddb/OV/en_GB/Combo_E/2019_2025/2021_11/manual_user/ID-OCBEOBSE2111-en_16_online.pdf"
+    },
+    "opel_grandland_b_2025": {
+      "ad": "Opel Grandland Owner's Manual 2025.04 baskı (resmî) — yağ spesifikasyonunu satıcı servis föyüne havale ediyor (tablo yok)",
+      "url": "https://public-servicebox.opel.com/OVddb/OV/en_GB/Grandland_B/2024_2029/2025_04/manual_user/OGRANBO2504en-1_online.pdf"
+    },
+    "secundar_grandland_b_mavidange": {
+      "ad": "MaVidange — Opel Grandland (yeni nesil) motor yağı önerisi (secundar)",
+      "url": "https://mavidange.net/quelle-huile-moteur-pour-opel-grandland/"
+    },
+    "secundar_208_vti_iems": {
+      "ad": "IEMS — Peugeot 208 I 1.2 VTi 82 motor yağı 5W-30 PSA B71 2290 (secundar)",
+      "url": "https://iems.fr/quelle-huile-moteur-peugeot-208-1-2-essence-82-cv/"
+    },
+    "secundar_308_3nesil_autodoc": {
+      "ad": "AUTODOC — Peugeot 308 (III, 2021+) 1.2 PureTech yağ rehberi: Stellantis FPW9.55535/03 5W-30 (secundar)",
+      "url": "https://www.autodoc.co.uk/info/peugeot-308-oil-type-complete-engine-oil-guide-for-uk-drivers"
+    },
+    "ford_focus_c346": {
+      "ad": "Ford Focus (C346) resmî kılavuz — Maintenance > Technical Specifications ve Capacities (fordservicecontent.com, Focus Mk3)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=2212&languageCode=en&countryCode=USA&moidRef=G552700&Uid=G1352113&ProcUid=G1356621&userMarket=USA&div=f&vFilteringEnabled=False&buildtype=web"
+    },
+    "ford_kuga_2014": {
+      "ad": "Ford Kuga Owner's Manual 2014 (resmî, CG3585en enGBR, 08/2014) — s.204 (yağ spesifikasyonu), s.227 (1.5L EcoBoost kapasite)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/ENUSA_CG3585_KGS_og_201408.pdf"
+    },
+    "ford_kuga_2021": {
+      "ad": "Ford Kuga Owner's Manual (resmî, CG3851en enGBR, 2021/04) — s.414-415 (1.5L EcoBoost yağ + kapasite)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3851en-202104-20210407114440.pdf"
+    },
+    "honda_crv_2025": {
+      "ad": "Honda CR-V 2025 Owner's Manual (resmî ABD baskısı) — Specifications s.665: 1.5L benzinli 0W-20, 3,5 L (filtre dâhil)",
+      "url": "https://serra-honda-grandville.s3.amazonaws.com/brochures/2025/2025_cr-v_owners_manual.pdf"
+    },
+    "suzuki_vitara_99011": {
+      "ad": "Suzuki Vitara Owner's Manual 99011U74SB6-02E (resmî Suzuki, suzukimanuals.com.au) — Engine oil and filter s.7-47, Specifications s.11-8 (K14D 0W-20 / 3,6 L; K14C 5W-30 / 3,3 L)",
+      "url": "https://www.suzukimanuals.com.au/assets/Owners-Manuals/Vitara-WEB_99011U74SB6-02E.pdf"
+    },
+    "nissan_xtrail_t33": {
+      "ad": "Nissan X-Trail (T33) Owner's Manual OM24EN-0T33E1EUR (resmî Nissan Europe, 07/2024) — s.432-433: KR15DDT 0W-20 SP, 4,7 L",
+      "url": "https://libs-europe.nissan-cdn.net/nissan-prod-iom/gb/en/xtrail_0t33_e1_2024/pdf/om24en-0t33e1eur.pdf"
+    },
+    "nissan_navara_d23": {
+      "ad": "Nissan Navara (D23) Owner's Manual OM18E00D23G0T (resmî Nissan) — s.9-2: YS23DDT 6,7 L / YS23DDTT 6,3 L, 5W-30 ACEA C3 veya C4",
+      "url": "https://www.nissan.co.th/content/dam/Nissan/th/owners/OwnerManual-170612/Owner-Manual-EN-D23-A_OM18E00D23G0T_WEB.pdf"
     }
   },
   "kayitlar": [
@@ -235,7 +387,7 @@
         "Sandero"
       ],
       "yag": {
-        "viskozite": "0W-20 (tercih) / 5W-30 (alternatif)",
+        "viskozite": "5W-30 (katalog) / 0W-20 (yalnız RN17 FE uygulamaları)",
         "onay": "Renault RN17 / RN17 FE",
         "kapasite_litre": 3.7
       },
@@ -253,8 +405,8 @@
         "Ardıç"
       ],
       "yag": {
-        "viskozite": "0W-20 / 5W-30",
-        "onay": "Renault RN17 / RN17 FE",
+        "viskozite": "5W-30",
+        "onay": "Renault RN17 (katalog: 1.3 TCe PF)",
         "kapasite_litre": 4.0
       },
       "kaynak": "renault_clio",
@@ -272,78 +424,10 @@
       ],
       "yag": {
         "viskozite": "5W-30 (ACEA C4, düşük küllü)",
-        "onay": "Renault RN0720",
+        "onay": "Renault RN17 (katalog: 1.5 Blue dCi 95/115 DPF); RN720 yalnız eski 1.5 dCi DPF",
         "kapasite_litre": 4.3
       },
       "kaynak": "renault_clio",
-      "dogrulandi": true
-    },
-    {
-      "id": "fiat-1.4-16v",
-      "marka": "Fiat",
-      "motor": "1.4 16V 95 HP benzinli (Egea)",
-      "modeller": [
-        "Egea Sedan",
-        "Egea Cross",
-        "Egea Hatchback"
-      ],
-      "yag": {
-        "viskozite": "5W-40",
-        "onay": "ACEA C3 / API SN (Selenia K P.E.)",
-        "kapasite_litre": 2.95
-      },
-      "kaynak": "fiat_egea",
-      "dogrulandi": true
-    },
-    {
-      "id": "fiat-1.6-etorq",
-      "marka": "Fiat",
-      "motor": "1.6 E.TorQ benzinli (Egea)",
-      "modeller": [
-        "Egea Sedan",
-        "Egea Hatchback"
-      ],
-      "yag": {
-        "viskozite": "0W-30",
-        "onay": "ACEA C2 (Selenia DIGITEK P.E.)",
-        "kapasite_litre": 4.7
-      },
-      "kaynak": "fiat_egea",
-      "dogrulandi": true
-    },
-    {
-      "id": "fiat-1.3-multijet",
-      "marka": "Fiat",
-      "motor": "1.3 MultiJet 95 HP dizel (Euro 6 / Euro 6 ECO)",
-      "modeller": [
-        "Egea Sedan",
-        "Egea Cross",
-        "Doblo",
-        "Panda"
-      ],
-      "yag": {
-        "viskozite": "0W-20 (Euro 6) / 0W-30 (Euro 5)",
-        "onay": "Fiat 9.55535-DS1 / Selenia WR Forward",
-        "kapasite_litre": 3.9
-      },
-      "kaynak": "fiat_egea",
-      "dogrulandi": true
-    },
-    {
-      "id": "fiat-1.6-multijet",
-      "marka": "Fiat",
-      "motor": "1.6 MultiJet 115/120 HP dizel",
-      "modeller": [
-        "Egea Sedan",
-        "Egea Cross",
-        "Doblo"
-      ],
-      "yag": {
-        "viskozite": "0W-20",
-        "onay": "Fiat 9.55535-DS1 / Selenia WR Forward",
-        "kapasite_litre": 4.8
-      },
-      "kaynak": "fiat_egea",
       "dogrulandi": true
     },
     {
@@ -536,11 +620,11 @@
         "Yaris"
       ],
       "yag": {
-        "viskozite": "0W-16 (alternatif 0W-20)",
-        "onay": "ACEA C5 / API SP",
-        "kapasite_litre": 3.6
+        "viskozite": "0W-20 (üretim dolgusu; bulunamıyorsa 5W-30)",
+        "onay": "API SL/SM/SN veya ILSAC çok sınıflı",
+        "kapasite_litre": 3.7
       },
-      "kaynak": "toyota_yaris_hybrid",
+      "kaynak": "toyota_yaris_hv_manual",
       "dogrulandi": true
     },
     {
@@ -566,11 +650,11 @@
         "C-HR"
       ],
       "yag": {
-        "viskozite": "0W-16 (alternatif 0W-20)",
-        "onay": "API SP / ILSAC GF-6A",
+        "viskozite": "0W-20 (üretim dolgusu; bulunamıyorsa 5W-30; 0W-16 yalnız 2. nesil M20A-FXS'te)",
+        "onay": "API SL/SM/SN veya ILSAC çok sınıflı",
         "kapasite_litre": 4.2
       },
-      "kaynak": "toyota_chr_hybrid",
+      "kaynak": "toyota_chr_hv_manual",
       "dogrulandi": true
     },
     {
@@ -718,11 +802,11 @@
         "208 II"
       ],
       "yag": {
-        "viskozite": "0W-30",
-        "onay": "PSA B71 2312 (ACEA C2)",
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4 (EB2DT/EB2DTS motor kodları resmî tabloda)",
         "kapasite_litre": 3.5
       },
-      "kaynak": "brava_208_puretech",
+      "kaynak": "opel_crossland_2023",
       "dogrulandi": true
     },
     {
@@ -748,11 +832,11 @@
         "3008 II"
       ],
       "yag": {
-        "viskozite": "0W-30",
-        "onay": "PSA B71 2312 (ACEA C2)",
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4 (EB2ADTS motor kodu resmî Grandland X tablosunda)",
         "kapasite_litre": 3.5
       },
-      "kaynak": "oilselect_3008",
+      "kaynak": "opel_grandland_x_2021",
       "dogrulandi": true
     },
     {
@@ -763,11 +847,11 @@
         "C3 III"
       ],
       "yag": {
-        "viskozite": "0W-30",
-        "onay": "PSA B71 2312 (ACEA C2)",
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4 (EB2FA/EB2ADT motor kodları resmî Crossland tablosunda)",
         "kapasite_litre": null
       },
-      "kaynak": "oilselect_c3_puretech",
+      "kaynak": "opel_crossland_2023",
       "dogrulandi": true
     },
     {
@@ -793,11 +877,11 @@
         "Berlingo III"
       ],
       "yag": {
-        "viskozite": "5W-30",
-        "onay": "PSA B71 2290 (ACEA C2)",
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4 (DV5R* motor kodları resmî Combo E tablosunda)",
         "kapasite_litre": 3.8
       },
-      "kaynak": "oilselect_berlingo",
+      "kaynak": "opel_combo_e_2021",
       "dogrulandi": true
     },
     {
@@ -1181,22 +1265,6 @@
       "dogrulandi": true
     },
     {
-      "id": "fiat-doblo-1.6-multijet-doblo",
-      "marka": "Fiat",
-      "motor": "1.6 MultiJet (105 HP, 66 kW, 2010-2016)",
-      "modeller": [
-        "Doblo",
-        "Doblo Cargo"
-      ],
-      "yag": {
-        "viskozite": "5W-30",
-        "onay": "Fiat 9.55535-S1 (ACEA C2)",
-        "kapasite_litre": 4.9
-      },
-      "kaynak": "fiat_doblo_spec",
-      "dogrulandi": true
-    },
-    {
       "id": "vw-golf-1.4-tsi-ea211",
       "marka": "Volkswagen / Audi / Seat / Skoda",
       "motor": "1.4 TSI (EA211, 1395 cc turbo benzinli, 122-150 hp)",
@@ -1205,12 +1273,12 @@
         "Passat"
       ],
       "yag": {
-        "viskozite": "5W-30 / 5W-40",
-        "onay": "VW 502.00 (sabit bakım) / VW 504.00 (LongLife)",
-        "kapasite_litre": 4.0
+        "viskozite": "5W-30 (VW 504.00) / 5W-40 (VW 502.00)",
+        "onay": "VW 504.00 / VW 502.00 — grup resmî benzinli norm listesi (SEAT/Skoda kılavuzları); kapasite kılavuz tablosu bulununca girilecek",
+        "kapasite_litre": null
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": true
     },
     {
       "id": "vw-golf-gti-2.0-tsi-ea888",
@@ -1221,11 +1289,11 @@
       ],
       "yag": {
         "viskozite": "5W-30 / 5W-40",
-        "onay": "VW 502.00",
-        "kapasite_litre": 4.6
+        "onay": "VW 502.00 — grup resmî benzinli norm listesi; GTI'ın kendi kılavuz tablosu bulununca kesinleşecek",
+        "kapasite_litre": null
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": true
     },
     {
       "id": "renault-0.9-tce-h4b",
@@ -1239,11 +1307,11 @@
       ],
       "yag": {
         "viskozite": "5W-40",
-        "onay": "Renault RN0700 / RN0710",
+        "onay": "Renault RN710 (katalog: Clio IV 0.9 TCe); RN17 uyumlu",
         "kapasite_litre": 3.5
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "renault_katalog",
+      "dogrulandi": true
     },
     {
       "id": "toyota-corolla-1.33-vvti",
@@ -1253,42 +1321,42 @@
         "Corolla"
       ],
       "yag": {
-        "viskozite": "0W-20 (tercih) / 5W-30 (alternatif)",
-        "onay": "API SP / ILSAC GF-6",
+        "viskozite": "0W-20 (üretim dolgusu; bulunamıyorsa 5W-30, sonraki değişimde 0W-20)",
+        "onay": "API SL 'Energy-Conserving'/SM/SN 'Resource-Conserving' veya ILSAC",
         "kapasite_litre": 3.4
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "toyota_corolla_tmmt_2015",
+      "dogrulandi": true
     },
     {
       "id": "hyundai-tucson-1.6-tgdi",
       "marka": "Hyundai",
-      "motor": "1.6 T-GDI (G4FJ, 1591 cc turbo benzinli)",
+      "motor": "1.6 T-GDI benzinli (Tucson NX4, 2020+; kılavuz: 'Benzinli 1.6 T-GDI')",
       "modeller": [
         "Tucson"
       ],
       "yag": {
-        "viskozite": "5W-30",
-        "onay": "API SP / ACEA A5-B5",
+        "viskozite": "0W-30 (kılavuz önerisi: Shell Helix Ultra ECT C2/C3 0W-30; tablo: 5W-30/10W-30/0W-20-30/5W-30-40/10W-30-40/0W-30-40)",
+        "onay": "ACEA C2/C3",
         "kapasite_litre": null
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "hyundai_tucson_kilavuz",
+      "dogrulandi": true
     },
     {
       "id": "hyundai-tucson-1.6-crdi",
       "marka": "Hyundai",
-      "motor": "1.6 CRDi (D4FD, 1582 cc dizel, DPF)",
+      "motor": "1.6 CRDi dizel (Smartstream D1.6 TCI, Tucson NX4 2020+; 48V MHEV dâhil)",
       "modeller": [
         "Tucson"
       ],
       "yag": {
-        "viskozite": "0W-30",
-        "onay": "ACEA C2 (düşük küllü, DPF uyumlu)",
+        "viskozite": "5W-30 (kılavuz önerisi: Shell Helix Ultra AP 5W-30 [C3] / AP-L 5W-30 [C2])",
+        "onay": "ACEA C5 veya C2 veya C3",
         "kapasite_litre": null
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "hyundai_tucson_kilavuz",
+      "dogrulandi": true
     },
     {
       "id": "ford-focus-1.6-tivct",
@@ -1298,27 +1366,27 @@
         "Focus"
       ],
       "yag": {
-        "viskozite": "5W-30",
-        "onay": "Ford WSS-M2C913-C / WSS-M2C913-D",
+        "viskozite": "5W-20 (kılavuzda benzinli için birincil; 5W-30 yalnız alternatif)",
+        "onay": "Ford WSS-M2C948-B (alternatif: 5W-30 WSS-M2C913-C, 1.0 EcoBoost dışı tüm benzinli)",
         "kapasite_litre": 4.1
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "ford_focus_c346",
+      "dogrulandi": true
     },
     {
       "id": "ford-kuga-1.5-ecoboost",
       "marka": "Ford",
-      "motor": "1.5 EcoBoost (GTDA, 1498 cc turbo benzinli)",
+      "motor": "1.5 EcoBoost (GTDA, 1498 cc turbo benzinli; Kuga Mk2 CBS)",
       "modeller": [
         "Kuga"
       ],
       "yag": {
-        "viskozite": "5W-30",
-        "onay": "Ford WSS-M2C913-C / WSS-M2C913-D",
-        "kapasite_litre": null
+        "viskozite": "5W-20 (kılavuzda benzinli için birincil; 5W-30 yalnız alternatif)",
+        "onay": "Ford WSS-M2C948-B (tamamlama: 5W-20 ACEA A5/B5, servis aralığında en fazla 0,5 L)",
+        "kapasite_litre": 4.05
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "ford_kuga_2014",
+      "dogrulandi": true
     },
     {
       "id": "opel-astra-k-1.4-turbo",
@@ -1328,12 +1396,12 @@
         "Astra K"
       ],
       "yag": {
-        "viskozite": "5W-30",
-        "onay": "GM dexos2 / ACEA C3",
+        "viskozite": "0W-20 / 5W-30",
+        "onay": "dexos1 Gen2 / OV0401547 (resmî Astra K 2020.08 kılavuzu s.275: B14XFT; dexos/OV040 yoksa benzinli için en fazla 1 L ACEA A3/B3 veya C3)",
         "kapasite_litre": 4.0
       },
-      "kaynak": "katalog_bekler",
-      "dogrulandi": false
+      "kaynak": "opel_astra_k_2020",
+      "dogrulandi": true
     },
     {
       "id": "peugeot-308-1.2-puretech",
@@ -1343,12 +1411,1191 @@
         "308"
       ],
       "yag": {
-        "viskozite": "0W-30",
-        "onay": "PSA B71 2312 / ACEA C2",
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4 (EB2ADT/EB2ADTS motor kodları resmî Grandland X tablosunda)",
         "kapasite_litre": null
       },
-      "kaynak": "katalog_bekler",
+      "kaynak": "opel_grandland_x_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-egea-1.4-fire-95",
+      "marka": "Fiat",
+      "motor": "1.4 16v 95 HP (Fire benzinli)",
+      "modeller": [
+        "Egea Hatchback",
+        "Egea Sedan",
+        "Egea Cross"
+      ],
+      "yag": {
+        "viskozite": "5W-40",
+        "onay": "Fiat 9.55535-S2, ACEA C3 / API SN (orijinal: Selenia K P.E.)",
+        "kapasite_litre": 2.95
+      },
+      "kaynak": "fiat_egea_kilavuz_2016",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-egea-1.6-etorq",
+      "marka": "Fiat",
+      "motor": "1.6 E.TorQ (Evo, benzinli)",
+      "modeller": [
+        "Egea Hatchback",
+        "Egea Sedan",
+        "Egea Cross"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "Fiat 9.55535-GS1 veya MS.90048, ACEA C2 / API SN (orijinal: Selenia DIGITEK P.E.)",
+        "kapasite_litre": 4.7
+      },
+      "kaynak": "fiat_egea_kilavuz_2016",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-egea-1.4-tjet-120-lpg",
+      "marka": "Fiat",
+      "motor": "1.4 T-Jet 120 HP (LPG'li versiyonlar)",
+      "modeller": [
+        "Egea Hatchback",
+        "Egea Sedan",
+        "Egea Cross"
+      ],
+      "yag": {
+        "viskozite": "5W-40",
+        "onay": "Fiat 9.55535-T2, ACEA C3 / API SN (orijinal: Selenia MULTIPOWER GAS 5W-40)",
+        "kapasite_litre": 3.4
+      },
+      "kaynak": "fiat_egea_kilavuz_2016",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-egea-1.3-mjt-95-e5",
+      "marka": "Fiat",
+      "motor": "1.3 MultiJet 95 HP (Euro 5 dizel)",
+      "modeller": [
+        "Egea Hatchback",
+        "Egea Sedan",
+        "Egea Cross"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Fiat 9.55535-S1, ACEA C2 (orijinal: Selenia WR P.E.)",
+        "kapasite_litre": 3.2
+      },
+      "kaynak": "fiat_egea_kilavuz_2016",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-egea-1.3-mjt-95-e6",
+      "marka": "Fiat",
+      "motor": "1.3 MultiJet 95 HP (Euro 6 / E6 ECO dizel)",
+      "modeller": [
+        "Egea Hatchback",
+        "Egea Sedan",
+        "Egea Cross"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "Fiat 9.55535-DS1 veya MS.90047, ACEA C2 (orijinal: Selenia WR FORWARD)",
+        "kapasite_litre": 3.9
+      },
+      "kaynak": "fiat_egea_kilavuz_2016",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-egea-1.6-mjt-120",
+      "marka": "Fiat",
+      "motor": "1.6 MultiJet 120 HP (dizel)",
+      "modeller": [
+        "Egea Hatchback",
+        "Egea Sedan",
+        "Egea Cross"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "Fiat 9.55535-DS1 veya MS.90047, ACEA C2 (orijinal: Selenia WR FORWARD)",
+        "kapasite_litre": 4.8
+      },
+      "kaynak": "fiat_egea_kilavuz_2016",
+      "dogrulandi": true
+    },
+    {
+      "id": "renault-taliant-1.0",
+      "marka": "Renault / Dacia",
+      "motor": "1.0 SCe / 1.0 TCe 90 (benzinli + ECO-G LPG; Logan III/Sandero III motor ailesi)",
+      "modeller": [
+        "Taliant"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Renault RN17 (SCe/TCe PF satırı; RN17, RN0700/RN0710'un yerine geçer)",
+        "kapasite_litre": null
+      },
+      "kaynak": "renault_katalog",
+      "dogrulandi": true
+    },
+    {
+      "id": "renault-ardic-1.0-sce",
+      "marka": "Renault / Dacia",
+      "motor": "1.0 SCe (Logan III)",
+      "modeller": [
+        "Ardıç"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Renault RN17 (katalog: Logan III SCe)",
+        "kapasite_litre": null
+      },
+      "kaynak": "renault_katalog",
+      "dogrulandi": true
+    },
+    {
+      "id": "renault-kangoo-1.3-tce",
+      "marka": "Renault",
+      "motor": "1.3 TCe (Kangoo III, benzinli/hybrid)",
+      "modeller": [
+        "Kangoo"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Renault RN17 (Kangoo III 1.3 TCe PF satırı)",
+        "kapasite_litre": null
+      },
+      "kaynak": "renault_katalog",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-ranger-2.0-ecoblue",
+      "marka": "Ford",
+      "motor": "2.0 EcoBlue dizel (single/bi-turbo, 2022+ TRB nesli)",
+      "modeller": [
+        "Ranger"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Ford WSS-M2C913-D (tamamlama: ACEA A5/B5 5W-30, servis aralığında en fazla 1 L)",
+        "kapasite_litre": 8.1
+      },
+      "kaynak": "ford_ranger_2022",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-ranger-3.0-dizel",
+      "marka": "Ford",
+      "motor": "3.0 V6 dizel (2022+ TRB nesli)",
+      "modeller": [
+        "Ranger"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Ford WSS-M2C913-D / ACEA A5/B5 (orijinal: Motorcraft)",
+        "kapasite_litre": 8.9
+      },
+      "kaynak": "ford_ranger_2022",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-tourneo-custom-2.0-ecoblue",
+      "marka": "Ford",
+      "motor": "2.0 EcoBlue dizel (Tourneo Custom, 2024+ TTU nesli)",
+      "modeller": [
+        "Tourneo Custom"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Ford WSS-M2C913-D (tamamlama: ACEA A5/B5 5W-30, servis aralığında en fazla 1 L)",
+        "kapasite_litre": 9.3
+      },
+      "kaynak": "ford_tourneo_2023",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-tourneo-custom-phev",
+      "marka": "Ford",
+      "motor": "Tourneo Custom PHEV (fişli hibrit, 2024+ TTU nesli)",
+      "modeller": [
+        "Tourneo Custom"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "Ford WSS-M2C954-A1",
+        "kapasite_litre": 7.1
+      },
+      "kaynak": "ford_tourneo_2023",
+      "dogrulandi": true
+    },
+    {
+      "id": "vw-tiguan-1.5-tsi-evo",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.5 TSI evo (EA211 evo, 96kW/110kW benzinli)",
+      "modeller": [
+        "Tiguan"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00)",
+        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
       "dogrulandi": false
+    },
+    {
+      "id": "vw-tiguan-2.0-tdi-ea288",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "2.0 TDI SCR (EA288 evo, 110-147kW dizel, DPF'li)",
+      "modeller": [
+        "Tiguan"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 507.00) / 0W-20 (VW 509.00)",
+        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "vw-tiguan-2.0-tsi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "2.0 TSI (EA888, 4Motion benzinli)",
+      "modeller": [
+        "Tiguan"
+      ],
+      "yag": {
+        "viskozite": "5W-30 / 5W-40",
+        "onay": "VW 502.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "vw-t-roc-1.5-tsi-evo",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.5 TSI evo (EA211 evo benzinli)",
+      "modeller": [
+        "T-Roc"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00)",
+        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "vw-t-roc-2.0-tdi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "2.0 TDI SCR (EA288 dizel, DPF'li)",
+      "modeller": [
+        "T-Roc"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 507.00)",
+        "onay": "VW 507.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "vw-caddy-1.5-tsi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.5 TSI (Caddy 5, MQB benzinli)",
+      "modeller": [
+        "Caddy"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00)",
+        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "vw-caddy-2.0-tdi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "2.0 TDI (Caddy 5, DPF'li dizel)",
+      "modeller": [
+        "Caddy"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 507.00)",
+        "onay": "VW 507.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "skoda-kamiq-1.0-tsi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.0 TSI (EA211, 70/85kW benzinli)",
+      "modeller": [
+        "Kamiq"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 504.00) / 0W-20 (VW 508.00)",
+        "onay": "VW 504.00 / VW 508.00, ACEA C3/C5 (Kamiq resmî kılavuzu s.138; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "skoda-karoq-2.0-tdi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "2.0 TDI SCR (EA288, DPF'li dizel)",
+      "modeller": [
+        "Karoq"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 507.00) / 0W-20 (VW 509.00)",
+        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "skoda-superb-1.5-tsi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.5 TSI evo (Superb IV benzinli)",
+      "modeller": [
+        "Superb"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00)",
+        "onay": "VW 508.00 / VW 504.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "skoda-superb-2.0-tdi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "2.0 TDI SCR (Superb IV, DPF'li dizel)",
+      "modeller": [
+        "Superb"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 507.00) / 0W-20 (VW 509.00)",
+        "onay": "VW 507.00 / VW 509.00 (grup dizel norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "seat-arona-1.0-tsi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.0 TSI (Arona benzinli)",
+      "modeller": [
+        "Arona"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 504.00) / 0W-20 (VW 508.00)",
+        "onay": "VW 504.00 / VW 508.00 (grup benzinli norm listesi; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "seat-leon-1.5-tsi-evo",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "1.5 TSI evo (Leon benzinli)",
+      "modeller": [
+        "Leon"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (VW 508.00) / 5W-30 (VW 504.00/502.00)",
+        "onay": "VW 508.00 / VW 504.00 / VW 502.00 (Leon resmî kılavuzu s.325; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "seat-leon-2.0-tdi",
+      "marka": "Volkswagen / Audi / Seat / Skoda",
+      "motor": "2.0 TDI (Leon, DPF'li dizel)",
+      "modeller": [
+        "Leon"
+      ],
+      "yag": {
+        "viskozite": "5W-30 (VW 507.00)",
+        "onay": "VW 507.00 (Leon resmî kılavuzu s.325: DPF'li dizelde yalnız 507.00; kapasite katalog teyidi bekliyor)",
+        "kapasite_litre": null
+      },
+      "kaynak": "vw_grup_spesifikasyon",
+      "dogrulandi": false
+    },
+    {
+      "id": "fiat-doblo-1.3-multijet-2010",
+      "marka": "Fiat",
+      "motor": "1.3 MultiJet (2010+ 2. nesil dizel)",
+      "modeller": [
+        "Doblo",
+        "Doblo Cargo",
+        "Doblo Combi"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Fiat 9.55535-S1, ACEA C2 (orijinal: Selenia WR P.E.)",
+        "kapasite_litre": 3.2
+      },
+      "kaynak": "fiat_doblo_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-doblo-1.6-multijet-2010",
+      "marka": "Fiat",
+      "motor": "1.6 MultiJet 105 HP (2010+ 2. nesil dizel)",
+      "modeller": [
+        "Doblo",
+        "Doblo Cargo",
+        "Doblo Combi"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Fiat 9.55535-S1, ACEA C2 (orijinal: Selenia WR P.E.)",
+        "kapasite_litre": 4.9
+      },
+      "kaynak": "fiat_doblo_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-fiorino-1.3-multijet-75-95",
+      "marka": "Fiat",
+      "motor": "1.3 MultiJet 75/95 HP (2008+ dizel)",
+      "modeller": [
+        "Fiorino",
+        "Fiorino Cargo",
+        "Qubo"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Fiat 9.55535-S1, ACEA C2 (orijinal: Selenia WR P.E.)",
+        "kapasite_litre": 3.2
+      },
+      "kaynak": "fiat_fiorino_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-panda-1.2-69",
+      "marka": "Fiat",
+      "motor": "1.2 8V 69 HP (Fire benzinli, 2012+ 3. nesil)",
+      "modeller": [
+        "Panda",
+        "Panda Cross"
+      ],
+      "yag": {
+        "viskozite": "5W-40",
+        "onay": "Fiat 9.55535-S2, ACEA C3 (orijinal: Selenia K P.E.)",
+        "kapasite_litre": 2.8
+      },
+      "kaynak": "fiat_panda_kilavuz_2020",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-panda-0.9-twinair",
+      "marka": "Fiat",
+      "motor": "0.9 TwinAir 65 HP / TwinAir Turbo 85 HP (2012+ 3. nesil benzinli)",
+      "modeller": [
+        "Panda",
+        "Panda Cross"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "Fiat 9.55535-GS1, ACEA C2 / API SN (orijinal: Selenia DIGITEK P.E.)",
+        "kapasite_litre": 3.2
+      },
+      "kaynak": "fiat_panda_kilavuz_2020",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-panda-1.0-hybrid",
+      "marka": "Fiat",
+      "motor": "1.0 FireFly 70 HP (Panda Hybrid, BSG destekli mild-hibrit, 2020+)",
+      "modeller": [
+        "Panda",
+        "Panda Cross"
+      ],
+      "yag": {
+        "viskozite": "5W-40",
+        "onay": "Fiat 9.55535-S2, ACEA C3 (orijinal: Selenia K P.E.)",
+        "kapasite_litre": 2.5
+      },
+      "kaynak": "fiat_panda_kilavuz_2020",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-500-1.2-69",
+      "marka": "Fiat",
+      "motor": "1.2 8V 69 HP (Fire benzinli, 312 seri)",
+      "modeller": [
+        "500",
+        "500C"
+      ],
+      "yag": {
+        "viskozite": "5W-40",
+        "onay": "Fiat 9.55535-S2, ACEA C3 (orijinal: Selenia K P.E.)",
+        "kapasite_litre": 2.8
+      },
+      "kaynak": "fiat_500_kilavuz_2015",
+      "dogrulandi": true
+    },
+    {
+      "id": "fiat-500-1.0-hybrid-gse",
+      "marka": "Fiat",
+      "motor": "1.0 FireFly 70 HP (500 Hybrid GSE, mild-hibrit, 2020+ 312 seri)",
+      "modeller": [
+        "500"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "Fiat 9.55535-DM1, ACEA C5 (orijinal: Selenia ECO2)",
+        "kapasite_litre": 2.5
+      },
+      "kaynak": "fiat_500_kilavuz_2020",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-corolla-hb-1.2-turbo",
+      "marka": "Toyota",
+      "motor": "1.2 Turbo benzinli (8NR-FTS, 1197 cc; E210 HB, 2019+ TR)",
+      "modeller": [
+        "Corolla Hatchback"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (yedek: 5W-30; sonraki değişimde 0W-20'ye dönülmeli)",
+        "onay": "API SL/SM/SN/SN PLUS veya ILSAC çok sınıflı",
+        "kapasite_litre": 4.0
+      },
+      "kaynak": "toyota_corolla_hb_manual",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-corolla-sedan-1.6-valvematic",
+      "marka": "Toyota",
+      "motor": "1.6 Valvematic benzinli (1ZR-FAE, 1598 cc; E210 sedan benzinli, TR)",
+      "modeller": [
+        "Corolla"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (yedek: 5W-30; sonraki değişimde 0W-20'ye dönülmeli)",
+        "onay": "API SL/SM/SN/SN PLUS veya ILSAC çok sınıflı",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "toyota_corolla_sedan_manual",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-c-hr-2.0-hybrid",
+      "marka": "Toyota",
+      "motor": "2.0 Hybrid benzinli (M20A-FXS, 1987 cc; C-HR 2. nesil AX10, 2023+)",
+      "modeller": [
+        "C-HR"
+      ],
+      "yag": {
+        "viskozite": "0W-16 (tercih edilen; bulunamıyorsa 0W-20, sonraki değişimde 0W-16)",
+        "onay": "0W-16: API SN/SN PLUS/SP 'Resource-Conserving' veya ILSAC GF-6B; 0W-20/5W-30: API SM/SN/SN PLUS/SP veya ILSAC GF-6A",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "toyota_chr_gen2_manual",
+      "dogrulandi": true
+    },
+    {
+      "id": "toyota-hilux-2.8-diesel",
+      "marka": "Toyota",
+      "motor": "2.8 D-4D dizel (1GD-FTV, 2755 cc; AN120/AN130, 2015+ EURO V/VI)",
+      "modeller": [
+        "Hilux"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (üretim dolgusu; soğuk hava/yakıt ekonomisi için tercih edilen)",
+        "onay": "ACEA C2 (kılavuz: farklı yağ katalitik konvertöre zarar verebilir)",
+        "kapasite_litre": 7.5
+      },
+      "kaynak": "toyota_hilux_manual",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-i30-tgdi-mhev",
+      "marka": "Hyundai",
+      "motor": "Smartstream G1.0 T-GDI (120 PS) / G1.5 T-GDI (160 PS) 48V MHEV (i30 PDe, 2024+; kılavuzda tek yağ satırı)",
+      "modeller": [
+        "i30"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (kılavuz önerisi: Shell API SN PLUS 0W-20)",
+        "onay": "API SN PLUS/SP veya ILSAC GF-6",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "hyundai_i30_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-kona-1.0-tgdi",
+      "marka": "Hyundai",
+      "motor": "Smartstream G1.0 T-GDi / G1.0 T-GDi 48V MHEV (Kona SX2, 2023+)",
+      "modeller": [
+        "Kona"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "API SN PLUS/SP veya ILSAC GF-6",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "hyundai_kona_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-kona-1.6-tgdi",
+      "marka": "Hyundai",
+      "motor": "Smartstream G1.6 T-GDi (Kona SX2, 2023+)",
+      "modeller": [
+        "Kona"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (SAE 0W-20)",
+        "onay": "API SN PLUS/SP veya ILSAC GF-6",
+        "kapasite_litre": 4.8
+      },
+      "kaynak": "hyundai_kona_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-elantra-1.6-mpi",
+      "marka": "Hyundai",
+      "motor": "1.6 benzinli (CN7, 2021+; kılavuzda 'Smartstream G1.6' 3,8 L ve '1.6 D-CVVT' 3,6 L satırları)",
+      "modeller": [
+        "Elantra"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (sıcak iklim alternatifi: 5W-30 ACEA A5/B5)",
+        "onay": "API SN PLUS/SP veya ILSAC GF-6",
+        "kapasite_litre": 3.8
+      },
+      "kaynak": "hyundai_elantra_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-i10-1.0-mpi",
+      "marka": "Hyundai",
+      "motor": "Smartstream G1.0 benzinli (i10 AC3 yeni nesil, 2020+)",
+      "modeller": [
+        "i10"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (SAE 0W-20)",
+        "onay": "API SN PLUS/SP veya ILSAC GF-6",
+        "kapasite_litre": 3.1
+      },
+      "kaynak": "hyundai_i10_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "hyundai-i10-1.2-mpi",
+      "marka": "Hyundai",
+      "motor": "Smartstream G1.2 benzinli (i10 AC3 yeni nesil, 2020+)",
+      "modeller": [
+        "i10"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (SAE 0W-20)",
+        "onay": "API SN PLUS/SP veya ILSAC GF-6",
+        "kapasite_litre": 3.4
+      },
+      "kaynak": "hyundai_i10_kilavuz",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-stonic-1.0-tgdi",
+      "marka": "Kia",
+      "motor": "1.0 Kappa T-GDi benzinli (YB CUV; 2018-2020: 0W-30 ACEA C2 / 2021+: 0W-20 API SN PLUS, MHEV dâhil)",
+      "modeller": [
+        "Stonic"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (2021+; 2018-2020: 0W-30)",
+        "onay": "API SN PLUS (2021+) / ACEA C2 (2018-2020); Kia tablosu önerilen ürün: TotalEnergies Quartz 9000 HKR",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-stonic-1.6-crdi",
+      "marka": "Kia",
+      "motor": "1.6 CRDi dizel (YB CUV; 2019+ New U-III 4,4 L; 2018 U-II 5,3 L)",
+      "modeller": [
+        "Stonic"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "ACEA C5 / C2 / C3 (U-III satırı)",
+        "kapasite_litre": 4.4
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-sportage-nq5-1.6-tgdi",
+      "marka": "Kia",
+      "motor": "1.6 Gamma II T-GDI benzinli (NQ5, 2022+; HEV ve PHEV dâhil)",
+      "modeller": [
+        "Sportage"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "API SN PLUS / SP",
+        "kapasite_litre": 4.8
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-sportage-nq5-1.6-crdi",
+      "marka": "Kia",
+      "motor": "1.6 New U-III CRDi dizel (NQ5, 2022+; MHEV dâhil)",
+      "modeller": [
+        "Sportage"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "ACEA C2 / C3 / C5",
+        "kapasite_litre": 4.4
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-ceed-1.0-tgdi",
+      "marka": "Kia",
+      "motor": "1.0 Kappa T-GDi benzinli (Ceed CD; 2019-2020: 0W-30 ACEA C2 / 2021+: 0W-20 API SN PLUS)",
+      "modeller": [
+        "Ceed (CD)"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (2021+; 2019-2020: 0W-30)",
+        "onay": "ACEA C2 / API SN PLUS (2021+); ACEA C2 (2019-2020)",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-ceed-1.4-tgdi",
+      "marka": "Kia",
+      "motor": "1.4 Kappa T-GDi benzinli (Ceed CD, 2019-2020)",
+      "modeller": [
+        "Ceed (CD)"
+      ],
+      "yag": {
+        "viskozite": "0W-30",
+        "onay": "ACEA C2",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-ceed-1.5-tgdi",
+      "marka": "Kia",
+      "motor": "1.5 Kappa T-GDi benzinli (Ceed CD, 2021+)",
+      "modeller": [
+        "Ceed (CD)"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "ACEA C2 / API SN PLUS",
+        "kapasite_litre": 4.2
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "kia-ceed-1.6-tgdi",
+      "marka": "Kia",
+      "motor": "1.6 Gamma T-GDI benzinli (Ceed CD, 2019+; GT dâhil)",
+      "modeller": [
+        "Ceed (CD)"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "ACEA C2",
+        "kapasite_litre": 4.0
+      },
+      "kaynak": "kia_oil_grades",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-crossland-1.2-puretech",
+      "marka": "Opel",
+      "motor": "1.2 PureTech Turbo (EB2FA/EB2ADT/EB2ADTS, Crossland 2017+)",
+      "modeller": [
+        "Crossland X",
+        "Crossland"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_crossland_2023",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-crossland-1.5-dizel",
+      "marka": "Opel",
+      "motor": "1.5 Dizel (DV5RC/DV5RCD/DV5RCE, Crossland 2018+)",
+      "modeller": [
+        "Crossland X",
+        "Crossland"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_crossland_2023",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-grandland-x-1.2-puretech",
+      "marka": "Opel",
+      "motor": "1.2 PureTech Turbo (EB2ADT/EB2ADTS, Grandland X 2017-2021)",
+      "modeller": [
+        "Grandland X"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_grandland_x_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-grandland-x-1.5-dizel",
+      "marka": "Opel",
+      "motor": "1.5 Dizel (DV5RC/DV5RD/DV5RE, Grandland X 2018+)",
+      "modeller": [
+        "Grandland X"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_grandland_x_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-grandland-1.2-yeni-nesil",
+      "marka": "Opel",
+      "motor": "1.2 Turbo (Grandland B yeni nesil, 2021+; kılavuz servis föyüne havale ediyor)",
+      "modeller": [
+        "Grandland"
+      ],
+      "yag": {
+        "viskozite": "0W-30 / 5W-30",
+        "onay": "PSA B71 2312 (secundar kaynak; TR resmî tablosu B71 2302/2297 beklenir)",
+        "kapasite_litre": null
+      },
+      "kaynak": "secundar_grandland_b_mavidange",
+      "dogrulandi": false
+    },
+    {
+      "id": "opel-combo-e-1.2-puretech",
+      "marka": "Opel",
+      "motor": "1.2 PureTech Turbo (EB2ADT/EB2ADTD/EB2ADTS, Combo E 2018+)",
+      "modeller": [
+        "Combo E"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_combo_e_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-combo-e-1.5-dizel",
+      "marka": "Opel",
+      "motor": "1.5 Dizel (DV5RC/DV5RD/DV5RE/DV5RCE, Combo E 2018+)",
+      "modeller": [
+        "Combo E"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_combo_e_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-astra-k-1.2-turbo",
+      "marka": "Opel",
+      "motor": "1.2 Turbo (F12SHL/F12SHR/F12SHT, Astra K makyaj 2019+)",
+      "modeller": [
+        "Astra K"
+      ],
+      "yag": {
+        "viskozite": "0W-30 / 5W-30",
+        "onay": "dexos1 Gen2 (kılavuz: F12SH*; dexos/OV040 yoksa benzinli için en fazla 1 L ACEA A3/B3 veya C3)",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_astra_k_2020",
+      "dogrulandi": true
+    },
+    {
+      "id": "opel-astra-k-1.5-dizel",
+      "marka": "Opel",
+      "motor": "1.5 Dizel (F15DVH, Astra K makyaj 2019+)",
+      "modeller": [
+        "Astra K"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "OV0401547 (kılavuz: F15DVH; OV040 yoksa dizel için en fazla 1 L ACEA C5)",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_astra_k_2020",
+      "dogrulandi": true
+    },
+    {
+      "id": "peugeot-partner-1.5-bluehdi",
+      "marka": "Peugeot",
+      "motor": "1.5 BlueHDi (DV5RC/DV5RCE, Partner K9 2018+; kodlar resmî Combo E tablosunda)",
+      "modeller": [
+        "Partner"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_combo_e_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "peugeot-rifter-1.2-puretech",
+      "marka": "Peugeot",
+      "motor": "1.2 PureTech Turbo (EB2ADT/EB2ADTS, Rifter 2018+; kodlar resmî Grandland X tablosunda)",
+      "modeller": [
+        "Rifter"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_grandland_x_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "peugeot-rifter-1.5-bluehdi",
+      "marka": "Peugeot",
+      "motor": "1.5 BlueHDi (DV5RC/DV5RD/DV5RE, Rifter 2018+; kodlar resmî Grandland X tablosunda)",
+      "modeller": [
+        "Rifter"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_grandland_x_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "peugeot-208-1.2-vti",
+      "marka": "Peugeot",
+      "motor": "1.2 VTi 82 (EB2F atmosferik, 208 I 2012-2019; resmî tabloda EB2F yok)",
+      "modeller": [
+        "208 I"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "PSA B71 2290 / ACEA C2 (secundar kaynak)",
+        "kapasite_litre": null
+      },
+      "kaynak": "secundar_208_vti_iems",
+      "dogrulandi": false
+    },
+    {
+      "id": "peugeot-308-3nesil-1.2-puretech",
+      "marka": "Peugeot",
+      "motor": "1.2 PureTech Turbo 130 (308 III, 2021+; kılavuz yağ tablosu vermiyor)",
+      "modeller": [
+        "308 III"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Stellantis FPW9.55535/03 (secundar kaynak)",
+        "kapasite_litre": null
+      },
+      "kaynak": "secundar_308_3nesil_autodoc",
+      "dogrulandi": false
+    },
+    {
+      "id": "citroen-c4-cactus-1.2-puretech",
+      "marka": "Citroën",
+      "motor": "1.2 PureTech Turbo (EB2FA/EB2ADT, C4 Cactus 2014-2020; kodlar resmî Crossland tablosunda)",
+      "modeller": [
+        "C4 Cactus"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_crossland_2023",
+      "dogrulandi": true
+    },
+    {
+      "id": "citroen-c5-aircross-1.2-puretech",
+      "marka": "Citroën",
+      "motor": "1.2 PureTech Turbo (EB2ADTS, C5 Aircross 2018+; kod resmî Grandland X tablosunda)",
+      "modeller": [
+        "C5 Aircross"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_grandland_x_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "citroen-c5-aircross-1.5-bluehdi",
+      "marka": "Citroën",
+      "motor": "1.5 BlueHDi (DV5RC/DV5RCD, C5 Aircross 2018+; kodlar resmî Crossland tablosunda)",
+      "modeller": [
+        "C5 Aircross"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_crossland_2023",
+      "dogrulandi": true
+    },
+    {
+      "id": "citroen-berlingo-1.2-puretech",
+      "marka": "Citroën",
+      "motor": "1.2 PureTech Turbo (EB2ADT/EB2ADTS, Berlingo K9 2018+; kodlar resmî Grandland X tablosunda)",
+      "modeller": [
+        "Berlingo"
+      ],
+      "yag": {
+        "viskozite": "0W-30 (B71 2302) / 5W-30 (B71 2297)",
+        "onay": "PSA B71 2302 (0W-30) / B71 2297 (5W-30) — resmî Stellantis tablosu, Türkiye=ülke grubu 4",
+        "kapasite_litre": null
+      },
+      "kaynak": "opel_grandland_x_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "ford-kuga-1.5-ecoboost-mk3",
+      "marka": "Ford",
+      "motor": "1.5 EcoBoost (GTDA, 1498 cc turbo benzinli; Kuga Mk3 CTD, 2020+ TR)",
+      "modeller": [
+        "Kuga"
+      ],
+      "yag": {
+        "viskozite": "5W-20",
+        "onay": "Ford WSS-M2C948-B (tamamlama: 5W-20 ACEA A5/B5, servis aralığında en fazla 0,5 L)",
+        "kapasite_litre": 5.05
+      },
+      "kaynak": "ford_kuga_2021",
+      "dogrulandi": true
+    },
+    {
+      "id": "honda-crv-1.5-vtec-turbo",
+      "marka": "Honda",
+      "motor": "1.5 VTEC Turbo (L15BE, 1498 cc turbo benzinli; CR-V 6. nesil RW, 2023+ TR)",
+      "modeller": [
+        "CR-V"
+      ],
+      "yag": {
+        "viskozite": "0W-20",
+        "onay": "Honda Genuine Motor Oil 0W-20; API SN veya üzeri",
+        "kapasite_litre": 3.5
+      },
+      "kaynak": "honda_crv_2025",
+      "dogrulandi": true
+    },
+    {
+      "id": "suzuki-vitara-1.4-boosterjet",
+      "marka": "Suzuki",
+      "motor": "1.4 Boosterjet mHEV (K14D; Vitara Hibrit; not: K14C tercih 5W-30 / 3,3 L)",
+      "modeller": [
+        "Vitara"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (tercih; 5W-30 alternatif)",
+        "onay": "ACEA A1/B1, A3/B3, A3/B4, A5/B5; API SL/SM/SN/SP; ILSAC GF-6",
+        "kapasite_litre": 3.6
+      },
+      "kaynak": "suzuki_vitara_99011",
+      "dogrulandi": true
+    },
+    {
+      "id": "nissan-xtrail-1.5-digt-t33",
+      "marka": "Nissan",
+      "motor": "1.5 DIG-T (KR15DDT, 1498 cc; X-Trail T33, 2022+ TR; Mild Hybrid ve e-POWER jeneratörü aynı motor)",
+      "modeller": [
+        "X-Trail"
+      ],
+      "yag": {
+        "viskozite": "0W-20 (tercih; uygun sıcaklık aralığında alternatif viskozite kılavuz tablosunda)",
+        "onay": "Genuine NISSAN Motor Oil 0W-20 SP; API SP / ILSAC GF-6A",
+        "kapasite_litre": 4.7
+      },
+      "kaynak": "nissan_xtrail_t33",
+      "dogrulandi": true
+    },
+    {
+      "id": "nissan-navara-2.3-dci",
+      "marka": "Nissan",
+      "motor": "2.3 dCi tek turbo (YS23DDT, 163 PS; Navara D23, 2016-2021 TR)",
+      "modeller": [
+        "Navara"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Genuine NISSAN Motor Oil 5W-30 C3 veya C4; ACEA C3 veya C4",
+        "kapasite_litre": 6.7
+      },
+      "kaynak": "nissan_navara_d23",
+      "dogrulandi": true
+    },
+    {
+      "id": "nissan-navara-2.3-dci-biturbo",
+      "marka": "Nissan",
+      "motor": "2.3 dCi çift turbo (YS23DDTT, 190 PS; Navara D23, 2016-2021 TR)",
+      "modeller": [
+        "Navara"
+      ],
+      "yag": {
+        "viskozite": "5W-30",
+        "onay": "Genuine NISSAN Motor Oil 5W-30 C3 veya C4; ACEA C3 veya C4",
+        "kapasite_litre": 6.3
+      },
+      "kaynak": "nissan_navara_d23",
+      "dogrulandi": true
     }
   ]
 }

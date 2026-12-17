@@ -3,8 +3,15 @@ import vehiclesData from "@/data/vehicles.json";
 import industrialData from "@/data/industrial.json";
 import { trYagVeri } from "./tr_data";
 
-export const vehicles: Vehicle[] = vehiclesData as unknown as Vehicle[];
-export const industrials: Industrial[] = industrialData as unknown as Industrial[];
+// BANU KURALI (2026-12-17): kullaniciya asla ornek/demo veri gosterilmez.
+// ornek_veri:true kayitlari diskte kalir (gercek veri programi icin referans),
+// ama hicbir liste/arama/sayac bu dosyalardan beslemez.
+export const vehicles: Vehicle[] = (vehiclesData as unknown as Vehicle[]).filter(
+  (v) => !v.ornek_veri
+);
+export const industrials: Industrial[] = (
+  industrialData as unknown as Industrial[]
+).filter((i) => !i.ornek_veri);
 
 // Araç markalarını getir
 export function getMarkas(): string[] {

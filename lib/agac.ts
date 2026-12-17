@@ -5,7 +5,7 @@ import { trYagVeri, type TrYagKayit } from "./tr_data";
 // Grup içindeki her model hangi markaya bağlıysa o listede yazılır.
 const TR_GRUP_MARKA: Record<string, Record<string, string[]>> = {
   "Renault / Dacia": {
-    Renault: ["Clio", "Captur", "Megane", "Ardıç"],
+    Renault: ["Clio", "Captur", "Megane", "Ardıç", "Taliant"],
     Dacia: ["Duster", "Sandero"],
   },
   "Volkswagen / Audi / Seat / Skoda": {

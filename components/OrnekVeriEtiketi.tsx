@@ -9,8 +9,9 @@ export default function OrnekVeriEtiketi() {
         <circle cx="8" cy="11.8" r="0.9" fill="currentColor" />
       </svg>
       <span>
-        <strong>Örnek Veri</strong> — Bu bilgiler geliştirme/demo amaçlıdır.
-        Gerçek bakım için üretici dokümanını ve yetkili servisi referans alın.
+        <strong>ABD örnek verisi</strong> — Bu kayıt ABD pazarından alınan
+        örnektir; Türkiye'de satılan aynı adlı motordan farklı olabilir.
+        Türkiye kaydımız yoksa yalnızca referans olarak gösterilir.
       </span>
     </div>
   );

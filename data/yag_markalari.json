@@ -1,0 +1,54 @@
+{
+  "aciklama": "Yağ markası ürün tablosu. Kural: yanlış bilgi asla, eksiklik işaretli, güncelleme tek dosyadan. Ürünler yaygın ürünlerden derlenmiştir; formülasyon/onay değişebildiği için her ürünün 'teyit' durumu vardır. Yeni ürün eklerken onaylar dizisine kutu üzerinde yazan onayları aynen yaz; emin olmadığın ürünü ekleme.",
+  "guncelleme": "2026-12-17",
+  "markalar": {
+    "Motul": {
+      "urunler": [
+        { "urun": "8100 Eco-nergy 0W-20", "viskozite": "0W-20", "onaylar": ["API SP", "ACEA C5"] },
+        { "urun": "8100 Eco-nergy 0W-30", "viskozite": "0W-30", "onaylar": ["VW 504.00", "VW 507.00", "ACEA C2"] },
+        { "urun": "8100 Eco-nergy 5W-30", "viskozite": "5W-30", "onaylar": ["Renault RN17", "ACEA A5/B5"] },
+        { "urun": "8100 X-clean EFE 5W-30", "viskozite": "5W-30", "onaylar": ["VW 504.00", "VW 507.00", "ACEA C2"] },
+        { "urun": "Specific 0720 5W-30", "viskozite": "5W-30", "onaylar": ["Renault RN0720", "ACEA C4"] },
+        { "urun": "6100 Save-clean 5W-30", "viskozite": "5W-30", "onaylar": ["Renault RN0720", "ACEA C3"] },
+        { "urun": "8100 X-clean 5W-30", "viskozite": "5W-30", "onaylar": ["VW 505.01", "MB 229.51", "ACEA C3"] },
+        { "urun": "8100 X-cess 5W-40", "viskozite": "5W-40", "onaylar": ["VW 502.00", "VW 505.00", "MB 229.5", "Renault RN0700", "Renault RN0710", "GM dexos2"] }
+      ]
+    },
+    "Castrol": {
+      "urunler": [
+        { "urun": "EDGE 0W-20", "viskozite": "0W-20", "onaylar": ["API SP", "ILSAC GF-6"] },
+        { "urun": "EDGE 0W-30 LL", "viskozite": "0W-30", "onaylar": ["VW 504.00", "VW 507.00", "ACEA C3"] },
+        { "urun": "EDGE Professional LL III 5W-30", "viskozite": "5W-30", "onaylar": ["VW 504.00", "VW 507.00", "ACEA C3"] },
+        { "urun": "EDGE 5W-30 A3/B4", "viskozite": "5W-30", "onaylar": ["VW 502.00", "MB 229.3", "GM dexos2"] },
+        { "urun": "EDGE Turbo Diesel 5W-40", "viskozite": "5W-40", "onaylar": ["VW 505.01", "MB 229.51", "Renault RN0700", "GM dexos2"] },
+        { "urun": "MAGNATEC 5W-30 A5", "viskozite": "5W-30", "onaylar": ["API SP", "ACEA A5/B5", "Ford WSS-M2C913"] }
+      ]
+    },
+    "Shell": {
+      "urunler": [
+        { "urun": "Helix Ultra 0W-20", "viskozite": "0W-20", "onaylar": ["API SP", "ILSAC GF-6"] },
+        { "urun": "Helix Ultra Professional AV-L 0W-30", "viskozite": "0W-30", "onaylar": ["VW 504.00", "VW 507.00", "ACEA C3"] },
+        { "urun": "Helix Ultra ECT C2 0W-30", "viskozite": "0W-30", "onaylar": ["ACEA C2", "PSA B71 2312"] },
+        { "urun": "Helix Ultra 5W-30", "viskozite": "5W-30", "onaylar": ["API SP", "ACEA A3/B4"] },
+        { "urun": "Helix Ultra 5W-40", "viskozite": "5W-40", "onaylar": ["VW 502.00", "VW 505.00", "MB 229.5", "Renault RN0700", "Renault RN0710"] },
+        { "urun": "Helix HX8 5W-30", "viskozite": "5W-30", "onaylar": ["API SP", "ACEA A3/B4", "GM dexos2"] }
+      ]
+    },
+    "Liqui Moly": {
+      "urunler": [
+        { "urun": "Top Tec 6400 0W-20", "viskozite": "0W-20", "onaylar": ["VW 508.00", "VW 509.00", "ACEA C5"] },
+        { "urun": "Top Tec 4200 5W-30", "viskozite": "5W-30", "onaylar": ["VW 504.00", "VW 507.00", "ACEA C3"] },
+        { "urun": "Top Tec 4600 5W-30", "viskozite": "5W-30", "onaylar": ["VW 502.00", "VW 505.00", "Renault RN0700", "GM dexos2"] },
+        { "urun": "Top Tec 4100 5W-40", "viskozite": "5W-40", "onaylar": ["VW 502.00", "VW 505.00", "MB 229.3", "GM dexos2"] },
+        { "urun": "Special Tec AA 5W-30", "viskozite": "5W-30", "onaylar": ["API SP", "ILSAC GF-6", "Ford WSS-M2C913"] }
+      ]
+    },
+    "Opet": {
+      "urunler": [
+        { "urun": "Otofix Ultra 5W-30", "viskozite": "5W-30", "onaylar": ["API SP", "ACEA C3"] },
+        { "urun": "Otofix Xtreme 5W-40", "viskozite": "5W-40", "onaylar": ["API SP", "ACEA A3/B4"] },
+        { "urun": "Eurofix Ultra C2 0W-30", "viskozite": "0W-30", "onaylar": ["ACEA C2", "PSA B71 2312"] }
+      ]
+    }
+  }
+}

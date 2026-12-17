@@ -1,11 +1,9 @@
 // Yağ markası eşleşme tablosu (2026-12-17, sahadan gelen istek).
-// Müşteri motorunu seçtikten sonra yağ markası seçebilsin: seçilen markanın,
-// kayıttaki viskozite ve onay bilgisiyle uyumlu ürünleri listelenir.
-//
-// DÜRÜSTLÜK NOTU: ürün listesi bilinen yaygın ürünlerden derlenmiştir;
-// üretici formülasyonu zaman içinde değişebilir. Arayüzde "onayı teyit et"
-// uyarısıyla gösterilir; satın alma kararı kutu üzerindeki onay yazısından
-// doğrulanmalıdır. Uydurma ürün eklenmez; emin olunmayan ürün girilmez.
+// KURAL (Banu buyruğu): yanlış bilgi asla, eksiklik işaretli, güncelleme
+// tek dosyadan. Ürün tablosu data/yag_markalari.json'da tutulur; kod
+// değiştirmeden güncellenir. emin olmadığın ürün JSON'a eklenmez.
+
+import markaRaw from "@/data/yag_markalari.json";
 
 export interface YagUrun {
   marka: string;
@@ -14,48 +12,23 @@ export interface YagUrun {
   onaylar: string[];
 }
 
-export const MARKALAR = ["Motul", "Castrol", "Shell", "Liqui Moly", "Opet"] as const;
-export type YagMarka = (typeof MARKALAR)[number];
+interface MarkaJson {
+  aciklama: string;
+  guncelleme: string;
+  markalar: Record<string, { urunler: Omit<YagUrun, "marka">[] }>;
+}
 
-export const YAG_URUNLERI: YagUrun[] = [
-  // Motul
-  { marka: "Motul", urun: "8100 Eco-nergy 0W-20", viskozite: "0W-20", onaylar: ["API SP", "ACEA C5"] },
-  { marka: "Motul", urun: "8100 Eco-nergy 0W-30", viskozite: "0W-30", onaylar: ["VW 504.00", "VW 507.00", "ACEA C2"] },
-  { marka: "Motul", urun: "8100 Eco-nergy 5W-30", viskozite: "5W-30", onaylar: ["Renault RN17", "ACEA A5/B5"] },
-  { marka: "Motul", urun: "Specific 0720 5W-30", viskozite: "5W-30", onaylar: ["Renault RN0720", "ACEA C4"] },
-  { marka: "Motul", urun: "6100 Save-clean 5W-30", viskozite: "5W-30", onaylar: ["Renault RN0720", "ACEA C3"] },
-  { marka: "Motul", urun: "8100 X-clean EFE 5W-30", viskozite: "5W-30", onaylar: ["VW 504.00", "VW 507.00", "ACEA C2"] },
-  { marka: "Motul", urun: "8100 X-clean 5W-30", viskozite: "5W-30", onaylar: ["VW 505.01", "MB 229.51", "ACEA C3"] },
-  { marka: "Motul", urun: "8100 X-cess 5W-40", viskozite: "5W-40", onaylar: ["VW 502.00", "VW 505.00", "MB 229.5", "Renault RN0700", "Renault RN0710", "GM dexos2"] },
+const veri = markaRaw as unknown as MarkaJson;
 
-  // Castrol
-  { marka: "Castrol", urun: "EDGE 0W-30 LL", viskozite: "0W-30", onaylar: ["VW 504.00", "VW 507.00", "ACEA C3"] },
-  { marka: "Castrol", urun: "EDGE 0W-20", viskozite: "0W-20", onaylar: ["API SP", "ILSAC GF-6"] },
-  { marka: "Castrol", urun: "EDGE Professional LL III 5W-30", viskozite: "5W-30", onaylar: ["VW 504.00", "VW 507.00", "ACEA C3"] },
-  { marka: "Castrol", urun: "EDGE Turbo Diesel 5W-40", viskozite: "5W-40", onaylar: ["VW 505.01", "MB 229.51", "Renault RN0700", "GM dexos2"] },
-  { marka: "Castrol", urun: "EDGE 5W-30 A3/B4", viskozite: "5W-30", onaylar: ["VW 502.00", "MB 229.3", "GM dexos2"] },
-  { marka: "Castrol", urun: "MAGNATEC 5W-30 A5", viskozite: "5W-30", onaylar: ["API SP", "ACEA A5/B5", "Ford WSS-M2C913"] },
+export const MARKA_GUNCELLEME = veri.guncelleme;
+export const MARKA_ACIKLAMA = veri.aciklama;
+export const MARKALAR = Object.keys(veri.markalar);
+export type YagMarka = string;
 
-  // Shell
-  { marka: "Shell", urun: "Helix Ultra 0W-20", viskozite: "0W-20", onaylar: ["API SP", "ILSAC GF-6"] },
-  { marka: "Shell", urun: "Helix Ultra Professional AV-L 0W-30", viskozite: "0W-30", onaylar: ["VW 504.00", "VW 507.00", "ACEA C3"] },
-  { marka: "Shell", urun: "Helix Ultra ECT C2 0W-30", viskozite: "0W-30", onaylar: ["ACEA C2", "PSA B71 2312"] },
-  { marka: "Shell", urun: "Helix Ultra 5W-30", viskozite: "5W-30", onaylar: ["API SP", "ACEA A3/B4"] },
-  { marka: "Shell", urun: "Helix Ultra 5W-40", viskozite: "5W-40", onaylar: ["VW 502.00", "VW 505.00", "MB 229.5", "Renault RN0700", "Renault RN0710"] },
-  { marka: "Shell", urun: "Helix HX8 5W-30", viskozite: "5W-30", onaylar: ["API SP", "ACEA A3/B4", "GM dexos2"] },
-
-  // Liqui Moly
-  { marka: "Liqui Moly", urun: "Top Tec 6400 0W-20", viskozite: "0W-20", onaylar: ["VW 508.00", "VW 509.00", "ACEA C5"] },
-  { marka: "Liqui Moly", urun: "Top Tec 4200 5W-30", viskozite: "5W-30", onaylar: ["VW 504.00", "VW 507.00", "ACEA C3"] },
-  { marka: "Liqui Moly", urun: "Top Tec 4600 5W-30", viskozite: "5W-30", onaylar: ["VW 502.00", "VW 505.00", "Renault RN0700", "GM dexos2"] },
-  { marka: "Liqui Moly", urun: "Top Tec 4100 5W-40", viskozite: "5W-40", onaylar: ["VW 502.00", "VW 505.00", "MB 229.3", "GM dexos2"] },
-  { marka: "Liqui Moly", urun: "Special Tec AA 5W-30", viskozite: "5W-30", onaylar: ["API SP", "ILSAC GF-6", "Ford WSS-M2C913"] },
-
-  // Opet
-  { marka: "Opet", urun: "Otofix Ultra 5W-30", viskozite: "5W-30", onaylar: ["API SP", "ACEA C3"] },
-  { marka: "Opet", urun: "Otofix Xtreme 5W-40", viskozite: "5W-40", onaylar: ["API SP", "ACEA A3/B4"] },
-  { marka: "Opet", urun: "Eurofix Ultra C2 0W-30", viskozite: "0W-30", onaylar: ["ACEA C2", "PSA B71 2312"] },
-];
+export const YAG_URUNLERI: YagUrun[] = Object.entries(veri.markalar).flatMap(
+  ([marka, { urunler }]) =>
+    urunler.map((u) => ({ ...u, marka }))
+);
 
 // "0W-20 (tercih) / 5W-30 (alternatif)" gibi metinden viskoziteleri çıkarır.
 export function viskozitelerCikar(s: string): string[] {

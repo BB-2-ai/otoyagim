@@ -217,6 +217,10 @@
     "katalog_bekler": {
       "ad": "Üretici katalog bilgisi — kullanım kılavuzuyla teyit bekliyor",
       "url": ""
+    },
+    "togg_resmi": {
+      "ad": "Togg resmi bilgisi (togg.com.tr)",
+      "url": "https://www.togg.com.tr/t10f"
     }
   },
   "kayitlar": [
@@ -491,7 +495,7 @@
         "onay": "Redüktör/şanzıman yağı yalnızca yetkili servis uygular",
         "kapasite_litre": null
       },
-      "kaynak": "togg.com.tr (togg.com.tr/t10f)",
+      "kaynak": "togg_resmi",
       "dogrulandi": true
     },
     {

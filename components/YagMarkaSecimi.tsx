@@ -31,7 +31,7 @@ export default function YagMarkaSecimi({
         <h3 className="text-xs font-black uppercase tracking-widest text-[var(--color-ink)]">
           Marka Tercihi
         </h3>
-        <span className="text-[10px] text-[var(--color-ink-3)] normal-case tracking-normal">
+        <span className="text-xs text-[var(--color-ink-3)] normal-case tracking-normal">
           (istediğin markayı seç, uygun ürünleri gör)
         </span>
       </div>
@@ -64,17 +64,17 @@ export default function YagMarkaSecimi({
                 {urun.urun}
               </span>
               {durum === "onay-uyumlu" ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[rgba(52,211,153,0.12)] text-[var(--color-ok)] border border-[rgba(52,211,153,0.3)]">
+                <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-[rgba(52,211,153,0.12)] text-[var(--color-ok)] border border-[rgba(52,211,153,0.3)]">
                   <BadgeCheck size={11} />
                   onay uyumlu
                 </span>
               ) : (
-                <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[rgba(251,191,36,0.1)] text-[var(--color-warn)] border border-[rgba(251,191,36,0.25)]">
+                <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-[rgba(251,191,36,0.1)] text-[var(--color-warn)] border border-[rgba(251,191,36,0.25)]">
                   <TriangleAlert size={11} />
                   viskozite uyuyor, onayı teyit et
                 </span>
               )}
-              <span className="text-[11px] text-[var(--color-ink-3)] ml-auto">
+              <span className="text-xs text-[var(--color-ink-3)] ml-auto">
                 {urun.onaylar.join(" · ")}
               </span>
             </li>
@@ -91,7 +91,7 @@ export default function YagMarkaSecimi({
       )}
 
       {!marka && (
-        <p className="text-[11px] text-[var(--color-ink-3)]">
+        <p className="text-xs text-[var(--color-ink-3)]">
           Ürün listesi yaygın ürünlerden derlenmiştir; formülasyonlar
           değişebilir. Satın almadan önce kutu üzerindeki onay yazısını kontrol
           et.

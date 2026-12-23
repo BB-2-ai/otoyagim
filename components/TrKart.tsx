@@ -32,7 +32,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
       {/* Ust kimlik */}
       <div style={{ "--i": 0 } as React.CSSProperties} className="reveal">
         <span
-          className={`inline-flex items-center gap-1.5 text-[10px] font-semibold px-2.5 py-1 rounded-full border ${
+          className={`inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full border ${
             kayit.dogrulandi
               ? "bg-[rgba(52,211,153,0.1)] text-[var(--color-ok)] border-[rgba(52,211,153,0.25)]"
               : "bg-[rgba(251,191,36,0.1)] text-[var(--color-warn)] border-[rgba(251,191,36,0.25)]"
@@ -45,7 +45,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <h2 className="text-xl font-black text-[var(--color-ink)]">{kayit.marka}</h2>
           {kayit.dogrulandi && (
-            <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[rgba(52,211,153,0.12)] text-[var(--color-ok)] border border-[rgba(52,211,153,0.3)]">
+            <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-[rgba(52,211,153,0.12)] text-[var(--color-ok)] border border-[rgba(52,211,153,0.3)]">
               <CircleCheck size={11} />
               Doğrulandı
             </span>
@@ -69,7 +69,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
             <p className="gold-text text-5xl md:text-6xl font-black tracking-tight break-words">
               {visk.ana}
             </p>
-            <span className="mt-2 self-start text-[11px] font-semibold px-2.5 py-0.5 rounded-full border border-[rgba(245,166,35,0.4)] bg-[rgba(245,166,35,0.1)] text-[var(--color-gold)]">
+            <span className="mt-2 self-start text-xs font-semibold px-2.5 py-0.5 rounded-full border border-[rgba(245,166,35,0.4)] bg-[rgba(245,166,35,0.1)] text-[var(--color-gold)]">
               Önerilen (Tercih)
             </span>
           </div>
@@ -82,7 +82,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
             </div>
           )}
           {visk.not && (
-            <p className="mt-2 text-[11px] text-[var(--color-ink-3)]">Not: {visk.not}</p>
+            <p className="mt-2 text-xs text-[var(--color-ink-3)]">Not: {visk.not}</p>
           )}
         </div>
 
@@ -95,7 +95,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
           <p className="mt-2 flex-1 text-sm font-bold text-[var(--color-ink)] break-words">
             {kayit.yag.onay}
           </p>
-          <p className="mt-2 flex items-center gap-1 text-[11px] text-[var(--color-ink-3)]">
+          <p className="mt-2 flex items-center gap-1 text-xs text-[var(--color-ink-3)]">
             <CircleCheck size={11} />
             Üretici / endüstri normu
           </p>
@@ -130,7 +130,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
           <h3 className="text-xs font-black uppercase tracking-widest text-[var(--color-ink)]">
             Uyumlu Modeller
           </h3>
-          <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-[var(--color-gold-soft)] text-[var(--color-gold)] border border-[rgba(245,166,35,0.25)]">
+          <span className="text-xs font-semibold px-1.5 py-0.5 rounded-full bg-[var(--color-gold-soft)] text-[var(--color-gold)] border border-[rgba(245,166,35,0.25)]">
             {kayit.modeller.length}
           </span>
         </div>
@@ -148,7 +148,7 @@ export default function TrKart({ kayit }: { kayit: TrYagKayit }) {
       </div>
 
       <div className="pt-2 border-t border-[var(--color-rule)]">
-        <p className="text-[11px] text-[var(--color-ink-3)]">
+        <p className="text-xs text-[var(--color-ink-3)]">
           Kaynak:{" "}
           <a
             href={kaynak.url}

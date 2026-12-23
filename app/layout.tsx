@@ -94,7 +94,7 @@ export default function RootLayout({
             }}
             aria-hidden="true"
           />
-          <div className="relative max-w-5xl mx-auto px-4 pt-16 pb-20 sm:pt-24 sm:pb-28">
+          <div className="relative max-w-5xl mx-auto px-4 pt-10 pb-14 sm:pt-24 sm:pb-28">
             <Sayaclar />
             <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white leading-[1.05] [overflow-wrap:anywhere]">
               Oto<span className="text-[var(--color-gold)]">Yağım</span>

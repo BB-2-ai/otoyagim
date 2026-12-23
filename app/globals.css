@@ -153,9 +153,9 @@ body {
 
 /* Etiketler: küçük, siyah, geniş aralıklı */
 .label-caps {
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.14em;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-ink-3);
 }

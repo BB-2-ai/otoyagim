@@ -243,12 +243,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Türkiye Filosu — gerçek veri */}
-          <TrFilo />
-
-          {/* Ustaların dikkat ettiği noktalar */}
-          <UstaNotlari />
-
           {/* Sonuç */}
           {seciliTr ? (
             <TrKart kayit={seciliTr} />
@@ -267,6 +261,12 @@ export default function Home() {
               </p>
             </div>
           )}
+
+          {/* Ustaların dikkat ettiği noktalar */}
+          <UstaNotlari />
+
+          {/* Türkiye Filosu — gerçek veri */}
+          <TrFilo />
         </div>
 
         {/* Sağ panel — Görüş Bildir */}

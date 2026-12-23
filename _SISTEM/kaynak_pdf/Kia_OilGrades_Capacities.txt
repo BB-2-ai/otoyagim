@@ -1,0 +1,174 @@
+=== PAGE 1 ===
+Engine Oil Grades and Capacities
+Model Date From Date to Model code Engine Size Engine Designation Model Eng Oil Capacity Oil Grade Oil Viscosity TOTAL recommended product Service Intervals (miles / months)
+Picanto 2004 2011 SA 1.0, 1.1 Epsilon (ϵ) Petrol 3.0 API SL 5W20 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Picanto 2012 2017 TA 1.0 Kappa (K) Petrol 2.9 API SM 5W20 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Picanto 2012 2015 TA 1.25 Kappa (K) Petrol 3.6 API SM 5W20 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Picanto 2016 2017 TA 1.25 Kappa (K) Petrol 3.5 API SM 5W20 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Picanto 2018 2020 JA 1.0 Kappa (K) Petrol 2.9 ACEA C2 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Picanto 2018 2020 JA 1.25 Kappa (K) Petrol 3.5 ACEA C2 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Picanto 2018 2020 JA 1.0 Kappa (K) - T-GDi Petrol 3.6 ACEA C2 0W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Picanto 2021 on JA 1.0 Kappa (K) DPi Petrol 3.1 API SN PLUS 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Picanto 2021 on JA 1.0 Kappa (K) - T-GDi Petrol 3.6 API SN PLUS 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Rio 2001 2004 BC 1.3 A3E Petrol 3.4 API SG 10W40 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Rio 2001 2004 BC 1.5 A5D Petrol 3.0 API SG 10W40 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Rio 2005 2011 JB 1.4 Gamma (γ) Petrol 3.3 API SJ 10W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Rio 2008 2011 JB 1.6 Gamma (γ) Petrol 3.3 API SJ/SL 10W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Rio 2005 2009 JB 1.5 U Diesel 5.3 API CH-4 / ACEA B4 5W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Rio 2010 2011 JB 1.5 U Diesel 5.3 API CH-4 / ACEA B4 5W30 TotalEnergies Quartz Ineo C3 5W-30 12,500 / 12
+Rio 2012 2016 UB 1.25 Kappa (K) Petrol 3.5 ACEA A3 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Rio 2012 2016 UB 1.4 Gamma (γ) Petrol 3.3 ACEA A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Rio 2012 2016 UB 1.1 U-II Diesel 4.8 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Rio 2012 2016 UB 1.4 U-II Diesel 5.3 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Rio 2017 2020 YB 1.25 Kappa (K) Petrol 3.6 ACEA C2 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Rio 2017 2020 YB 1.4 Kappa (K) Petrol 3.5 ACEA C2 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Rio 2017 2020 YB 1.0 Kappa (K) - 100/120 Petrol 3.6 ACEA C2 0W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Rio 2017 2020 YB 1.4 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Rio 2021 on YB 1.25 Kappa (K) DPi Petrol 3.4 API SN PLUS 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Rio 2021 on YB 1.0 Kappa (K) - T-GDi Petrol 3.6 API SN PLUS 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Rio 2021 on YB 1.0 Kappa (K) - T-GDi MHEV Petrol 3.6 API SN PLUS 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Venga 2010 2011 YN 1.4, 1.6 Gamma (γ) Petrol 3.3 ACEA A3 5W30 TotalEnergies Quartz 9000 NFC 5W-30 12,500 / 12
+Venga 2010 2011 YN 1.4 U-II Diesel 5.3 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Venga 2012 2014 YN 1.4, 1.6 Gamma (γ) Petrol 3.3 ACEA A3 / A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 12,500 / 12
+Venga 2012 2014 YN 1.4, 1.6 U-II Diesel 5.3 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Venga 2015 2018 YN 1.4 Gamma (γ) Petrol 3.3 ACEA A3 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Venga 2015 2019 YN 1.6 Gamma (γ) Petrol 3.3 ACEA A3 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Venga 2015 2018 YN 1.4, 1.6 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+cee'd (family) 2007 2009 ED 1.4, 1.6 Gamma (γ) Petrol 3.3 API SJ/SL 5W20 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+cee'd (family) 2010 2012 ED 1.4, 1.6 Gamma (γ) Petrol 3.3 API SJ/SL 5W20 TotalEnergies Quartz 9000 NFC 5W-30 12,500 / 12
+cee'd (family) 2007 2009 ED 1.6 U Diesel 5.3 API CH-4 / ACEA B4 5W30 TotalEnergies Quartz Ineo C3 5W-30 12,500 / 12
+v23.08 Page 1 of 5
+=== PAGE 2 ===
+Engine Oil Grades and Capacities
+Model Date From Date to Model code Engine Size Engine Designation Model Eng Oil Capacity Oil Grade Oil Viscosity TOTAL recommended product Service Intervals (miles / months)
+cee'd (family) 2007 2009 ED 2.0 D Diesel 5.9 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 12,500 / 12
+cee'd (family) 2010 2012 ED 1.6 U-II Diesel 5.3 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+cee'd (family) 2013 2015 JD 1.4, 1.6 Gamma (γ) Petrol 3.6 ACEA A5 0W-40, 5W-30, 5W-40 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+cee'd (family) 2013 2015 JD 1.4, 1.6 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+cee'd (family) 2013 2015 JD 1.6 Gamma (γ) Petrol (GT) 4.5 ACEA A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+cee'd (family) 2016 2018 JD 1.0 Kappa (K) - T-GDi Petrol 3.6 ACEA C2 0W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+cee'd (family) 2016 2018 JD 1.4 Kappa (K) Petrol 3.6 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+cee'd (family) 2016 2018 JD 1.6 Gamma (γ) Petrol 3.6 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+cee'd (family) 2016 2018 JD 1.6 Gamma (γ) T-GDi Petrol (GT) 4.0 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+cee'd (family) 2016 2018 JD 1.4, 1.6 U-II Diesel 5.3 ACEA C2 / C3 0W30, 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+CEED (family) 2019 2020 CD 1.0 Kappa (K) - T-GDi Petrol 3.6 ACEA C2 0W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+CEED (family) 2019 2020 CD 1.4 Kappa (K) - T-GDi Petrol 4.2 ACEA C2 0W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+CEED (family) 2019 2020 CD 1.6 New U-III Diesel 4.4 ACEA C5 / C2 / C3 5W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 20,000 / 12
+CEED (family) 2019 on CD 1.6 Gamma (γ) T-GDi Petrol 4.0 ACEA C2 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+CEED (family) 2020 on CD 1.6 Kappa (K) Plug-in Hybrid 3.8 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+CEED (family) 2021 on CD 1.0 Kappa (K) - T-GDi Petrol 3.6 ACEA C2 / API SN Plus 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+CEED (family) 2021 on CD 1.5 Kappa (K) - T-GDi Petrol 4.2 ACEA C2 / API SN Plus 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+CEED (family) 2021 on CD 1.6 New U-III Diesel 4.4 ACEA C5 / C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Stonic 2018 2020 YB CUV 1.0 Kappa (K) - T-GDi Petrol 3.6 ACEA C2 0W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Stonic 2018 2020 YB CUV 1.4 Kappa (K) Petrol 3.5 ACEA C2 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Stonic 2018 2018 YB CUV 1.6 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Stonic 2019 2020 YB CUV 1.6 New U-III Diesel 4.4 ACEA C5 / C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Stonic 2021 on YB CUV 1.0 Kappa (K) - T-GDi Petrol 3.6 API SN PLUS 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Stonic 2021 on YB CUV 1.0 Kappa (K) - T-GDi MHEV Petrol 3.6 API SN PLUS 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Soul 2009 2011 AM 1.6 Gamma (γ) Petrol 3.3 API SJ/SL 10W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Soul 2009 2014 AM 1.6 U-II Diesel 5.3 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 12,500 / 12
+Soul 2012 2014 AM 1.6 Gamma (γ) Petrol 3.3 ACEA A3 / A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Soul 2015 2016 PS 1.6 Gamma (γ) Petrol 3.6 ACEA A5 0W-40, 5W-20, 5W-30, 5W-40 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Soul 2015 2016 PS 1.6 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Soul 2017 2018 PS 1.6 Gamma (γ) T-GDi Petrol 4.0 ACEA A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Soul 2017 2018 PS 1.6 Gamma (γ) Petrol 3.6 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Soul 2017 2018 PS 1.6 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Niro (HEV & PHEV) 2017 2022 DE 1.6 Kappa (K) Hybrid 3.8 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Niro (HEV & PHEV) 2023 on SG2 1.6 Kappa (K) Hybrid 3.8 API SN PLUS / SP 0W16 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Optima (family) 2012 2015 TF 1.7 U-II Diesel 5.3 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Optima (family) 2016 2018 JF 1.7 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+v23.08 Page 2 of 5
+=== PAGE 3 ===
+Engine Oil Grades and Capacities
+Model Date From Date to Model code Engine Size Engine Designation Model Eng Oil Capacity Oil Grade Oil Viscosity TOTAL recommended product Service Intervals (miles / months)
+Optima (family) 2017 2020 JF PHEV 2.0 Nu Plug-in Hybrid 4.1 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Optima (family) 2019 2020 JF 1.6 New U-III Diesel 4.4 ACEA C2 / C3 / C5 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Optima (family) 2018 2020 JF 2.0 Theta 2 (ϴ ) T-GDi Petrol 4.8 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 6,000 / 12
+Stinger 2018 2019 CK 2.0 Theta II (ϴ ) T-GDi Petrol 5.7 ACEA C2 0W30 TotalEnergies Quartz 9000 HKR GF6A 0W-30 6,000 / 6
+Stinger 2018 2023 CK 3.3 Lambda II (λ) T-GDi Petrol 6.9 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 6,000 / 6
+Stinger 2018 2019 CK 2.2 R Diesel 6.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Carens 2000 2002 FC 1.8 T8D Petrol 4.0 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Carens 2003 2006 FJ 1.8 T8D Petrol 4.0 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Carens 2003 2006 FJ 2.0 D Diesel 4.0 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Carens 2007 2010 UN 2.0 Theta (ϴ ) Petrol 4.0 API SJ 10W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Carens 2007 2010 UN 2.0 D Diesel 5.9 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Carens 2009 2012 UN 1.6 Gamma (γ) Petrol 3.3 API SL/SM 10W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Carens 2011 2012 UN 1.6 U-II Diesel 5.3 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Carens 2014 2016 RP 1.6 Gamma (γ) Petrol 3.6 ACEA A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Carens 2014 2016 RP 1.7 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Carens 2017 2018 RP 1.6 Gamma (γ) Petrol 3.6 ACEA A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Carens 2017 2018 RP 1.7 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 1995 1998 AL 2.0 FED Petrol 4.2 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 6,000 / 6
+Sportage 1999 2004 AL 2.0 FED Petrol 4.2 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Sportage 2005 2007 KM 2.0 Beta (β) Petrol 4.0 API SJ 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sportage 2005 2007 KM 2.7 Delta (δ) Petrol 4.5 API SL/SJ 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sportage 2005 2007 KM 2.0 D Diesel 5.9 API CF-4 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sportage 2008 2010 KM 2.0 Beta (β) Petrol 4.0 API SJ 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sportage 2008 2010 KM 2.0 D Diesel 5.9 ACEA C3 5W30  TotalEnergies Quartz Ineo C3 5W-30 12,500 / 12
+Sportage 2011 2012 SL 2.0 Theta (ϴ ) Petrol 5.8 ACEA A3 / A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Sportage 2011 2012 SL 2.0 R Diesel 8.0 ACEA C3 5W30  TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 2011 2012 SL 1.6 Gamma (γ) Petrol 3.3 ACEA A3 / A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12 
+Sportage 2011 2012 SL 1.7 U-II Diesel 5.3 ACEA C3 5W30  TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 2013 2015 SL 1.6 Gamma (γ) Petrol 3.3 ACEA A3 / A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Sportage 2013 2015 SL 2.0 Theta (ϴ ) Petrol 5.8 ACEA A3 / A5 5W30 / 5W40 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Sportage 2013 2015 SL 1.7 U-II Diesel 5.3 ACEA C3 5W30  TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 2013 2015 SL 2.0 R Diesel 7.6 ACEA C3 5W30  TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 2016 2018 QL 1.6 Gamma (γ) Petrol 3.6 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Sportage 2016 2018 QL 1.6 Gamma (γ) T-GDi Petrol 4.0 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Sportage 2016 2018 QL 1.7 U-II Diesel 5.3 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 2016 2018 QL 2.0 R Diesel 7.6 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+v23.08 Page 3 of 5
+=== PAGE 4 ===
+Engine Oil Grades and Capacities
+Model Date From Date to Model code Engine Size Engine Designation Model Eng Oil Capacity Oil Grade Oil Viscosity TOTAL recommended product Service Intervals (miles / months)
+Sportage 2019 2021 QL 1.6 Gamma (γ) Petrol 3.6 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 20,000 / 12
+Sportage 2019 2021 QL 1.6 Gamma (γ) T-GDi Petrol 4.0 ACEA A5 5W30 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Sportage 2019 2021 QL 1.6 New U-III Diesel 4.4 ACEA C2 / C3 / C5 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 2019 2021 QL 2.0 R (MHEV) Diesel 7.6 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sportage 2022 on NQ5 1.6 Gamma II (γ) T-Gdi (Incl HEV+ PHEV) Petrol 4.8 API SN PLUS / SP 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Sportage 2022 on NQ5 1.6 New U-III (Incl MHEV) Diesel 4.4 ACEA C2 / C3 / C5 5W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sorento 2003 2005 BL 3.5 Sigma (σ) Petrol 4.4 API SH 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sorento 2003 2005 BL 2.5 A Diesel 8.2 API CF-4 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sorento 2006 2009 BL 3.3 Lambda (λ) Petrol 5.2 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sorento 2006 2009 BL 2.5 A Diesel 8.2 ACEA B4 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sorento 2010 2012 XM 2.4 Theta (ϴ ) Petrol 4.6 ACEA A3 / A5 0W-40, 5W-30, 5W-40 TotalEnergies Quartz 9000 NFC 5W-30 10,000 / 12
+Sorento 2010 2012 XM 2.0, 2.2 R Diesel 6.7 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 12,500 / 12
+Sorento 2013 2014 XM 2.2 R Diesel 6.7 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sorento 2015 2020 UM 2.2 R Diesel 6.5 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sorento 2021 on MQ4 2.2 R Diesel 5.6 ACEA C2 / C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 20,000 / 12
+Sorento 2021 on MQ4 1.6 Gamma II (γ) T-GDi Hybrid 4.8 API SN PLUS / SP 0W20 TotalEnergies Quartz 9000 HKR GF6A 0W-30 10,000 / 12
+Magentis 2003 2005 MS 2.0 Sirius Petrol 4.3 API SE 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Magentis 2001 2005 MS 2.5 Sigma (σ) Petrol 4.5 API SE 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Magentis 2006 2008 MG 2.0 D Diesel 5.9 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12 
+Magentis 2006 2008 MG 2.0 Theta (ϴ ) Petrol 4.3 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Magentis 2006 2008 MG 2.7 Delta (δ) Petrol 4.5 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Magentis 2009 2010 MG 2.0 D Diesel 5.9 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 12,500 / 12
+Pride 1991 1999 DA 1.1 B1 Petrol 3.4 API SF/SG 10W40 TotalEnergies Quartz Ineo C3 5W-30 6,000 / 6
+Pride 1991 1999 DA 1.3 B3 Petrol 3.4 API SF/SG 10W40 TotalEnergies Quartz Ineo C3 5W-30 6,000 / 6
+Pride 2000 2001 DA 1.3 B3 Petrol 3.4 API SF/SG 10W40 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Cerato 2004 2006 LD 1.5 U Diesel 5.3 API CH-4 / ACEA B4 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 /12
+Cerato 2004 2006 LD 1.6 U Diesel 5.3 API CH-4 / ACEA B4 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Cerato 2004 2006 LD 1.6 Gamma (γ) Petrol 3.3 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Cerato 2004 2006 LD 2.0 Beta (β) Petrol 4.0 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Clarus 1998 2001 FE 1.8 T8D Petrol 4.0 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Clarus 1998 2001 FE 2.0 FEE Petrol 4.3 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Mentor 1994 1998 FA 1.5 B5E Petrol 3.2 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 6,000 / 6
+Mentor 1994 1998 FA 1.6 B6E Petrol 3.2 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 6,000 / 6
+Mentor II / Shuma 1998 2000 FA 1.5 BFD Petrol 3.6 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Mentor II / Shuma 1998 2000 FA 1.6 A6D Petrol 3.4 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Mentor II / Shuma 1998 2000 FA 1.8 T8D Petrol 4.0 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+v23.08 Page 4 of 5
+=== PAGE 5 ===
+Engine Oil Grades and Capacities
+Model Date From Date to Model code Engine Size Engine Designation Model Eng Oil Capacity Oil Grade Oil Viscosity TOTAL recommended product Service Intervals (miles / months)
+New Mentor 2001 2003 FB 1.6 A6D Petrol 3.4 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Shuma II 2002 2003 FB 1.6 A6D Petrol 3.4 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Shuma II 2002 2003 FB 1.8 T8D Petrol 4.0 API SG 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sedona 1999 2000 GQ 2.9 J Diesel 6.2 API CF-4 10W30 TotalEnergies Quartz Ineo C3 5W-30 6,000 / 12
+Sedona 1999 2000 GQ 2.5 Sigma (σ) Petrol 5.3 API SG/SH 10W30 TotalEnergies Quartz Ineo C3 5W-30 9,000 / 12
+Sedona 2001 2005 GQ 2.9 J Diesel 6.2 API CF-4 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sedona 2001 2005 GQ 2.5 Sigma (σ) Petrol 5.3 API SG/SH 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sedona 2006 2010 VQ 2.7 MU (μ) Petrol 4.5 API SJ/SL 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sedona 2006 2009 VQ 2.9 J Diesel 6.6 API CH-4 10W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+Sedona 2010 2012 VQ 2.2 R Diesel 6.2 ACEA C3 5W30 TotalEnergies Quartz Ineo C3 5W-30 10,000 / 12
+v23.08 Page 5 of 5
